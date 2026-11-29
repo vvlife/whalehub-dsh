@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-11-28T11:56:04.071Z",
+  "generatedAt": "2026-11-29T12:06:09.064Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 204,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10674,
+      "stars": 10685,
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T16:45:47Z",
+      "updatedAt": "2026-11-29T11:48:45Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 8374,
+      "stars": 8409,
       "license": "MIT",
-      "updatedAt": "2026-11-28T11:29:16Z",
+      "updatedAt": "2026-11-29T11:29:49Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,9 +74,9 @@
         "editor",
         "tui"
       ],
-      "stars": 5366,
+      "stars": 5373,
       "license": "MIT",
-      "updatedAt": "2026-11-27T13:45:45Z",
+      "updatedAt": "2026-11-28T16:30:30Z",
       "install": {
         "type": "npm",
         "package": "dsh-better-sidebar@0.10.2",
@@ -98,7 +98,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 3156,
+      "stars": 3157,
       "license": null,
       "updatedAt": "2026-11-27T15:29:29Z",
       "install": {
@@ -121,7 +121,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3121,
+      "stars": 3133,
       "license": "MIT",
       "updatedAt": "2026-11-18T17:49:56Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1153,
+      "stars": 1161,
       "license": "MIT",
-      "updatedAt": "2026-11-26T18:39:14Z",
+      "updatedAt": "2026-11-29T02:09:40Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,7 +165,7 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1071,
+      "stars": 1074,
       "license": "MIT",
       "updatedAt": "2026-11-28T09:38:48Z",
       "install": {
@@ -190,9 +190,9 @@
         "ocr",
         "multimodal"
       ],
-      "stars": 951,
+      "stars": 953,
       "license": "MIT",
-      "updatedAt": "2026-11-21T10:08:49Z",
+      "updatedAt": "2026-11-29T06:28:25Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -216,7 +216,7 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 737,
+      "stars": 738,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-15T23:07:58Z",
       "install": {
@@ -235,7 +235,7 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 608,
+      "stars": 610,
       "license": "MIT",
       "updatedAt": "2026-11-26T09:26:04Z",
       "install": {
@@ -257,7 +257,7 @@
         "editor",
         "mentions"
       ],
-      "stars": 576,
+      "stars": 577,
       "license": "MIT",
       "updatedAt": "2026-09-01T01:00:35Z",
       "install": {
@@ -278,9 +278,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 532,
+      "stars": 542,
       "license": "MIT",
-      "updatedAt": "2026-11-27T19:44:07Z",
+      "updatedAt": "2026-11-29T03:07:11Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -300,7 +300,7 @@
         "skin",
         "desktop"
       ],
-      "stars": 419,
+      "stars": 420,
       "license": "MIT",
       "updatedAt": "2026-10-30T13:15:27Z",
       "install": {
@@ -341,7 +341,7 @@
         "genui",
         "generative-ui"
       ],
-      "stars": 350,
+      "stars": 352,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-15T23:07:56Z",
       "install": {
@@ -360,7 +360,7 @@
       "repoUrl": "https://github.com/Nwflower/dsh-chat-import",
       "category": "integrations",
       "tags": [],
-      "stars": 332,
+      "stars": 334,
       "license": "MIT",
       "updatedAt": "2026-11-23T12:30:57Z",
       "install": {
@@ -383,7 +383,7 @@
         "macos",
         "sidebar"
       ],
-      "stars": 325,
+      "stars": 326,
       "license": "MIT",
       "updatedAt": "2026-09-12T13:58:15Z",
       "install": {
@@ -404,7 +404,7 @@
       "tags": [
         "tui"
       ],
-      "stars": 317,
+      "stars": 318,
       "license": "Apache-2.0",
       "updatedAt": "2026-11-22T08:26:27Z",
       "install": {
@@ -465,9 +465,9 @@
         "desktop",
         "sidebar"
       ],
-      "stars": 227,
+      "stars": 228,
       "license": "MIT",
-      "updatedAt": "2026-11-28T11:38:33Z",
+      "updatedAt": "2026-11-29T11:49:57Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -524,9 +524,31 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-annotation",
       "category": "web-ui",
       "tags": [],
-      "stars": 173,
+      "stars": 174,
       "license": "MIT",
       "updatedAt": "2026-11-03T02:22:17Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "anionex-dsh-turn-rewind",
+      "name": "dsh-turn-rewind",
+      "displayName": "turn rewind",
+      "description": "Rewind conversation + workspace state via a persistent Change Ledger.",
+      "author": "Anionex",
+      "repoUrl": "https://github.com/Anionex/dsh-turn-rewind",
+      "category": "tools",
+      "tags": [
+        "rewind",
+        "checkpoint"
+      ],
+      "stars": 160,
+      "license": "BSD-3-Clause",
+      "updatedAt": "2026-11-29T06:01:09Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -559,28 +581,6 @@
       "notes": "私有仓库（dsh-external），github: 安装需读取权限；需 Node >=22.19。装完用 dsh --profile web --dump-config 验证出现 dsh-external-workflow 后重启。/workflow create 不接受 --wait。",
       "featured": true,
       "private": true
-    },
-    {
-      "slug": "anionex-dsh-turn-rewind",
-      "name": "dsh-turn-rewind",
-      "displayName": "turn rewind",
-      "description": "Rewind conversation + workspace state via a persistent Change Ledger.",
-      "author": "Anionex",
-      "repoUrl": "https://github.com/Anionex/dsh-turn-rewind",
-      "category": "tools",
-      "tags": [
-        "rewind",
-        "checkpoint"
-      ],
-      "stars": 158,
-      "license": "BSD-3-Clause",
-      "updatedAt": "2026-11-21T09:10:38Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
     },
     {
       "slug": "perrylink-dsh-memento",
@@ -651,7 +651,7 @@
       "tags": [],
       "stars": 112,
       "license": "MIT",
-      "updatedAt": "2026-11-21T13:45:48Z",
+      "updatedAt": "2026-11-29T06:16:56Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -703,6 +703,26 @@
       }
     },
     {
+      "slug": "perrylink-dsh-plugin-guide",
+      "name": "dsh-plugin-guide",
+      "displayName": "plugin guide",
+      "description": "The plugin-development knowledge base as an installable agent skill: official docs, a Cordis primer and community pitfalls.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-plugin-guide",
+      "category": "ecosystem",
+      "tags": [],
+      "stars": 74,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-11-23T05:09:45Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
       "slug": "perrylink-dsh-fund-research",
       "name": "dsh-fund-research",
       "displayName": "fund research",
@@ -714,26 +734,6 @@
       "stars": 73,
       "license": "Apache-2.0",
       "updatedAt": "2026-11-23T05:09:33Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
-      "slug": "perrylink-dsh-plugin-guide",
-      "name": "dsh-plugin-guide",
-      "displayName": "plugin guide",
-      "description": "The plugin-development knowledge base as an installable agent skill: official docs, a Cordis primer and community pitfalls.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-plugin-guide",
-      "category": "ecosystem",
-      "tags": [],
-      "stars": 73,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-23T05:09:45Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1086,7 +1086,7 @@
         "vision",
         "sidebar"
       ],
-      "stars": 32,
+      "stars": 33,
       "license": "MIT",
       "updatedAt": "2026-11-24T11:10:20Z",
       "install": {
@@ -1234,7 +1234,7 @@
       ],
       "stars": 26,
       "license": "MIT",
-      "updatedAt": "2026-11-18T19:27:22Z",
+      "updatedAt": "2026-11-28T15:30:33Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -1453,6 +1453,25 @@
       "notes": "_No response_"
     },
     {
+      "slug": "weibaohui-hermes-loop",
+      "name": "hermes-loop",
+      "displayName": "hermes loop",
+      "description": "Automatic post-conversation retrospective that distills useful experience into reusable skills for the skill library, with approval mode and skill-library governance (archive/restore).",
+      "author": "weibaohui",
+      "repoUrl": "https://github.com/weibaohui/hermes-loop",
+      "category": "agent",
+      "tags": [],
+      "stars": 16,
+      "license": null,
+      "updatedAt": "2026-11-07T08:31:01Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "perrylink-dsh-score",
       "name": "dsh-score",
       "displayName": "score",
@@ -1535,25 +1554,6 @@
         ]
       },
       "notes": "_No response_"
-    },
-    {
-      "slug": "weibaohui-hermes-loop",
-      "name": "hermes-loop",
-      "displayName": "hermes loop",
-      "description": "Automatic post-conversation retrospective that distills useful experience into reusable skills for the skill library, with approval mode and skill-library governance (archive/restore).",
-      "author": "weibaohui",
-      "repoUrl": "https://github.com/weibaohui/hermes-loop",
-      "category": "agent",
-      "tags": [],
-      "stars": 15,
-      "license": null,
-      "updatedAt": "2026-11-07T08:31:01Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
     },
     {
       "slug": "perrylink-dsh-fast",
@@ -1833,6 +1833,25 @@
       }
     },
     {
+      "slug": "yyfdfsyyf-source-dsh-context-fold",
+      "name": "dsh-context-fold",
+      "displayName": "context fold",
+      "description": "Context folding: spills oversized tool results to on-disk copies with deterministic head/tail markers, keeps a searchable ledger of compaction summaries, and extracts cross-session memories scoped per project; folded content is restored byte-for-byte through one tool call.",
+      "author": "yyfdfsyyf-source",
+      "repoUrl": "https://github.com/yyfdfsyyf-source/dsh-context-fold",
+      "category": "agent",
+      "tags": [],
+      "stars": 8,
+      "license": "MIT",
+      "updatedAt": "2026-11-21T16:29:47Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "yytbit-dsh-plugin-claude-bridge",
       "name": "dsh-plugin-claude-bridge",
       "displayName": "plugin claude bridge",
@@ -1911,25 +1930,6 @@
       }
     },
     {
-      "slug": "yyfdfsyyf-source-dsh-context-fold",
-      "name": "dsh-context-fold",
-      "displayName": "context fold",
-      "description": "Context folding: spills oversized tool results to on-disk copies with deterministic head/tail markers, keeps a searchable ledger of compaction summaries, and extracts cross-session memories scoped per project; folded content is restored byte-for-byte through one tool call.",
-      "author": "yyfdfsyyf-source",
-      "repoUrl": "https://github.com/yyfdfsyyf-source/dsh-context-fold",
-      "category": "agent",
-      "tags": [],
-      "stars": 7,
-      "license": "MIT",
-      "updatedAt": "2026-11-21T16:29:47Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "perrylink-dsh-ticktick",
       "name": "dsh-ticktick",
       "displayName": "ticktick",
@@ -1995,6 +1995,27 @@
       "notes": "_No response_"
     },
     {
+      "slug": "wjddidi-1-dsh-plugin-toolkit",
+      "name": "dsh-plugin-toolkit",
+      "displayName": "plugin toolkit",
+      "description": "Preflight for plugin authors: packs the plugin the way npm would, installs the tarball, imports the root export the loader mounts and mounts the panel, so a plugin the host would drop fails before release; also `init`, `dev` and `release`.",
+      "author": "WJDdidi-1",
+      "repoUrl": "https://github.com/WJDdidi-1/dsh-plugin-toolkit",
+      "category": "ecosystem",
+      "tags": [
+        "sidebar"
+      ],
+      "stars": 6,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-11-28T22:16:39Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "vvlife-whalehub-dsh",
       "name": "whalehub-dsh",
       "displayName": "whalehub dsh",
@@ -2010,7 +2031,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-11-27T12:38:49Z",
+      "updatedAt": "2026-11-28T11:57:57Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2090,27 +2111,6 @@
       "stars": 5,
       "license": "Apache-2.0",
       "updatedAt": "2026-11-22T16:26:32Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "wjddidi-1-dsh-plugin-toolkit",
-      "name": "dsh-plugin-toolkit",
-      "displayName": "plugin toolkit",
-      "description": "Preflight for plugin authors: packs the plugin the way npm would, installs the tarball, imports the root export the loader mounts and mounts the panel, so a plugin the host would drop fails before release; also `init`, `dev` and `release`.",
-      "author": "WJDdidi-1",
-      "repoUrl": "https://github.com/WJDdidi-1/dsh-plugin-toolkit",
-      "category": "ecosystem",
-      "tags": [
-        "sidebar"
-      ],
-      "stars": 5,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T22:21:43Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2603,7 +2603,7 @@
       ],
       "stars": 3,
       "license": "MIT",
-      "updatedAt": "2026-11-18T19:27:11Z",
+      "updatedAt": "2026-11-28T16:03:13Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2895,7 +2895,7 @@
       ],
       "stars": 2,
       "license": "MIT",
-      "updatedAt": "2026-11-18T19:27:28Z",
+      "updatedAt": "2026-11-28T15:15:44Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2914,7 +2914,7 @@
       "tags": [],
       "stars": 2,
       "license": "MIT",
-      "updatedAt": "2026-11-18T19:27:29Z",
+      "updatedAt": "2026-11-28T15:15:37Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2940,7 +2940,7 @@
       ],
       "stars": 2,
       "license": "MIT",
-      "updatedAt": "2026-11-18T19:27:12Z",
+      "updatedAt": "2026-11-28T15:15:38Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -3558,7 +3558,7 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "updatedAt": "2026-11-22T15:33:45Z",
+      "updatedAt": "2026-11-28T16:04:31Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3578,7 +3578,7 @@
       "tags": [],
       "stars": 1,
       "license": "MIT",
-      "updatedAt": "2026-11-18T19:27:12Z",
+      "updatedAt": "2026-11-28T15:15:37Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3603,7 +3603,7 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "updatedAt": "2026-11-18T19:27:17Z",
+      "updatedAt": "2026-11-28T15:15:38Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -3626,7 +3626,7 @@
       ],
       "stars": 1,
       "license": null,
-      "updatedAt": "2026-11-28T05:37:29Z",
+      "updatedAt": "2026-11-28T12:45:15Z",
       "install": {
         "type": "github",
         "profiles": [
