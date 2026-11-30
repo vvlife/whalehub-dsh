@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-11-29T12:06:09.064Z",
+  "generatedAt": "2026-11-30T13:53:49.759Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 204,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10685,
+      "stars": 10692,
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-29T11:48:45Z",
+      "updatedAt": "2026-11-30T04:32:26Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 8409,
+      "stars": 8464,
       "license": "MIT",
-      "updatedAt": "2026-11-29T11:29:49Z",
+      "updatedAt": "2026-11-30T13:46:04Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,9 +74,9 @@
         "editor",
         "tui"
       ],
-      "stars": 5373,
+      "stars": 5385,
       "license": "MIT",
-      "updatedAt": "2026-11-28T16:30:30Z",
+      "updatedAt": "2026-11-29T16:42:40Z",
       "install": {
         "type": "npm",
         "package": "dsh-better-sidebar@0.10.2",
@@ -98,7 +98,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 3157,
+      "stars": 3162,
       "license": null,
       "updatedAt": "2026-11-27T15:29:29Z",
       "install": {
@@ -121,7 +121,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3133,
+      "stars": 3149,
       "license": "MIT",
       "updatedAt": "2026-11-18T17:49:56Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1161,
+      "stars": 1172,
       "license": "MIT",
-      "updatedAt": "2026-11-29T02:09:40Z",
+      "updatedAt": "2026-11-30T09:03:19Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,9 +165,9 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1074,
+      "stars": 1080,
       "license": "MIT",
-      "updatedAt": "2026-11-28T09:38:48Z",
+      "updatedAt": "2026-11-30T11:31:25Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -190,7 +190,7 @@
         "ocr",
         "multimodal"
       ],
-      "stars": 953,
+      "stars": 954,
       "license": "MIT",
       "updatedAt": "2026-11-29T06:28:25Z",
       "install": {
@@ -235,7 +235,7 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 610,
+      "stars": 611,
       "license": "MIT",
       "updatedAt": "2026-11-26T09:26:04Z",
       "install": {
@@ -257,7 +257,7 @@
         "editor",
         "mentions"
       ],
-      "stars": 577,
+      "stars": 578,
       "license": "MIT",
       "updatedAt": "2026-09-01T01:00:35Z",
       "install": {
@@ -278,9 +278,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 542,
+      "stars": 555,
       "license": "MIT",
-      "updatedAt": "2026-11-29T03:07:11Z",
+      "updatedAt": "2026-11-30T12:28:25Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -300,7 +300,7 @@
         "skin",
         "desktop"
       ],
-      "stars": 420,
+      "stars": 419,
       "license": "MIT",
       "updatedAt": "2026-10-30T13:15:27Z",
       "install": {
@@ -319,7 +319,7 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 364,
+      "stars": 365,
       "license": "MIT",
       "updatedAt": "2026-11-14T12:07:49Z",
       "install": {
@@ -360,7 +360,7 @@
       "repoUrl": "https://github.com/Nwflower/dsh-chat-import",
       "category": "integrations",
       "tags": [],
-      "stars": 334,
+      "stars": 335,
       "license": "MIT",
       "updatedAt": "2026-11-23T12:30:57Z",
       "install": {
@@ -404,7 +404,7 @@
       "tags": [
         "tui"
       ],
-      "stars": 318,
+      "stars": 319,
       "license": "Apache-2.0",
       "updatedAt": "2026-11-22T08:26:27Z",
       "install": {
@@ -465,9 +465,9 @@
         "desktop",
         "sidebar"
       ],
-      "stars": 228,
+      "stars": 229,
       "license": "MIT",
-      "updatedAt": "2026-11-29T11:49:57Z",
+      "updatedAt": "2026-11-30T13:27:02Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -610,7 +610,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-permission-rules",
       "category": "agent",
       "tags": [],
-      "stars": 143,
+      "stars": 144,
       "license": "Apache-2.0",
       "updatedAt": "2026-11-25T10:14:27Z",
       "install": {
@@ -629,7 +629,7 @@
       "repoUrl": "https://github.com/Renzic-Stone/DSH-EasyRewrite",
       "category": "web-ui",
       "tags": [],
-      "stars": 136,
+      "stars": 137,
       "license": "MIT",
       "updatedAt": "2026-11-12T12:51:49Z",
       "install": {
@@ -891,25 +891,6 @@
       }
     },
     {
-      "slug": "weibaohui-skills-management",
-      "name": "skills-management",
-      "displayName": "skills management",
-      "description": "Skill marketplace and manager: manage skills from all local coding agents (10+ executors, incl. Claude Code and Codex) in one page and import them into the DSH skill library; built-in market of 6600+ skills, per-skill token-overhead stats, and model visibility control.",
-      "author": "weibaohui",
-      "repoUrl": "https://github.com/weibaohui/skills-management",
-      "category": "ecosystem",
-      "tags": [],
-      "stars": 47,
-      "license": null,
-      "updatedAt": "2026-10-29T01:28:41Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "perrylink-dsh-session-sync",
       "name": "dsh-session-sync",
       "displayName": "session sync",
@@ -918,7 +899,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-session-sync",
       "category": "integrations",
       "tags": [],
-      "stars": 45,
+      "stars": 47,
       "license": "Apache-2.0",
       "updatedAt": "2026-11-24T14:33:38Z",
       "install": {
@@ -928,6 +909,25 @@
         ]
       },
       "notes": "_No response_"
+    },
+    {
+      "slug": "weibaohui-skills-management",
+      "name": "skills-management",
+      "displayName": "skills management",
+      "description": "Skill marketplace and manager: manage skills from all local coding agents (10+ executors, incl. Claude Code and Codex) in one page and import them into the DSH skill library; built-in market of 6600+ skills, per-skill token-overhead stats, and model visibility control.",
+      "author": "weibaohui",
+      "repoUrl": "https://github.com/weibaohui/skills-management",
+      "category": "ecosystem",
+      "tags": [],
+      "stars": 46,
+      "license": null,
+      "updatedAt": "2026-10-29T01:28:41Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
     },
     {
       "slug": "perrylink-dsh-lsp-actions",
@@ -940,7 +940,7 @@
       "tags": [],
       "stars": 44,
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-23T08:29:48Z",
+      "updatedAt": "2026-11-30T08:29:58Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1035,6 +1035,26 @@
       "notes": "_No response_"
     },
     {
+      "slug": "perrylink-dsh-library",
+      "name": "dsh-library",
+      "displayName": "library",
+      "description": "Local document knowledge base: add, list and search a workspace library with hybrid semantic and keyword retrieval, diversity re-ranking and citation-aware injection over a local SQLite index, with no model downloads.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-library",
+      "category": "tools",
+      "tags": [],
+      "stars": 34,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-11-22T16:48:26Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
       "slug": "perrylink-dsh-checkpoint-rewind",
       "name": "dsh-checkpoint-rewind",
       "displayName": "checkpoint rewind",
@@ -1046,26 +1066,6 @@
       "stars": 34,
       "license": "Apache-2.0",
       "updatedAt": "2026-11-23T05:09:25Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
-      "slug": "perrylink-dsh-library",
-      "name": "dsh-library",
-      "displayName": "library",
-      "description": "Local document knowledge base: add, list and search a workspace library with hybrid semantic and keyword retrieval, diversity re-ranking and citation-aware injection over a local SQLite index, with no model downloads.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-library",
-      "category": "tools",
-      "tags": [],
-      "stars": 33,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-22T16:48:26Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1088,7 +1088,7 @@
       ],
       "stars": 33,
       "license": "MIT",
-      "updatedAt": "2026-11-24T11:10:20Z",
+      "updatedAt": "2026-11-29T14:29:14Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1168,7 +1168,7 @@
       "tags": [],
       "stars": 28,
       "license": "MIT",
-      "updatedAt": "2026-11-25T08:08:18Z",
+      "updatedAt": "2026-11-30T06:18:19Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1232,7 +1232,7 @@
         "charts",
         "web-ui"
       ],
-      "stars": 26,
+      "stars": 27,
       "license": "MIT",
       "updatedAt": "2026-11-28T15:30:33Z",
       "install": {
@@ -1394,6 +1394,26 @@
       "notes": "_No response_"
     },
     {
+      "slug": "perrylink-dsh-observe",
+      "name": "dsh-observe",
+      "displayName": "observe",
+      "description": "OpenTelemetry and Langfuse export: turn, step, tool and LLM spans with token and cost metrics.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-observe",
+      "category": "tools",
+      "tags": [],
+      "stars": 19,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-11-23T05:09:39Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
       "slug": "weibaohui-dsh-sync",
       "name": "dsh-sync",
       "displayName": "sync",
@@ -1411,26 +1431,6 @@
           "web"
         ]
       }
-    },
-    {
-      "slug": "perrylink-dsh-observe",
-      "name": "dsh-observe",
-      "displayName": "observe",
-      "description": "OpenTelemetry and Langfuse export: turn, step, tool and LLM spans with token and cost metrics.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-observe",
-      "category": "tools",
-      "tags": [],
-      "stars": 18,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-23T05:09:39Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
     },
     {
       "slug": "perrylink-dsh-output-styles",
@@ -1556,6 +1556,44 @@
       "notes": "_No response_"
     },
     {
+      "slug": "titanwings-dsh-plannotator",
+      "name": "dsh-plannotator",
+      "displayName": "plannotator",
+      "description": "Plan annotator.",
+      "author": "titanwings",
+      "repoUrl": "https://github.com/titanwings/dsh-plannotator",
+      "category": "agent",
+      "tags": [],
+      "stars": 15,
+      "license": "MIT",
+      "updatedAt": "2026-08-25T07:50:25Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "weibaohui-dsh-kb",
+      "name": "dsh-kb",
+      "displayName": "kb",
+      "description": "Team knowledge base for offline knowledge sharing (FDE box scenario): browse, full-text search and refinement entry points; raw material is queued automatically and distilled into wiki pages by a serial bot session (Karpathy LLM Wiki pattern: immutable raw, two-step refinement, log stream, monthly lint).",
+      "author": "weibaohui",
+      "repoUrl": "https://github.com/weibaohui/dsh-kb",
+      "category": "ecosystem",
+      "tags": [],
+      "stars": 15,
+      "license": "MIT",
+      "updatedAt": "2026-11-23T06:29:07Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "perrylink-dsh-fast",
       "name": "dsh-fast",
       "displayName": "fast",
@@ -1576,25 +1614,6 @@
       "notes": "_No response_"
     },
     {
-      "slug": "titanwings-dsh-plannotator",
-      "name": "dsh-plannotator",
-      "displayName": "plannotator",
-      "description": "Plan annotator.",
-      "author": "titanwings",
-      "repoUrl": "https://github.com/titanwings/dsh-plannotator",
-      "category": "agent",
-      "tags": [],
-      "stars": 14,
-      "license": "MIT",
-      "updatedAt": "2026-08-25T07:50:25Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "yoke233-dsh-openai-codex-auth",
       "name": "dsh-openai-codex-auth",
       "displayName": "openai codex auth",
@@ -1606,25 +1625,6 @@
       "stars": 14,
       "license": "MIT",
       "updatedAt": "2026-09-28T12:38:17Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "weibaohui-dsh-kb",
-      "name": "dsh-kb",
-      "displayName": "kb",
-      "description": "Team knowledge base for offline knowledge sharing (FDE box scenario): browse, full-text search and refinement entry points; raw material is queued automatically and distilled into wiki pages by a serial bot session (Karpathy LLM Wiki pattern: immutable raw, two-step refinement, log stream, monthly lint).",
-      "author": "weibaohui",
-      "repoUrl": "https://github.com/weibaohui/dsh-kb",
-      "category": "ecosystem",
-      "tags": [],
-      "stars": 14,
-      "license": "MIT",
-      "updatedAt": "2026-11-23T06:29:07Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2031,7 +2031,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-11-28T11:57:57Z",
+      "updatedAt": "2026-11-29T12:08:00Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2092,6 +2092,28 @@
       "stars": 5,
       "license": "Apache-2.0",
       "updatedAt": "2026-11-18T14:32:21Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "weibaohui-dsh-fde-tools",
+      "name": "dsh-fde-tools",
+      "displayName": "fde tools",
+      "description": "FDE toolbox bundle: installing this one plugin pulls in a curated set of common dsh plugins (git server, WebDAV mount, knowledge base, scheduled tasks, auto-resume, UI tweaks, auto-retrospection, file manager, smart titles, task board, plugin market, context trimmer, IM bridge, sidebar enhancements), with a panel showing install status and one-click gap-filling.",
+      "author": "weibaohui",
+      "repoUrl": "https://github.com/weibaohui/dsh-fde-tools",
+      "category": "ecosystem",
+      "tags": [
+        "bridge",
+        "sidebar"
+      ],
+      "stars": 5,
+      "license": "MIT",
+      "updatedAt": "2026-10-29T01:27:55Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2272,28 +2294,6 @@
       "stars": 4,
       "license": "MIT",
       "updatedAt": "2026-08-14T07:49:51Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "weibaohui-dsh-fde-tools",
-      "name": "dsh-fde-tools",
-      "displayName": "fde tools",
-      "description": "FDE toolbox bundle: installing this one plugin pulls in a curated set of common dsh plugins (git server, WebDAV mount, knowledge base, scheduled tasks, auto-resume, UI tweaks, auto-retrospection, file manager, smart titles, task board, plugin market, context trimmer, IM bridge, sidebar enhancements), with a panel showing install status and one-click gap-filling.",
-      "author": "weibaohui",
-      "repoUrl": "https://github.com/weibaohui/dsh-fde-tools",
-      "category": "ecosystem",
-      "tags": [
-        "bridge",
-        "sidebar"
-      ],
-      "stars": 4,
-      "license": "MIT",
-      "updatedAt": "2026-10-29T01:27:55Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3088,7 +3088,7 @@
       ],
       "stars": 1,
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-27T22:31:09Z",
+      "updatedAt": "2026-11-29T22:21:50Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3296,7 +3296,7 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "updatedAt": "2026-11-25T13:43:46Z",
+      "updatedAt": "2026-11-29T15:47:13Z",
       "install": {
         "type": "github",
         "profiles": [
