@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-03T02:32:37.028Z",
+  "generatedAt": "2026-12-04T04:28:23.008Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 205,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10712,
+      "stars": 10735,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-02T02:13:13Z",
+      "updatedAt": "2026-12-04T02:13:22Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 8612,
+      "stars": 8662,
       "license": "MIT",
-      "updatedAt": "2026-12-03T02:15:12Z",
+      "updatedAt": "2026-12-04T03:57:11Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,7 +74,7 @@
         "editor",
         "tui"
       ],
-      "stars": 5409,
+      "stars": 5419,
       "license": "MIT",
       "updatedAt": "2026-11-29T16:42:40Z",
       "install": {
@@ -99,7 +99,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3183,
+      "stars": 3196,
       "license": "MIT",
       "updatedAt": "2026-12-01T09:31:14Z",
       "install": {
@@ -122,7 +122,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 3167,
+      "stars": 3170,
       "license": null,
       "updatedAt": "2026-12-01T04:48:13Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1192,
+      "stars": 1197,
       "license": "MIT",
-      "updatedAt": "2026-12-02T18:32:16Z",
+      "updatedAt": "2026-12-03T18:23:55Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,9 +165,9 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1099,
+      "stars": 1103,
       "license": "MIT",
-      "updatedAt": "2026-12-02T05:13:51Z",
+      "updatedAt": "2026-12-03T12:05:10Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -190,7 +190,7 @@
         "ocr",
         "multimodal"
       ],
-      "stars": 959,
+      "stars": 962,
       "license": "MIT",
       "updatedAt": "2026-11-29T06:28:25Z",
       "install": {
@@ -235,7 +235,7 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 615,
+      "stars": 616,
       "license": "MIT",
       "updatedAt": "2026-11-26T09:26:04Z",
       "install": {
@@ -278,9 +278,28 @@
       "tags": [
         "desktop"
       ],
-      "stars": 563,
+      "stars": 570,
       "license": "MIT",
-      "updatedAt": "2026-12-02T08:22:23Z",
+      "updatedAt": "2026-12-03T13:01:33Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "dhicoc-dsh-reverse-skill",
+      "name": "dsh-reverse-skill",
+      "displayName": "reverse skill",
+      "description": "Reverse-skill pack (88 SKILL.md) packaged as a DeepSeek Harness Cordis plugin: reverse engineering, authorized pentesting and security-research skill router.",
+      "author": "dhicoc",
+      "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
+      "category": "tools",
+      "tags": [],
+      "stars": 463,
+      "license": "MIT",
+      "updatedAt": "2026-11-14T12:07:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -300,28 +319,9 @@
         "skin",
         "desktop"
       ],
-      "stars": 420,
+      "stars": 421,
       "license": "MIT",
       "updatedAt": "2026-10-30T13:15:27Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "dhicoc-dsh-reverse-skill",
-      "name": "dsh-reverse-skill",
-      "displayName": "reverse skill",
-      "description": "Reverse-skill pack (88 SKILL.md) packaged as a DeepSeek Harness Cordis plugin: reverse engineering, authorized pentesting and security-research skill router.",
-      "author": "dhicoc",
-      "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
-      "category": "tools",
-      "tags": [],
-      "stars": 385,
-      "license": "MIT",
-      "updatedAt": "2026-11-14T12:07:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -341,7 +341,7 @@
         "genui",
         "generative-ui"
       ],
-      "stars": 354,
+      "stars": 355,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-15T23:07:56Z",
       "install": {
@@ -404,7 +404,7 @@
       "tags": [
         "tui"
       ],
-      "stars": 319,
+      "stars": 320,
       "license": "Apache-2.0",
       "updatedAt": "2026-11-22T08:26:27Z",
       "install": {
@@ -465,9 +465,9 @@
         "desktop",
         "sidebar"
       ],
-      "stars": 230,
+      "stars": 232,
       "license": "MIT",
-      "updatedAt": "2026-12-03T02:03:17Z",
+      "updatedAt": "2026-12-04T04:09:15Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -546,7 +546,7 @@
         "rewind",
         "checkpoint"
       ],
-      "stars": 160,
+      "stars": 159,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-29T06:01:09Z",
       "install": {
@@ -670,7 +670,7 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 101,
+      "stars": 100,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-01T12:35:20Z",
       "install": {
@@ -1199,6 +1199,33 @@
       "notes": "_No response_"
     },
     {
+      "slug": "gulagala001-dsh-intelligent-ui",
+      "name": "dsh-intelligent-ui",
+      "displayName": "intelligent ui",
+      "description": "Native interactive answers, editable cards and on-demand UI skills for DSH.",
+      "author": "gulagala001",
+      "repoUrl": "https://github.com/gulagala001/dsh-intelligent-ui",
+      "category": "web-ui",
+      "tags": [
+        "genui",
+        "interactive-ui",
+        "cards",
+        "charts",
+        "web-ui"
+      ],
+      "stars": 28,
+      "license": "MIT",
+      "updatedAt": "2026-11-28T15:30:33Z",
+      "install": {
+        "type": "manual",
+        "profiles": [
+          "web"
+        ],
+        "command": "dsh plugin --profile web add https://github.com/gulagala001/dsh-intelligent-ui/releases/download/v0.2.1-rc.3.iui.1.0.13/dsh-intelligent-ui-0.2.1-rc.3.iui.1.0.13.tgz"
+      },
+      "notes": "固定发行包适配 DSH 0.2.1-rc.3，要求 Node.js >=22.19；安装后重启 dsh web。更早的宿主版本请按仓库 README 选择对应 release；不要安装 npm 上的同名包（属于其他项目）。"
+    },
+    {
       "slug": "loserfox-distill",
       "name": "distill",
       "displayName": "distill",
@@ -1216,33 +1243,6 @@
           "web"
         ]
       }
-    },
-    {
-      "slug": "gulagala001-dsh-intelligent-ui",
-      "name": "dsh-intelligent-ui",
-      "displayName": "intelligent ui",
-      "description": "Native interactive answers, editable cards and on-demand UI skills for DSH.",
-      "author": "gulagala001",
-      "repoUrl": "https://github.com/gulagala001/dsh-intelligent-ui",
-      "category": "web-ui",
-      "tags": [
-        "genui",
-        "interactive-ui",
-        "cards",
-        "charts",
-        "web-ui"
-      ],
-      "stars": 27,
-      "license": "MIT",
-      "updatedAt": "2026-11-28T15:30:33Z",
-      "install": {
-        "type": "manual",
-        "profiles": [
-          "web"
-        ],
-        "command": "dsh plugin --profile web add https://github.com/gulagala001/dsh-intelligent-ui/releases/download/v0.2.1-rc.3.iui.1.0.13/dsh-intelligent-ui-0.2.1-rc.3.iui.1.0.13.tgz"
-      },
-      "notes": "固定发行包适配 DSH 0.2.1-rc.3，要求 Node.js >=22.19；安装后重启 dsh web。更早的宿主版本请按仓库 README 选择对应 release；不要安装 npm 上的同名包（属于其他项目）。"
     },
     {
       "slug": "perrylink-dsh-skill-pack-security",
@@ -2007,7 +2007,7 @@
       ],
       "stars": 6,
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-28T22:16:39Z",
+      "updatedAt": "2026-12-03T22:32:46Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2031,7 +2031,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-01T21:23:52Z",
+      "updatedAt": "2026-12-03T02:34:39Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2477,6 +2477,33 @@
       }
     },
     {
+      "slug": "zyfgood-dsh-feishu-bot",
+      "name": "dsh-feishu-bot",
+      "displayName": "feishu bot",
+      "description": "Bridge a Feishu/Lark bot into DSH over the official WebSocket long connection (no public callback URL): echo/llm/agent reply modes with live streaming, mid-task steer questions, /attach GUI-session takeover, and feishu_* outbound tools. 飞书机器人接入：长连接免公网回调、agent 流式回复、任务执行中提问、/attach 接管 GUI 会话。",
+      "author": "zyfgood",
+      "repoUrl": "https://github.com/zyfgood/dsh-feishu-bot",
+      "category": "integrations",
+      "tags": [
+        "feishu",
+        "lark",
+        "bot",
+        "agent",
+        "messaging",
+        "bridge"
+      ],
+      "stars": 3,
+      "license": "MIT",
+      "updatedAt": "2026-10-19T13:31:06Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "需飞书自建应用凭证（FEISHU_APP_ID/FEISHU_APP_SECRET 环境变量，密钥不落盘）；事件订阅用长连接模式；pnpm 10/11 需在 profile 的 pnpm-workspace.yaml 放行 protobufjs（README FAQ）。已声明 dsh.bundle.patch，dsh plugin add 一条命令安装即挂载；群聊需 @机器人，/attach 可接管 GUI 会话。"
+    },
+    {
       "slug": "perrylink-dsh-cert-mcp",
       "name": "dsh-cert-mcp",
       "displayName": "cert mcp",
@@ -2752,33 +2779,6 @@
           "web"
         ]
       }
-    },
-    {
-      "slug": "zyfgood-dsh-feishu-bot",
-      "name": "dsh-feishu-bot",
-      "displayName": "feishu bot",
-      "description": "Bridge a Feishu/Lark bot into DSH over the official WebSocket long connection (no public callback URL): echo/llm/agent reply modes with live streaming, mid-task steer questions, /attach GUI-session takeover, and feishu_* outbound tools. 飞书机器人接入：长连接免公网回调、agent 流式回复、任务执行中提问、/attach 接管 GUI 会话。",
-      "author": "zyfgood",
-      "repoUrl": "https://github.com/zyfgood/dsh-feishu-bot",
-      "category": "integrations",
-      "tags": [
-        "feishu",
-        "lark",
-        "bot",
-        "agent",
-        "messaging",
-        "bridge"
-      ],
-      "stars": 2,
-      "license": "MIT",
-      "updatedAt": "2026-10-19T13:31:06Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "需飞书自建应用凭证（FEISHU_APP_ID/FEISHU_APP_SECRET 环境变量，密钥不落盘）；事件订阅用长连接模式；pnpm 10/11 需在 profile 的 pnpm-workspace.yaml 放行 protobufjs（README FAQ）。已声明 dsh.bundle.patch，dsh plugin add 一条命令安装即挂载；群聊需 @机器人，/attach 可接管 GUI 会话。"
     },
     {
       "slug": "kingjly-dsh-plugin-builder",
@@ -3088,7 +3088,7 @@
       ],
       "stars": 1,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-02T22:14:19Z",
+      "updatedAt": "2026-12-03T22:44:19Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3645,7 +3645,7 @@
       ],
       "stars": 1,
       "license": null,
-      "updatedAt": "2026-11-28T12:45:15Z",
+      "updatedAt": "2026-12-03T06:00:21Z",
       "install": {
         "type": "github",
         "profiles": [
