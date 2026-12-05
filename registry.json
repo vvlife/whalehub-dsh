@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-04T04:28:23.008Z",
+  "generatedAt": "2026-12-05T12:08:32.126Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 205,
   "plugins": [
@@ -19,7 +19,7 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10735,
+      "stars": 10741,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-04T02:13:22Z",
       "install": {
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 8662,
+      "stars": 8710,
       "license": "MIT",
-      "updatedAt": "2026-12-04T03:57:11Z",
+      "updatedAt": "2026-12-05T12:06:40Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,9 +74,9 @@
         "editor",
         "tui"
       ],
-      "stars": 5419,
+      "stars": 5430,
       "license": "MIT",
-      "updatedAt": "2026-11-29T16:42:40Z",
+      "updatedAt": "2026-12-04T07:20:05Z",
       "install": {
         "type": "npm",
         "package": "dsh-better-sidebar@0.10.2",
@@ -99,7 +99,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3196,
+      "stars": 3212,
       "license": "MIT",
       "updatedAt": "2026-12-01T09:31:14Z",
       "install": {
@@ -122,7 +122,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 3170,
+      "stars": 3172,
       "license": null,
       "updatedAt": "2026-12-01T04:48:13Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1197,
+      "stars": 1202,
       "license": "MIT",
-      "updatedAt": "2026-12-03T18:23:55Z",
+      "updatedAt": "2026-12-05T02:13:17Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,7 +165,7 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1103,
+      "stars": 1107,
       "license": "MIT",
       "updatedAt": "2026-12-03T12:05:10Z",
       "install": {
@@ -190,7 +190,7 @@
         "ocr",
         "multimodal"
       ],
-      "stars": 962,
+      "stars": 961,
       "license": "MIT",
       "updatedAt": "2026-11-29T06:28:25Z",
       "install": {
@@ -216,7 +216,7 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 742,
+      "stars": 743,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-15T23:07:58Z",
       "install": {
@@ -235,7 +235,7 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 616,
+      "stars": 620,
       "license": "MIT",
       "updatedAt": "2026-11-26T09:26:04Z",
       "install": {
@@ -257,7 +257,7 @@
         "editor",
         "mentions"
       ],
-      "stars": 580,
+      "stars": 581,
       "license": "MIT",
       "updatedAt": "2026-09-01T01:00:35Z",
       "install": {
@@ -278,9 +278,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 570,
+      "stars": 571,
       "license": "MIT",
-      "updatedAt": "2026-12-03T13:01:33Z",
+      "updatedAt": "2026-12-04T19:31:05Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -297,7 +297,7 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 463,
+      "stars": 508,
       "license": "MIT",
       "updatedAt": "2026-11-14T12:07:49Z",
       "install": {
@@ -319,7 +319,7 @@
         "skin",
         "desktop"
       ],
-      "stars": 421,
+      "stars": 422,
       "license": "MIT",
       "updatedAt": "2026-10-30T13:15:27Z",
       "install": {
@@ -341,7 +341,7 @@
         "genui",
         "generative-ui"
       ],
-      "stars": 355,
+      "stars": 356,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-15T23:07:56Z",
       "install": {
@@ -360,9 +360,9 @@
       "repoUrl": "https://github.com/Nwflower/dsh-chat-import",
       "category": "integrations",
       "tags": [],
-      "stars": 339,
+      "stars": 340,
       "license": "MIT",
-      "updatedAt": "2026-11-23T12:30:57Z",
+      "updatedAt": "2026-12-04T16:27:02Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -423,7 +423,7 @@
       "repoUrl": "https://github.com/ZSeven-W/dsh-openpencil",
       "category": "web-ui",
       "tags": [],
-      "stars": 271,
+      "stars": 272,
       "license": "MIT",
       "updatedAt": "2026-11-10T18:20:04Z",
       "install": {
@@ -465,9 +465,9 @@
         "desktop",
         "sidebar"
       ],
-      "stars": 232,
+      "stars": 234,
       "license": "MIT",
-      "updatedAt": "2026-12-04T04:09:15Z",
+      "updatedAt": "2026-12-05T11:49:50Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -546,7 +546,7 @@
         "rewind",
         "checkpoint"
       ],
-      "stars": 159,
+      "stars": 160,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-29T06:01:09Z",
       "install": {
@@ -629,7 +629,7 @@
       "repoUrl": "https://github.com/Renzic-Stone/DSH-EasyRewrite",
       "category": "web-ui",
       "tags": [],
-      "stars": 139,
+      "stars": 140,
       "license": "MIT",
       "updatedAt": "2026-11-12T12:51:49Z",
       "install": {
@@ -751,7 +751,7 @@
       "repoUrl": "https://github.com/mrRisega/dsh-remote",
       "category": "integrations",
       "tags": [],
-      "stars": 67,
+      "stars": 69,
       "license": null,
       "updatedAt": "2026-11-19T06:10:35Z",
       "install": {
@@ -1391,28 +1391,6 @@
       }
     },
     {
-      "slug": "perrylink-dsh-background-agents",
-      "name": "dsh-background-agents",
-      "displayName": "background agents",
-      "description": "Durable continuable child agents: watch progress in the sidebar, message them any time and interrupt.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-background-agents",
-      "category": "agent",
-      "tags": [
-        "sidebar"
-      ],
-      "stars": 20,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-01T13:55:48Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
       "slug": "perrylink-dsh-observe",
       "name": "dsh-observe",
       "displayName": "observe",
@@ -1424,6 +1402,28 @@
       "stars": 19,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-01T12:36:37Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
+      "slug": "perrylink-dsh-background-agents",
+      "name": "dsh-background-agents",
+      "displayName": "background agents",
+      "description": "Durable continuable child agents: watch progress in the sidebar, message them any time and interrupt.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-background-agents",
+      "category": "agent",
+      "tags": [
+        "sidebar"
+      ],
+      "stars": 19,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-01T13:55:48Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1575,6 +1575,25 @@
       }
     },
     {
+      "slug": "yoke233-dsh-openai-codex-auth",
+      "name": "dsh-openai-codex-auth",
+      "displayName": "openai codex auth",
+      "description": "OpenAI Codex auth.",
+      "author": "yoke233",
+      "repoUrl": "https://github.com/yoke233/dsh-openai-codex-auth",
+      "category": "integrations",
+      "tags": [],
+      "stars": 15,
+      "license": "MIT",
+      "updatedAt": "2026-09-28T12:38:17Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "weibaohui-dsh-kb",
       "name": "dsh-kb",
       "displayName": "kb",
@@ -1614,25 +1633,6 @@
       "notes": "_No response_"
     },
     {
-      "slug": "yoke233-dsh-openai-codex-auth",
-      "name": "dsh-openai-codex-auth",
-      "displayName": "openai codex auth",
-      "description": "OpenAI Codex auth.",
-      "author": "yoke233",
-      "repoUrl": "https://github.com/yoke233/dsh-openai-codex-auth",
-      "category": "integrations",
-      "tags": [],
-      "stars": 14,
-      "license": "MIT",
-      "updatedAt": "2026-09-28T12:38:17Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "leechen298-code2skill",
       "name": "Code2Skill",
       "displayName": "Code2Skill",
@@ -1643,7 +1643,7 @@
       "tags": [],
       "stars": 13,
       "license": "MIT",
-      "updatedAt": "2026-10-07T05:39:18Z",
+      "updatedAt": "2026-12-04T11:52:29Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1883,7 +1883,7 @@
       "tags": [],
       "stars": 8,
       "license": "MIT",
-      "updatedAt": "2026-11-05T14:37:34Z",
+      "updatedAt": "2026-12-05T00:20:48Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2007,7 +2007,7 @@
       ],
       "stars": 6,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-03T22:32:46Z",
+      "updatedAt": "2026-12-05T07:35:00Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2031,7 +2031,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-03T02:34:39Z",
+      "updatedAt": "2026-12-04T04:30:16Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2241,6 +2241,25 @@
       }
     },
     {
+      "slug": "weibaohui-experts-management",
+      "name": "experts-management",
+      "displayName": "experts management",
+      "description": "Expert manager: manage ntd-format experts and expert teams (plugin.json + Agent MD + skill sets), browse and install from a built-in market of 50+ experts, and run tasks in an expert persona via `/expert-<name>` without consuming model directory tokens.",
+      "author": "weibaohui",
+      "repoUrl": "https://github.com/weibaohui/experts-management",
+      "category": "agent",
+      "tags": [],
+      "stars": 4,
+      "license": null,
+      "updatedAt": "2026-11-24T15:01:00Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "wychmod-dsh-mini-superagent",
       "name": "dsh-mini-superagent",
       "displayName": "mini superagent",
@@ -2412,25 +2431,6 @@
       "stars": 3,
       "license": "MIT",
       "updatedAt": "2026-10-29T01:27:58Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "weibaohui-experts-management",
-      "name": "experts-management",
-      "displayName": "experts management",
-      "description": "Expert manager: manage ntd-format experts and expert teams (plugin.json + Agent MD + skill sets), browse and install from a built-in market of 50+ experts, and run tasks in an expert persona via `/expert-<name>` without consuming model directory tokens.",
-      "author": "weibaohui",
-      "repoUrl": "https://github.com/weibaohui/experts-management",
-      "category": "agent",
-      "tags": [],
-      "stars": 3,
-      "license": null,
-      "updatedAt": "2026-11-24T15:01:00Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3645,7 +3645,7 @@
       ],
       "stars": 1,
       "license": null,
-      "updatedAt": "2026-12-03T06:00:21Z",
+      "updatedAt": "2026-12-05T02:37:49Z",
       "install": {
         "type": "github",
         "profiles": [
