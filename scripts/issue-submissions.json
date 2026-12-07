@@ -739,5 +739,17 @@
       ]
     },
     "notes": "- 仅 Windows 10/11；Neutralino 运行时已随包内置，安装不跑任何构建脚本，不需要 allowBuilds\n- 需要 DSH 0.2.x；安装后桌面上应出现透明宠物窗口\n- 宠物素材仅限个人非商业同人使用（作者 HanaAyane / 小蕾米），代码 MIT"
+  },
+  {
+    "fullName": "daniei-chen/dsh-obsidian-prism",
+    "category": "web-ui",
+    "tagline": "为 DeepSeek Harness 独立维护的 Obsidian Prism 适配版，提供持续地平线光效、像素伙伴和原生主题设置。",
+    "install": {
+      "type": "manual",
+      "profiles": [
+        "web"
+      ],
+      "command": "dsh plugin --profile web add https://github.com/daniei-chen/dsh-obsidian-prism/releases/download/v0.0.7/dsh-obsidian-prism-0.0.7.tgz"
+    }
   }
 ]
