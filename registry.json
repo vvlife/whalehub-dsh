@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-09T16:56:46.268Z",
+  "generatedAt": "2026-12-10T18:26:52.136Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 207,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10780,
+      "stars": 10789,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-08T12:37:47Z",
+      "updatedAt": "2026-12-10T15:45:45Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 8857,
+      "stars": 8883,
       "license": "MIT",
-      "updatedAt": "2026-12-09T16:47:23Z",
+      "updatedAt": "2026-12-10T16:52:25Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,9 +74,9 @@
         "editor",
         "tui"
       ],
-      "stars": 5453,
+      "stars": 5460,
       "license": "MIT",
-      "updatedAt": "2026-12-09T09:40:56Z",
+      "updatedAt": "2026-12-10T14:56:55Z",
       "install": {
         "type": "npm",
         "package": "dsh-better-sidebar@0.10.2",
@@ -99,9 +99,9 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3264,
+      "stars": 3287,
       "license": "MIT",
-      "updatedAt": "2026-12-09T09:54:48Z",
+      "updatedAt": "2026-12-10T04:01:16Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -122,7 +122,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 3183,
+      "stars": 3186,
       "license": null,
       "updatedAt": "2026-12-01T04:48:13Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1232,
+      "stars": 1240,
       "license": "MIT",
-      "updatedAt": "2026-12-09T14:28:33Z",
+      "updatedAt": "2026-12-09T18:22:42Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,9 +165,9 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1128,
+      "stars": 1132,
       "license": "MIT",
-      "updatedAt": "2026-12-08T10:50:32Z",
+      "updatedAt": "2026-12-10T02:51:52Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -190,7 +190,7 @@
         "ocr",
         "multimodal"
       ],
-      "stars": 961,
+      "stars": 959,
       "license": "MIT",
       "updatedAt": "2026-11-29T06:28:25Z",
       "install": {
@@ -216,7 +216,7 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 746,
+      "stars": 747,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-11-15T23:07:58Z",
       "install": {
@@ -237,7 +237,28 @@
       "tags": [],
       "stars": 618,
       "license": "MIT",
-      "updatedAt": "2026-12-09T04:22:13Z",
+      "updatedAt": "2026-12-10T05:35:48Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "lijiaqi-ai-product-manager-dsh-agent-compare",
+      "name": "dsh-agent-compare",
+      "displayName": "agent compare",
+      "description": "AgentCompare compares 2–4 answers, files or live pages in the DSH Desktop/Web main conversation, with Chinese/English UI, shared conversation context, blind or open picks and reviewed adoption. [Screenshots and demo](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/blob/main/docs/storefront-gallery.md)",
+      "author": "lijiaqi-AI-Product-Manager",
+      "repoUrl": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
+      "category": "agent",
+      "tags": [
+        "desktop"
+      ],
+      "stars": 581,
+      "license": "MIT",
+      "updatedAt": "2026-12-10T11:18:47Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -257,30 +278,9 @@
         "editor",
         "mentions"
       ],
-      "stars": 580,
-      "license": "MIT",
-      "updatedAt": "2026-09-01T01:00:35Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "lijiaqi-ai-product-manager-dsh-agent-compare",
-      "name": "dsh-agent-compare",
-      "displayName": "agent compare",
-      "description": "AgentCompare compares 2–4 answers, files or live pages in the DSH Desktop/Web main conversation, with Chinese/English UI, shared conversation context, blind or open picks and reviewed adoption. [Screenshots and demo](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/blob/main/docs/storefront-gallery.md)",
-      "author": "lijiaqi-AI-Product-Manager",
-      "repoUrl": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
-      "category": "agent",
-      "tags": [
-        "desktop"
-      ],
       "stars": 579,
       "license": "MIT",
-      "updatedAt": "2026-12-08T22:09:33Z",
+      "updatedAt": "2026-09-01T01:00:35Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -297,7 +297,7 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 573,
+      "stars": 578,
       "license": "MIT",
       "updatedAt": "2026-11-14T12:07:49Z",
       "install": {
@@ -442,7 +442,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-auto-review",
       "category": "agent",
       "tags": [],
-      "stars": 257,
+      "stars": 258,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-09T13:30:26Z",
       "install": {
@@ -465,9 +465,9 @@
         "desktop",
         "sidebar"
       ],
-      "stars": 235,
+      "stars": 237,
       "license": "MIT",
-      "updatedAt": "2026-12-09T16:29:14Z",
+      "updatedAt": "2026-12-10T17:59:54Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -610,7 +610,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-permission-rules",
       "category": "agent",
       "tags": [],
-      "stars": 146,
+      "stars": 147,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-09T13:39:50Z",
       "install": {
@@ -692,7 +692,7 @@
         "notification",
         "desktop"
       ],
-      "stars": 95,
+      "stars": 96,
       "license": "MIT",
       "updatedAt": "2026-09-01T01:00:44Z",
       "install": {
@@ -1086,7 +1086,7 @@
         "vision",
         "sidebar"
       ],
-      "stars": 32,
+      "stars": 33,
       "license": "MIT",
       "updatedAt": "2026-12-07T03:53:57Z",
       "install": {
@@ -1105,7 +1105,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-defend",
       "category": "agent",
       "tags": [],
-      "stars": 32,
+      "stars": 33,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-09T13:07:45Z",
       "install": {
@@ -1155,6 +1155,33 @@
       }
     },
     {
+      "slug": "gulagala001-dsh-intelligent-ui",
+      "name": "dsh-intelligent-ui",
+      "displayName": "intelligent ui",
+      "description": "Native interactive answers, editable cards and on-demand UI skills for DSH.",
+      "author": "gulagala001",
+      "repoUrl": "https://github.com/gulagala001/dsh-intelligent-ui",
+      "category": "web-ui",
+      "tags": [
+        "genui",
+        "interactive-ui",
+        "cards",
+        "charts",
+        "web-ui"
+      ],
+      "stars": 30,
+      "license": "MIT",
+      "updatedAt": "2026-11-28T15:30:33Z",
+      "install": {
+        "type": "manual",
+        "profiles": [
+          "web"
+        ],
+        "command": "dsh plugin --profile web add https://github.com/gulagala001/dsh-intelligent-ui/releases/download/v0.2.1-rc.3.iui.1.0.13/dsh-intelligent-ui-0.2.1-rc.3.iui.1.0.13.tgz"
+      },
+      "notes": "固定发行包适配 DSH 0.2.1-rc.3，要求 Node.js >=22.19；安装后重启 dsh web。更早的宿主版本请按仓库 README 选择对应 release；不要安装 npm 上的同名包（属于其他项目）。"
+    },
+    {
       "slug": "perrylink-dsh-click",
       "name": "dsh-click",
       "displayName": "click",
@@ -1175,33 +1202,6 @@
         ]
       },
       "notes": "_No response_"
-    },
-    {
-      "slug": "gulagala001-dsh-intelligent-ui",
-      "name": "dsh-intelligent-ui",
-      "displayName": "intelligent ui",
-      "description": "Native interactive answers, editable cards and on-demand UI skills for DSH.",
-      "author": "gulagala001",
-      "repoUrl": "https://github.com/gulagala001/dsh-intelligent-ui",
-      "category": "web-ui",
-      "tags": [
-        "genui",
-        "interactive-ui",
-        "cards",
-        "charts",
-        "web-ui"
-      ],
-      "stars": 29,
-      "license": "MIT",
-      "updatedAt": "2026-11-28T15:30:33Z",
-      "install": {
-        "type": "manual",
-        "profiles": [
-          "web"
-        ],
-        "command": "dsh plugin --profile web add https://github.com/gulagala001/dsh-intelligent-ui/releases/download/v0.2.1-rc.3.iui.1.0.13/dsh-intelligent-ui-0.2.1-rc.3.iui.1.0.13.tgz"
-      },
-      "notes": "固定发行包适配 DSH 0.2.1-rc.3，要求 Node.js >=22.19；安装后重启 dsh web。更早的宿主版本请按仓库 README 选择对应 release；不要安装 npm 上的同名包（属于其他项目）。"
     },
     {
       "slug": "perrylink-dsh-local-ai",
@@ -2031,7 +2031,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-08T14:38:28Z",
+      "updatedAt": "2026-12-09T16:59:04Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2821,6 +2821,27 @@
       }
     },
     {
+      "slug": "shiyan688-dsh-note-to-learn",
+      "name": "dsh-note-to-learn",
+      "displayName": "note to learn",
+      "description": "Read notes and PDFs in a focused Windows DSH Desktop view, quote a selection in the native composer, and save the answer with a link back to the cited PDF page. English and Simplified Chinese. [Latest release](https://github.com/shiyan688/dsh-note-to-learn/releases/latest).",
+      "author": "shiyan688",
+      "repoUrl": "https://github.com/shiyan688/dsh-note-to-learn",
+      "category": "ecosystem",
+      "tags": [
+        "desktop"
+      ],
+      "stars": 2,
+      "license": "MIT",
+      "updatedAt": "2026-12-10T05:14:12Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "lak321-dsh-filetree",
       "name": "dsh-filetree",
       "displayName": "filetree",
@@ -3315,27 +3336,6 @@
       "stars": 1,
       "license": "MIT",
       "updatedAt": "2026-10-23T14:32:20Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "shiyan688-dsh-note-to-learn",
-      "name": "dsh-note-to-learn",
-      "displayName": "note to learn",
-      "description": "Read notes and PDFs in a focused Windows DSH Desktop view, quote a selection in the native composer, and save the answer with a link back to the cited PDF page. English and Simplified Chinese. [Latest release](https://github.com/shiyan688/dsh-note-to-learn/releases/latest).",
-      "author": "shiyan688",
-      "repoUrl": "https://github.com/shiyan688/dsh-note-to-learn",
-      "category": "ecosystem",
-      "tags": [
-        "desktop"
-      ],
-      "stars": 1,
-      "license": "MIT",
-      "updatedAt": "2026-12-09T15:38:55Z",
       "install": {
         "type": "github",
         "profiles": [
