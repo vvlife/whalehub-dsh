@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-10T18:26:52.136Z",
+  "generatedAt": "2026-12-11T19:45:43.657Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 207,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10789,
+      "stars": 10791,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-10T15:45:45Z",
+      "updatedAt": "2026-12-11T18:13:08Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 8883,
+      "stars": 8919,
       "license": "MIT",
-      "updatedAt": "2026-12-10T16:52:25Z",
+      "updatedAt": "2026-12-11T18:35:21Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,9 +74,9 @@
         "editor",
         "tui"
       ],
-      "stars": 5460,
+      "stars": 5465,
       "license": "MIT",
-      "updatedAt": "2026-12-10T14:56:55Z",
+      "updatedAt": "2026-12-11T19:41:30Z",
       "install": {
         "type": "npm",
         "package": "dsh-better-sidebar@0.10.2",
@@ -99,7 +99,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3287,
+      "stars": 3296,
       "license": "MIT",
       "updatedAt": "2026-12-10T04:01:16Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1240,
+      "stars": 1248,
       "license": "MIT",
-      "updatedAt": "2026-12-09T18:22:42Z",
+      "updatedAt": "2026-12-11T18:44:14Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,7 +165,7 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1132,
+      "stars": 1135,
       "license": "MIT",
       "updatedAt": "2026-12-10T02:51:52Z",
       "install": {
@@ -216,9 +216,9 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 747,
+      "stars": 750,
       "license": "BSD-3-Clause",
-      "updatedAt": "2026-11-15T23:07:58Z",
+      "updatedAt": "2026-12-11T14:58:44Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -235,9 +235,28 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 618,
+      "stars": 619,
       "license": "MIT",
       "updatedAt": "2026-12-10T05:35:48Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "dhicoc-dsh-reverse-skill",
+      "name": "dsh-reverse-skill",
+      "displayName": "reverse skill",
+      "description": "Reverse-skill pack (88 SKILL.md) packaged as a DeepSeek Harness Cordis plugin: reverse engineering, authorized pentesting and security-research skill router.",
+      "author": "dhicoc",
+      "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
+      "category": "tools",
+      "tags": [],
+      "stars": 586,
+      "license": "MIT",
+      "updatedAt": "2026-11-14T12:07:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -256,9 +275,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 581,
+      "stars": 582,
       "license": "MIT",
-      "updatedAt": "2026-12-10T11:18:47Z",
+      "updatedAt": "2026-12-11T06:15:09Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -281,25 +300,6 @@
       "stars": 579,
       "license": "MIT",
       "updatedAt": "2026-09-01T01:00:35Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "dhicoc-dsh-reverse-skill",
-      "name": "dsh-reverse-skill",
-      "displayName": "reverse skill",
-      "description": "Reverse-skill pack (88 SKILL.md) packaged as a DeepSeek Harness Cordis plugin: reverse engineering, authorized pentesting and security-research skill router.",
-      "author": "dhicoc",
-      "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
-      "category": "tools",
-      "tags": [],
-      "stars": 578,
-      "license": "MIT",
-      "updatedAt": "2026-11-14T12:07:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -341,9 +341,9 @@
         "genui",
         "generative-ui"
       ],
-      "stars": 356,
+      "stars": 357,
       "license": "BSD-3-Clause",
-      "updatedAt": "2026-11-15T23:07:56Z",
+      "updatedAt": "2026-12-11T14:58:46Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -442,9 +442,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-auto-review",
       "category": "agent",
       "tags": [],
-      "stars": 258,
+      "stars": 259,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:30:26Z",
+      "updatedAt": "2026-12-11T13:43:14Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -465,9 +465,9 @@
         "desktop",
         "sidebar"
       ],
-      "stars": 237,
+      "stars": 238,
       "license": "MIT",
-      "updatedAt": "2026-12-10T17:59:54Z",
+      "updatedAt": "2026-12-11T19:23:04Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -484,7 +484,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-industry-research",
       "category": "tools",
       "tags": [],
-      "stars": 229,
+      "stars": 230,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-09T13:27:18Z",
       "install": {
@@ -649,7 +649,7 @@
       "repoUrl": "https://github.com/Anionex/dsh-computer-use",
       "category": "web-ui",
       "tags": [],
-      "stars": 116,
+      "stars": 117,
       "license": "MIT",
       "updatedAt": "2026-11-29T06:16:56Z",
       "install": {
@@ -672,7 +672,7 @@
       ],
       "stars": 100,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:30:59Z",
+      "updatedAt": "2026-12-11T13:47:38Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -713,7 +713,7 @@
       "tags": [],
       "stars": 75,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:34:41Z",
+      "updatedAt": "2026-12-11T13:48:35Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -751,7 +751,7 @@
       "repoUrl": "https://github.com/mrRisega/dsh-remote",
       "category": "integrations",
       "tags": [],
-      "stars": 70,
+      "stars": 71,
       "license": null,
       "updatedAt": "2026-11-19T06:10:35Z",
       "install": {
@@ -850,28 +850,6 @@
       "notes": "_No response_"
     },
     {
-      "slug": "omdsh-dev-dsh-open-in-vscode",
-      "name": "dsh-open-in-vscode",
-      "displayName": "open in vscode",
-      "description": "Open workspace directories in VS Code directly from the web GUI.",
-      "author": "omdsh-dev",
-      "repoUrl": "https://github.com/omdsh-dev/dsh-open-in-vscode",
-      "category": "integrations",
-      "tags": [
-        "vscode",
-        "editor"
-      ],
-      "stars": 53,
-      "license": "MIT",
-      "updatedAt": "2026-08-16T05:24:58Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "alingalingling-ui-status-label",
       "name": "ui-status-label",
       "displayName": "ui status label",
@@ -883,6 +861,28 @@
       "stars": 52,
       "license": "MIT",
       "updatedAt": "2026-08-15T08:57:01Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "omdsh-dev-dsh-open-in-vscode",
+      "name": "dsh-open-in-vscode",
+      "displayName": "open in vscode",
+      "description": "Open workspace directories in VS Code directly from the web GUI.",
+      "author": "omdsh-dev",
+      "repoUrl": "https://github.com/omdsh-dev/dsh-open-in-vscode",
+      "category": "integrations",
+      "tags": [
+        "vscode",
+        "editor"
+      ],
+      "stars": 52,
+      "license": "MIT",
+      "updatedAt": "2026-08-16T05:24:58Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1021,7 +1021,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-library",
       "category": "tools",
       "tags": [],
-      "stars": 36,
+      "stars": 35,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-09T13:41:54Z",
       "install": {
@@ -1063,7 +1063,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-checkpoint-rewind",
       "category": "ecosystem",
       "tags": [],
-      "stars": 35,
+      "stars": 34,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-09T12:57:21Z",
       "install": {
@@ -1216,7 +1216,7 @@
       ],
       "stars": 28,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:05:14Z",
+      "updatedAt": "2026-12-11T13:54:17Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1320,7 +1320,7 @@
       ],
       "stars": 22,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:19:36Z",
+      "updatedAt": "2026-12-11T13:46:09Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1340,7 +1340,7 @@
       "tags": [],
       "stars": 22,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T03:10:29Z",
+      "updatedAt": "2026-12-11T13:56:53Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1382,7 +1382,7 @@
       "tags": [],
       "stars": 21,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:33:46Z",
+      "updatedAt": "2026-12-11T13:57:12Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1423,7 +1423,7 @@
       ],
       "stars": 19,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:36:13Z",
+      "updatedAt": "2026-12-11T13:45:32Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1443,7 +1443,7 @@
       "tags": [],
       "stars": 17,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:16:32Z",
+      "updatedAt": "2026-12-11T13:57:24Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1482,7 +1482,7 @@
       "tags": [],
       "stars": 16,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:29:36Z",
+      "updatedAt": "2026-12-11T13:57:30Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1524,7 +1524,7 @@
       ],
       "stars": 15,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:35:50Z",
+      "updatedAt": "2026-12-11T13:45:38Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1546,7 +1546,7 @@
       ],
       "stars": 15,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:58:48Z",
+      "updatedAt": "2026-12-11T13:45:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1623,7 +1623,7 @@
       "tags": [],
       "stars": 14,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:58:51Z",
+      "updatedAt": "2026-12-11T13:45:52Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1662,7 +1662,7 @@
       "tags": [],
       "stars": 13,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:58:41Z",
+      "updatedAt": "2026-12-11T13:43:05Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1764,7 +1764,7 @@
       "tags": [],
       "stars": 10,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:47:39Z",
+      "updatedAt": "2026-12-11T13:49:41Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1985,7 +1985,7 @@
       "tags": [],
       "stars": 6,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:47:48Z",
+      "updatedAt": "2026-12-11T13:46:05Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2031,7 +2031,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-09T16:59:04Z",
+      "updatedAt": "2026-12-10T18:28:53Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2072,7 +2072,7 @@
       "tags": [],
       "stars": 5,
       "license": "MIT",
-      "updatedAt": "2026-11-13T03:04:22Z",
+      "updatedAt": "2026-12-11T16:43:50Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2091,7 +2091,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:58:45Z",
+      "updatedAt": "2026-12-11T13:46:02Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2477,6 +2477,25 @@
       }
     },
     {
+      "slug": "bobleer-deepseek-harness-plugin-mcp",
+      "name": "deepseek-harness-plugin-mcp",
+      "displayName": "deepseek harness plugin mcp",
+      "description": "MCP plugin.",
+      "author": "bobleer",
+      "repoUrl": "https://github.com/bobleer/deepseek-harness-plugin-mcp",
+      "category": "integrations",
+      "tags": [],
+      "stars": 3,
+      "license": "MIT",
+      "updatedAt": "2026-08-13T16:17:13Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "zyfgood-dsh-feishu-bot",
       "name": "dsh-feishu-bot",
       "displayName": "feishu bot",
@@ -2762,25 +2781,6 @@
       }
     },
     {
-      "slug": "bobleer-deepseek-harness-plugin-mcp",
-      "name": "deepseek-harness-plugin-mcp",
-      "displayName": "deepseek harness plugin mcp",
-      "description": "MCP plugin.",
-      "author": "bobleer",
-      "repoUrl": "https://github.com/bobleer/deepseek-harness-plugin-mcp",
-      "category": "integrations",
-      "tags": [],
-      "stars": 2,
-      "license": "MIT",
-      "updatedAt": "2026-08-13T16:17:13Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "kingjly-dsh-plugin-builder",
       "name": "dsh-plugin-builder",
       "displayName": "plugin builder",
@@ -2982,7 +2982,7 @@
       "tags": [],
       "stars": 2,
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-08T22:38:19Z",
+      "updatedAt": "2026-12-11T08:45:57Z",
       "install": {
         "type": "manual",
         "profiles": [
