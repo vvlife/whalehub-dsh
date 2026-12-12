@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-11T19:45:43.657Z",
+  "generatedAt": "2026-12-12T18:26:56.824Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 207,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10791,
+      "stars": 10792,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T18:13:08Z",
+      "updatedAt": "2026-12-12T11:58:53Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 8919,
+      "stars": 8949,
       "license": "MIT",
-      "updatedAt": "2026-12-11T18:35:21Z",
+      "updatedAt": "2026-12-12T18:25:05Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,9 +74,9 @@
         "editor",
         "tui"
       ],
-      "stars": 5465,
+      "stars": 5468,
       "license": "MIT",
-      "updatedAt": "2026-12-11T19:41:30Z",
+      "updatedAt": "2026-12-12T17:45:37Z",
       "install": {
         "type": "npm",
         "package": "dsh-better-sidebar@0.10.2",
@@ -99,7 +99,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3296,
+      "stars": 3303,
       "license": "MIT",
       "updatedAt": "2026-12-10T04:01:16Z",
       "install": {
@@ -122,7 +122,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 3186,
+      "stars": 3188,
       "license": null,
       "updatedAt": "2026-12-01T04:48:13Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1248,
+      "stars": 1251,
       "license": "MIT",
-      "updatedAt": "2026-12-11T18:44:14Z",
+      "updatedAt": "2026-12-12T18:19:38Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -216,7 +216,7 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 750,
+      "stars": 751,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-11T14:58:44Z",
       "install": {
@@ -235,7 +235,7 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 619,
+      "stars": 620,
       "license": "MIT",
       "updatedAt": "2026-12-10T05:35:48Z",
       "install": {
@@ -254,7 +254,7 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 586,
+      "stars": 592,
       "license": "MIT",
       "updatedAt": "2026-11-14T12:07:49Z",
       "install": {
@@ -275,9 +275,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 582,
+      "stars": 583,
       "license": "MIT",
-      "updatedAt": "2026-12-11T06:15:09Z",
+      "updatedAt": "2026-12-12T03:52:29Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -297,7 +297,7 @@
         "editor",
         "mentions"
       ],
-      "stars": 579,
+      "stars": 578,
       "license": "MIT",
       "updatedAt": "2026-09-01T01:00:35Z",
       "install": {
@@ -360,7 +360,7 @@
       "repoUrl": "https://github.com/Nwflower/dsh-chat-import",
       "category": "integrations",
       "tags": [],
-      "stars": 341,
+      "stars": 340,
       "license": "MIT",
       "updatedAt": "2026-12-09T16:00:10Z",
       "install": {
@@ -444,7 +444,7 @@
       "tags": [],
       "stars": 259,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:43:14Z",
+      "updatedAt": "2026-12-12T18:16:04Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -486,7 +486,7 @@
       "tags": [],
       "stars": 230,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:27:18Z",
+      "updatedAt": "2026-12-12T18:20:28Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -506,7 +506,7 @@
       "tags": [],
       "stars": 223,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:30:43Z",
+      "updatedAt": "2026-12-12T18:25:30Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -569,7 +569,7 @@
         "multi-agent",
         "governance"
       ],
-      "stars": 159,
+      "stars": 160,
       "license": "MIT",
       "updatedAt": "2026-11-22T02:39:37Z",
       "install": {
@@ -593,7 +593,7 @@
       "tags": [],
       "stars": 147,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:28:16Z",
+      "updatedAt": "2026-12-12T18:22:11Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -612,7 +612,7 @@
       "tags": [],
       "stars": 147,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:39:50Z",
+      "updatedAt": "2026-12-12T18:23:10Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -649,7 +649,7 @@
       "repoUrl": "https://github.com/Anionex/dsh-computer-use",
       "category": "web-ui",
       "tags": [],
-      "stars": 117,
+      "stars": 118,
       "license": "MIT",
       "updatedAt": "2026-11-29T06:16:56Z",
       "install": {
@@ -672,7 +672,7 @@
       ],
       "stars": 100,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:47:38Z",
+      "updatedAt": "2026-12-12T18:22:05Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -713,7 +713,7 @@
       "tags": [],
       "stars": 75,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:48:35Z",
+      "updatedAt": "2026-12-12T18:24:03Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -731,9 +731,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-fund-research",
       "category": "tools",
       "tags": [],
-      "stars": 73,
+      "stars": 72,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:27:51Z",
+      "updatedAt": "2026-12-12T18:19:15Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -773,7 +773,7 @@
       "tags": [],
       "stars": 63,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:27:57Z",
+      "updatedAt": "2026-12-12T18:18:14Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -840,7 +840,7 @@
       "tags": [],
       "stars": 56,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:28:01Z",
+      "updatedAt": "2026-12-12T18:17:27Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -848,6 +848,28 @@
         ]
       },
       "notes": "_No response_"
+    },
+    {
+      "slug": "omdsh-dev-dsh-open-in-vscode",
+      "name": "dsh-open-in-vscode",
+      "displayName": "open in vscode",
+      "description": "Open workspace directories in VS Code directly from the web GUI.",
+      "author": "omdsh-dev",
+      "repoUrl": "https://github.com/omdsh-dev/dsh-open-in-vscode",
+      "category": "integrations",
+      "tags": [
+        "vscode",
+        "editor"
+      ],
+      "stars": 53,
+      "license": "MIT",
+      "updatedAt": "2026-08-16T05:24:58Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
     },
     {
       "slug": "alingalingling-ui-status-label",
@@ -869,28 +891,6 @@
       }
     },
     {
-      "slug": "omdsh-dev-dsh-open-in-vscode",
-      "name": "dsh-open-in-vscode",
-      "displayName": "open in vscode",
-      "description": "Open workspace directories in VS Code directly from the web GUI.",
-      "author": "omdsh-dev",
-      "repoUrl": "https://github.com/omdsh-dev/dsh-open-in-vscode",
-      "category": "integrations",
-      "tags": [
-        "vscode",
-        "editor"
-      ],
-      "stars": 52,
-      "license": "MIT",
-      "updatedAt": "2026-08-16T05:24:58Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "perrylink-dsh-session-sync",
       "name": "dsh-session-sync",
       "displayName": "session sync",
@@ -901,7 +901,7 @@
       "tags": [],
       "stars": 51,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:27:09Z",
+      "updatedAt": "2026-12-12T18:26:11Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -930,26 +930,6 @@
       }
     },
     {
-      "slug": "perrylink-dsh-lsp-actions",
-      "name": "dsh-lsp-actions",
-      "displayName": "lsp actions",
-      "description": "LSP action surface over real language servers: diagnostics, formatting, completion, code actions, symbols and rename.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-lsp-actions",
-      "category": "tools",
-      "tags": [],
-      "stars": 43,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:29:50Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
       "slug": "chinesezjc-dsh-interconnect",
       "name": "dsh-interconnect",
       "displayName": "interconnect",
@@ -961,7 +941,7 @@
         "interop",
         "events"
       ],
-      "stars": 43,
+      "stars": 44,
       "license": "MIT",
       "updatedAt": "2026-11-18T06:48:50Z",
       "install": {
@@ -970,6 +950,26 @@
           "web"
         ]
       }
+    },
+    {
+      "slug": "perrylink-dsh-lsp-actions",
+      "name": "dsh-lsp-actions",
+      "displayName": "lsp actions",
+      "description": "LSP action surface over real language servers: diagnostics, formatting, completion, code actions, symbols and rename.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-lsp-actions",
+      "category": "tools",
+      "tags": [],
+      "stars": 43,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-12T18:21:50Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
     },
     {
       "slug": "tommy00748-dsh-theme-cyberpunk2077",
@@ -1003,7 +1003,7 @@
       "tags": [],
       "stars": 37,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:11:32Z",
+      "updatedAt": "2026-12-12T18:16:52Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1023,7 +1023,7 @@
       "tags": [],
       "stars": 35,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:41:54Z",
+      "updatedAt": "2026-12-12T18:21:15Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1055,6 +1055,26 @@
       "notes": "_No response_"
     },
     {
+      "slug": "perrylink-dsh-defend",
+      "name": "dsh-defend",
+      "displayName": "defend",
+      "description": "Prompt-injection, jailbreak and secret-leak defense with allow/ask/block interception and sanitized audit events.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-defend",
+      "category": "agent",
+      "tags": [],
+      "stars": 34,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-12T18:17:45Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
       "slug": "perrylink-dsh-checkpoint-rewind",
       "name": "dsh-checkpoint-rewind",
       "displayName": "checkpoint rewind",
@@ -1065,7 +1085,7 @@
       "tags": [],
       "stars": 34,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T12:57:21Z",
+      "updatedAt": "2026-12-12T18:16:40Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1097,26 +1117,6 @@
       }
     },
     {
-      "slug": "perrylink-dsh-defend",
-      "name": "dsh-defend",
-      "displayName": "defend",
-      "description": "Prompt-injection, jailbreak and secret-leak defense with allow/ask/block interception and sanitized audit events.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-defend",
-      "category": "agent",
-      "tags": [],
-      "stars": 33,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T13:07:45Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
       "slug": "omdsh-dev-dsh-gomoku",
       "name": "dsh-gomoku",
       "displayName": "gomoku",
@@ -1146,7 +1146,7 @@
       "tags": [],
       "stars": 30,
       "license": "MIT",
-      "updatedAt": "2026-11-30T06:18:19Z",
+      "updatedAt": "2026-12-12T07:05:37Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1171,7 +1171,7 @@
       ],
       "stars": 30,
       "license": "MIT",
-      "updatedAt": "2026-11-28T15:30:33Z",
+      "updatedAt": "2026-12-12T13:59:34Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -1194,7 +1194,7 @@
       ],
       "stars": 29,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T12:54:10Z",
+      "updatedAt": "2026-12-12T18:16:56Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1216,7 +1216,7 @@
       ],
       "stars": 28,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:54:17Z",
+      "updatedAt": "2026-12-12T18:21:28Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1320,7 +1320,7 @@
       ],
       "stars": 22,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:46:09Z",
+      "updatedAt": "2026-12-12T18:17:05Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1340,7 +1340,7 @@
       "tags": [],
       "stars": 22,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:56:53Z",
+      "updatedAt": "2026-12-12T06:11:17Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1362,7 +1362,7 @@
       ],
       "stars": 21,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:27:02Z",
+      "updatedAt": "2026-12-12T18:21:59Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1382,7 +1382,7 @@
       "tags": [],
       "stars": 21,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:57:12Z",
+      "updatedAt": "2026-12-12T18:22:32Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1443,7 +1443,7 @@
       "tags": [],
       "stars": 17,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:57:24Z",
+      "updatedAt": "2026-12-12T18:22:46Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1482,7 +1482,7 @@
       "tags": [],
       "stars": 16,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:57:30Z",
+      "updatedAt": "2026-12-12T18:26:08Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1502,7 +1502,7 @@
       "tags": [],
       "stars": 16,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T14:31:23Z",
+      "updatedAt": "2026-12-12T06:11:27Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1546,7 +1546,7 @@
       ],
       "stars": 15,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:45:49Z",
+      "updatedAt": "2026-12-12T18:18:25Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1623,7 +1623,7 @@
       "tags": [],
       "stars": 14,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:45:52Z",
+      "updatedAt": "2026-12-12T18:18:55Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1662,7 +1662,7 @@
       "tags": [],
       "stars": 13,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:43:05Z",
+      "updatedAt": "2026-12-12T18:16:17Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1745,7 +1745,7 @@
       "tags": [],
       "stars": 11,
       "license": "MIT",
-      "updatedAt": "2026-10-31T19:54:51Z",
+      "updatedAt": "2026-12-12T04:26:52Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1764,7 +1764,7 @@
       "tags": [],
       "stars": 10,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:49:41Z",
+      "updatedAt": "2026-12-12T18:20:55Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1985,7 +1985,7 @@
       "tags": [],
       "stars": 6,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:46:05Z",
+      "updatedAt": "2026-12-12T18:25:04Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2031,7 +2031,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-10T18:28:53Z",
+      "updatedAt": "2026-12-11T19:47:40Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2091,7 +2091,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-11T13:46:02Z",
+      "updatedAt": "2026-12-12T18:15:51Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2110,7 +2110,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-01T13:56:17Z",
+      "updatedAt": "2026-12-12T04:19:09Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2151,7 +2151,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T11:39:48Z",
+      "updatedAt": "2026-12-12T18:24:36Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2231,7 +2231,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T02:33:43Z",
+      "updatedAt": "2026-12-12T06:11:36Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2331,7 +2331,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-01T09:24:28Z",
+      "updatedAt": "2026-12-12T04:18:54Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2369,7 +2369,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T11:39:07Z",
+      "updatedAt": "2026-12-12T18:19:39Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2388,7 +2388,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T11:38:31Z",
+      "updatedAt": "2026-12-12T18:15:56Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2533,7 +2533,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T04:23:51Z",
+      "updatedAt": "2026-12-12T18:16:30Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2571,7 +2571,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T11:39:11Z",
+      "updatedAt": "2026-12-12T18:19:53Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2590,7 +2590,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T11:38:34Z",
+      "updatedAt": "2026-12-12T18:15:35Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2609,7 +2609,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-09T11:38:32Z",
+      "updatedAt": "2026-12-12T18:15:46Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2649,7 +2649,7 @@
       ],
       "stars": 3,
       "license": "MIT",
-      "updatedAt": "2026-11-28T16:03:13Z",
+      "updatedAt": "2026-12-12T14:00:35Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2874,7 +2874,7 @@
       "tags": [],
       "stars": 2,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-06T04:09:17Z",
+      "updatedAt": "2026-12-12T18:23:19Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2916,7 +2916,7 @@
       ],
       "stars": 2,
       "license": "MIT",
-      "updatedAt": "2026-11-28T15:15:44Z",
+      "updatedAt": "2026-12-12T13:59:47Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2935,7 +2935,7 @@
       "tags": [],
       "stars": 2,
       "license": "MIT",
-      "updatedAt": "2026-11-28T15:15:37Z",
+      "updatedAt": "2026-12-12T13:59:43Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2961,7 +2961,7 @@
       ],
       "stars": 2,
       "license": "MIT",
-      "updatedAt": "2026-11-28T15:15:38Z",
+      "updatedAt": "2026-12-12T13:59:35Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -2982,7 +2982,7 @@
       "tags": [],
       "stars": 2,
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-11T08:45:57Z",
+      "updatedAt": "2026-12-12T17:01:01Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -3597,7 +3597,7 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "updatedAt": "2026-11-28T16:04:31Z",
+      "updatedAt": "2026-12-12T13:59:44Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3617,7 +3617,7 @@
       "tags": [],
       "stars": 1,
       "license": "MIT",
-      "updatedAt": "2026-11-28T15:15:37Z",
+      "updatedAt": "2026-12-12T13:59:35Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3642,7 +3642,7 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "updatedAt": "2026-11-28T15:15:38Z",
+      "updatedAt": "2026-12-12T13:59:38Z",
       "install": {
         "type": "manual",
         "profiles": [
