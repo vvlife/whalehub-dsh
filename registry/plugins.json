@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-13T17:56:27.579Z",
+  "generatedAt": "2026-12-14T19:31:08.454Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 207,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10799,
+      "stars": 10805,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T17:17:49Z",
+      "updatedAt": "2026-12-14T17:22:15Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 8974,
+      "stars": 9016,
       "license": "MIT",
-      "updatedAt": "2026-12-13T17:08:40Z",
+      "updatedAt": "2026-12-14T19:28:30Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,7 +74,7 @@
         "editor",
         "tui"
       ],
-      "stars": 5479,
+      "stars": 5487,
       "license": "MIT",
       "updatedAt": "2026-12-13T17:18:24Z",
       "install": {
@@ -99,9 +99,9 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3311,
+      "stars": 3327,
       "license": "MIT",
-      "updatedAt": "2026-12-13T17:54:49Z",
+      "updatedAt": "2026-12-13T18:41:35Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -122,9 +122,9 @@
       "tags": [
         "skin"
       ],
-      "stars": 3191,
+      "stars": 3193,
       "license": null,
-      "updatedAt": "2026-12-13T09:28:48Z",
+      "updatedAt": "2026-12-14T03:08:06Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1256,
+      "stars": 1257,
       "license": "MIT",
-      "updatedAt": "2026-12-13T07:34:36Z",
+      "updatedAt": "2026-12-14T18:10:50Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,7 +165,7 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1145,
+      "stars": 1150,
       "license": "MIT",
       "updatedAt": "2026-12-10T02:51:52Z",
       "install": {
@@ -190,7 +190,7 @@
         "ocr",
         "multimodal"
       ],
-      "stars": 959,
+      "stars": 958,
       "license": "MIT",
       "updatedAt": "2026-11-29T06:28:25Z",
       "install": {
@@ -254,7 +254,7 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 595,
+      "stars": 606,
       "license": "MIT",
       "updatedAt": "2026-12-13T07:07:27Z",
       "install": {
@@ -277,7 +277,7 @@
       ],
       "stars": 583,
       "license": "MIT",
-      "updatedAt": "2026-12-13T02:29:56Z",
+      "updatedAt": "2026-12-14T05:37:43Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -341,7 +341,7 @@
         "genui",
         "generative-ui"
       ],
-      "stars": 358,
+      "stars": 357,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-11T14:58:46Z",
       "install": {
@@ -360,9 +360,30 @@
       "repoUrl": "https://github.com/Nwflower/dsh-chat-import",
       "category": "integrations",
       "tags": [],
-      "stars": 341,
+      "stars": 342,
       "license": "MIT",
       "updatedAt": "2026-12-09T16:00:10Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "huiliyi37-dsh-tianshu-tui",
+      "name": "dsh-tianshu-tui",
+      "displayName": "tianshu tui",
+      "description": "DSH terminal UI.",
+      "author": "huiliyi37",
+      "repoUrl": "https://github.com/huiliyi37/dsh-tianshu-tui",
+      "category": "terminal",
+      "tags": [
+        "tui"
+      ],
+      "stars": 324,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-11-22T08:26:27Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -386,27 +407,6 @@
       "stars": 324,
       "license": "MIT",
       "updatedAt": "2026-09-12T13:58:15Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "huiliyi37-dsh-tianshu-tui",
-      "name": "dsh-tianshu-tui",
-      "displayName": "tianshu tui",
-      "description": "DSH terminal UI.",
-      "author": "huiliyi37",
-      "repoUrl": "https://github.com/huiliyi37/dsh-tianshu-tui",
-      "category": "terminal",
-      "tags": [
-        "tui"
-      ],
-      "stars": 323,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-22T08:26:27Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -442,9 +442,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-auto-review",
       "category": "agent",
       "tags": [],
-      "stars": 260,
+      "stars": 261,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:34:38Z",
+      "updatedAt": "2026-12-14T15:48:28Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -467,7 +467,7 @@
       ],
       "stars": 239,
       "license": "MIT",
-      "updatedAt": "2026-12-13T17:29:35Z",
+      "updatedAt": "2026-12-14T18:59:41Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -486,7 +486,7 @@
       "tags": [],
       "stars": 230,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:24:11Z",
+      "updatedAt": "2026-12-14T13:53:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -506,7 +506,7 @@
       "tags": [],
       "stars": 223,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:49:18Z",
+      "updatedAt": "2026-12-14T13:55:31Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -593,7 +593,7 @@
       "tags": [],
       "stars": 148,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T11:34:25Z",
+      "updatedAt": "2026-12-14T15:41:34Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -612,7 +612,7 @@
       "tags": [],
       "stars": 147,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:47:10Z",
+      "updatedAt": "2026-12-14T13:54:21Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -649,7 +649,7 @@
       "repoUrl": "https://github.com/Anionex/dsh-computer-use",
       "category": "web-ui",
       "tags": [],
-      "stars": 118,
+      "stars": 119,
       "license": "MIT",
       "updatedAt": "2026-11-29T06:16:56Z",
       "install": {
@@ -672,7 +672,7 @@
       ],
       "stars": 101,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T10:45:30Z",
+      "updatedAt": "2026-12-14T13:54:11Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -733,7 +733,7 @@
       "tags": [],
       "stars": 72,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T14:06:45Z",
+      "updatedAt": "2026-12-14T13:53:41Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -753,7 +753,7 @@
       "tags": [],
       "stars": 71,
       "license": null,
-      "updatedAt": "2026-11-19T06:10:35Z",
+      "updatedAt": "2026-12-14T17:01:01Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -773,7 +773,7 @@
       "tags": [],
       "stars": 63,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:35:49Z",
+      "updatedAt": "2026-12-14T13:53:34Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -840,7 +840,7 @@
       "tags": [],
       "stars": 56,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:35:11Z",
+      "updatedAt": "2026-12-14T13:53:16Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -919,7 +919,7 @@
       "repoUrl": "https://github.com/weibaohui/skills-management",
       "category": "ecosystem",
       "tags": [],
-      "stars": 47,
+      "stars": 48,
       "license": null,
       "updatedAt": "2026-10-29T01:28:41Z",
       "install": {
@@ -928,6 +928,26 @@
           "web"
         ]
       }
+    },
+    {
+      "slug": "perrylink-dsh-lsp-actions",
+      "name": "dsh-lsp-actions",
+      "displayName": "lsp actions",
+      "description": "LSP action surface over real language servers: diagnostics, formatting, completion, code actions, symbols and rename.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-lsp-actions",
+      "category": "tools",
+      "tags": [],
+      "stars": 44,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-14T13:53:59Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
     },
     {
       "slug": "chinesezjc-dsh-interconnect",
@@ -952,26 +972,6 @@
       }
     },
     {
-      "slug": "perrylink-dsh-lsp-actions",
-      "name": "dsh-lsp-actions",
-      "displayName": "lsp actions",
-      "description": "LSP action surface over real language servers: diagnostics, formatting, completion, code actions, symbols and rename.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-lsp-actions",
-      "category": "tools",
-      "tags": [],
-      "stars": 43,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T13:59:55Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
       "slug": "tommy00748-dsh-theme-cyberpunk2077",
       "name": "dsh-theme-cyberpunk2077",
       "displayName": "theme cyberpunk2077",
@@ -982,7 +982,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 42,
+      "stars": 43,
       "license": null,
       "updatedAt": "2026-08-16T09:41:08Z",
       "install": {
@@ -1003,7 +1003,7 @@
       "tags": [],
       "stars": 37,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:35:56Z",
+      "updatedAt": "2026-12-14T13:52:59Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1023,7 +1023,7 @@
       "tags": [],
       "stars": 35,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T13:59:22Z",
+      "updatedAt": "2026-12-14T13:53:55Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1065,7 +1065,7 @@
       "tags": [],
       "stars": 34,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:35:19Z",
+      "updatedAt": "2026-12-14T13:53:24Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1085,7 +1085,7 @@
       "tags": [],
       "stars": 34,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:34:44Z",
+      "updatedAt": "2026-12-14T13:52:52Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1194,7 +1194,7 @@
       ],
       "stars": 29,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:34:57Z",
+      "updatedAt": "2026-12-14T13:53:05Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1214,7 +1214,7 @@
       "tags": [
         "bridge"
       ],
-      "stars": 28,
+      "stars": 29,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-13T14:28:18Z",
       "install": {
@@ -1320,7 +1320,7 @@
       ],
       "stars": 22,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:35:04Z",
+      "updatedAt": "2026-12-14T13:53:10Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1340,7 +1340,7 @@
       "tags": [],
       "stars": 22,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T13:46:43Z",
+      "updatedAt": "2026-12-14T13:55:42Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1362,7 +1362,7 @@
       ],
       "stars": 21,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:47:03Z",
+      "updatedAt": "2026-12-14T13:54:05Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1382,7 +1382,7 @@
       "tags": [],
       "stars": 21,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T15:18:27Z",
+      "updatedAt": "2026-12-14T13:54:41Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1402,7 +1402,7 @@
       "tags": [],
       "stars": 20,
       "license": "MIT",
-      "updatedAt": "2026-11-18T03:38:24Z",
+      "updatedAt": "2026-12-14T08:46:38Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1482,7 +1482,7 @@
       "tags": [],
       "stars": 16,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:49:32Z",
+      "updatedAt": "2026-12-14T13:55:36Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1662,7 +1662,7 @@
       "tags": [],
       "stars": 13,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T10:26:15Z",
+      "updatedAt": "2026-12-14T13:52:38Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1683,6 +1683,25 @@
       "stars": 13,
       "license": "MIT",
       "updatedAt": "2026-09-11T18:25:33Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "weibaohui-dsh-tasks",
+      "name": "dsh-tasks",
+      "displayName": "tasks",
+      "description": "Scheduled tasks: run a prompt on cron schedules, each run opens a new agent session to do the work, with workspace binding, manual run, session auto-naming, and a fullscreen task management page.",
+      "author": "weibaohui",
+      "repoUrl": "https://github.com/weibaohui/dsh-tasks",
+      "category": "agent",
+      "tags": [],
+      "stars": 12,
+      "license": "MIT",
+      "updatedAt": "2026-10-31T23:15:46Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1716,25 +1735,6 @@
       "notes": "Bundle 插件：dsh plugin add 会自动把 dsh-web-billing 加入 dsh.profile.bundles 后重启 dsh web。可选配置 localProviders（如 dgx-spark-vllm）启用本地模型节省统计。只读端点 /billing/state、/billing/session/<id> 默认仅回环地址可访问。"
     },
     {
-      "slug": "weibaohui-dsh-tasks",
-      "name": "dsh-tasks",
-      "displayName": "tasks",
-      "description": "Scheduled tasks: run a prompt on cron schedules, each run opens a new agent session to do the work, with workspace binding, manual run, session auto-naming, and a fullscreen task management page.",
-      "author": "weibaohui",
-      "repoUrl": "https://github.com/weibaohui/dsh-tasks",
-      "category": "agent",
-      "tags": [],
-      "stars": 11,
-      "license": "MIT",
-      "updatedAt": "2026-10-31T23:15:46Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "busabase-busabase-dsh-plugin",
       "name": "busabase-dsh-plugin",
       "displayName": "busabase dsh plugin",
@@ -1745,7 +1745,7 @@
       "tags": [],
       "stars": 11,
       "license": "MIT",
-      "updatedAt": "2026-12-12T04:26:52Z",
+      "updatedAt": "2026-12-14T15:56:46Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1811,6 +1811,25 @@
       }
     },
     {
+      "slug": "yyfdfsyyf-source-dsh-context-fold",
+      "name": "dsh-context-fold",
+      "displayName": "context fold",
+      "description": "Context folding: spills oversized tool results to on-disk copies with deterministic head/tail markers, keeps a searchable ledger of compaction summaries, and extracts cross-session memories scoped per project; folded content is restored byte-for-byte through one tool call.",
+      "author": "yyfdfsyyf-source",
+      "repoUrl": "https://github.com/yyfdfsyyf-source/dsh-context-fold",
+      "category": "agent",
+      "tags": [],
+      "stars": 9,
+      "license": "MIT",
+      "updatedAt": "2026-11-21T16:29:47Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "weibaohui-dsh-continue",
       "name": "dsh-continue",
       "displayName": "continue",
@@ -1825,25 +1844,6 @@
       "stars": 8,
       "license": "MIT",
       "updatedAt": "2026-11-18T03:38:12Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "yyfdfsyyf-source-dsh-context-fold",
-      "name": "dsh-context-fold",
-      "displayName": "context fold",
-      "description": "Context folding: spills oversized tool results to on-disk copies with deterministic head/tail markers, keeps a searchable ledger of compaction summaries, and extracts cross-session memories scoped per project; folded content is restored byte-for-byte through one tool call.",
-      "author": "yyfdfsyyf-source",
-      "repoUrl": "https://github.com/yyfdfsyyf-source/dsh-context-fold",
-      "category": "agent",
-      "tags": [],
-      "stars": 8,
-      "license": "MIT",
-      "updatedAt": "2026-11-21T16:29:47Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2031,7 +2031,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-12T18:28:57Z",
+      "updatedAt": "2026-12-13T17:58:07Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2129,7 +2129,7 @@
       "tags": [],
       "stars": 5,
       "license": "MIT",
-      "updatedAt": "2026-11-06T09:27:06Z",
+      "updatedAt": "2026-12-14T16:02:21Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2160,6 +2160,25 @@
       }
     },
     {
+      "slug": "perrylink-dsh-hazchem-check",
+      "name": "dsh-hazchem-check",
+      "displayName": "hazchem check",
+      "description": "Hazardous-chemical register check: recomputes stored quantity against the GB 18218-2018 threshold quantities for major-hazard installation identification, flags differences only.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-hazchem-check",
+      "category": "ecosystem",
+      "tags": [],
+      "stars": 5,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-14T13:49:06Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "perrylink-dsh-ppap-check",
       "name": "dsh-ppap-check",
       "displayName": "ppap check",
@@ -2170,7 +2189,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T13:25:55Z",
+      "updatedAt": "2026-12-14T13:51:05Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2359,25 +2378,6 @@
       }
     },
     {
-      "slug": "perrylink-dsh-hazchem-check",
-      "name": "dsh-hazchem-check",
-      "displayName": "hazchem check",
-      "description": "Hazardous-chemical register check: recomputes stored quantity against the GB 18218-2018 threshold quantities for major-hazard installation identification, flags differences only.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-hazchem-check",
-      "category": "ecosystem",
-      "tags": [],
-      "stars": 4,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T13:47:26Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "perrylink-dsh-bid-ca-precheck",
       "name": "dsh-bid-ca-precheck",
       "displayName": "bid ca precheck",
@@ -2388,7 +2388,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:36:52Z",
+      "updatedAt": "2026-12-14T13:46:55Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2533,7 +2533,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T11:41:09Z",
+      "updatedAt": "2026-12-14T13:52:44Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2571,7 +2571,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T12:33:14Z",
+      "updatedAt": "2026-12-14T13:49:18Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2590,7 +2590,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:36:33Z",
+      "updatedAt": "2026-12-14T13:46:46Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2609,7 +2609,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-13T16:20:04Z",
+      "updatedAt": "2026-12-14T13:46:50Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2982,7 +2982,7 @@
       "tags": [],
       "stars": 2,
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-13T16:47:52Z",
+      "updatedAt": "2026-12-14T12:32:13Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -3525,6 +3525,26 @@
       "notes": "- 发送/转发走排队通道：目标会话 AI 忙碌时消息自动入队、当前轮结束后处理，不打断 AI\n- 数据双写：浏览器 localStorage + 宿主文件（DSH 重启/换端口不丢）\n- 入口：输入框上方 dock 快捷按钮 + 侧边栏「灵感便签」双入口（Ctrl+Shift+N 呼出）\n- UI 语言跟随 DSH 界面设置自动切换（zh/en），英文界面显示 Sticky Notes"
     },
     {
+      "slug": "ei-ayw-dsh-word-docs",
+      "name": "dsh-word-docs",
+      "displayName": "word docs",
+      "description": "DeepSeek Harness 的 Word 文档工具:生成、编辑、提取、统计、转 PDF .docx,纯 Python 标准库实现,零依赖。",
+      "author": "Ei-Ayw",
+      "repoUrl": "https://github.com/Ei-Ayw/dsh-word-docs",
+      "category": "tools",
+      "tags": [],
+      "stars": 1,
+      "license": "MIT",
+      "updatedAt": "2026-08-31T04:41:23Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "- 注册 word_docs 工具与 word-docs 技能\n- 本地 link: 安装需软链 ~/.dsh/profiles/node_modules/@deepseek-ai(见 README)\n- 转 PDF 需本机装 LibreOffice 或 pandoc"
+    },
+    {
       "slug": "jovan1666-dsh-commandcode-quota",
       "name": "dsh-commandcode-quota",
       "displayName": "commandcode quota",
@@ -3597,7 +3617,7 @@
       ],
       "stars": 1,
       "license": "MIT",
-      "updatedAt": "2026-12-12T13:59:44Z",
+      "updatedAt": "2026-12-14T05:04:55Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -4302,26 +4322,6 @@
         ]
       },
       "notes": "- 浏览器端:composer 工具行左端出现 📎 按钮(conversation.input.left slot)\n- Host 路由 /dsh-upload/upload,仅同源,默认 50MB 上限\n- 与 dsh-word-docs 搭配 = 上传→处理→产出正式 Word 文档"
-    },
-    {
-      "slug": "ei-ayw-dsh-word-docs",
-      "name": "dsh-word-docs",
-      "displayName": "word docs",
-      "description": "DeepSeek Harness 的 Word 文档工具:生成、编辑、提取、统计、转 PDF .docx,纯 Python 标准库实现,零依赖。",
-      "author": "Ei-Ayw",
-      "repoUrl": "https://github.com/Ei-Ayw/dsh-word-docs",
-      "category": "tools",
-      "tags": [],
-      "stars": 0,
-      "license": "MIT",
-      "updatedAt": "2026-08-31T04:41:23Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "- 注册 word_docs 工具与 word-docs 技能\n- 本地 link: 安装需软链 ~/.dsh/profiles/node_modules/@deepseek-ai(见 README)\n- 转 PDF 需本机装 LibreOffice 或 pandoc"
     },
     {
       "slug": "perrylink-dsh-wechat",
