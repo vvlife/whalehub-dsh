@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-15T23:20:45.874Z",
+  "generatedAt": "2026-12-16T14:34:21.926Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 207,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10821,
+      "stars": 10833,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T16:55:36Z",
+      "updatedAt": "2026-12-16T04:16:45Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 9064,
+      "stars": 9097,
       "license": "MIT",
-      "updatedAt": "2026-12-15T21:52:58Z",
+      "updatedAt": "2026-12-16T14:22:11Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,9 +74,9 @@
         "editor",
         "tui"
       ],
-      "stars": 5493,
+      "stars": 5504,
       "license": "MIT",
-      "updatedAt": "2026-12-13T17:18:24Z",
+      "updatedAt": "2026-12-16T12:10:05Z",
       "install": {
         "type": "npm",
         "package": "dsh-better-sidebar@0.10.2",
@@ -99,7 +99,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3343,
+      "stars": 3353,
       "license": "MIT",
       "updatedAt": "2026-12-13T18:41:35Z",
       "install": {
@@ -122,7 +122,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 3199,
+      "stars": 3203,
       "license": null,
       "updatedAt": "2026-12-15T10:38:02Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1261,
+      "stars": 1272,
       "license": "MIT",
-      "updatedAt": "2026-12-15T18:33:53Z",
+      "updatedAt": "2026-12-16T14:28:01Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,7 +165,7 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1156,
+      "stars": 1158,
       "license": "MIT",
       "updatedAt": "2026-12-15T06:12:40Z",
       "install": {
@@ -190,7 +190,7 @@
         "ocr",
         "multimodal"
       ],
-      "stars": 959,
+      "stars": 958,
       "license": "MIT",
       "updatedAt": "2026-12-15T13:36:19Z",
       "install": {
@@ -235,7 +235,7 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 622,
+      "stars": 621,
       "license": "MIT",
       "updatedAt": "2026-12-13T05:56:18Z",
       "install": {
@@ -254,7 +254,7 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 609,
+      "stars": 611,
       "license": "MIT",
       "updatedAt": "2026-12-13T07:07:27Z",
       "install": {
@@ -275,9 +275,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 581,
+      "stars": 584,
       "license": "MIT",
-      "updatedAt": "2026-12-15T08:23:43Z",
+      "updatedAt": "2026-12-16T04:53:55Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -341,7 +341,7 @@
         "genui",
         "generative-ui"
       ],
-      "stars": 358,
+      "stars": 359,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-11T14:58:46Z",
       "install": {
@@ -360,7 +360,7 @@
       "repoUrl": "https://github.com/Nwflower/dsh-chat-import",
       "category": "integrations",
       "tags": [],
-      "stars": 343,
+      "stars": 344,
       "license": "MIT",
       "updatedAt": "2026-12-09T16:00:10Z",
       "install": {
@@ -442,7 +442,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-auto-review",
       "category": "agent",
       "tags": [],
-      "stars": 261,
+      "stars": 262,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-15T15:18:06Z",
       "install": {
@@ -465,9 +465,9 @@
         "desktop",
         "sidebar"
       ],
-      "stars": 239,
+      "stars": 241,
       "license": "MIT",
-      "updatedAt": "2026-12-15T22:56:36Z",
+      "updatedAt": "2026-12-16T14:14:31Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -506,7 +506,7 @@
       "tags": [],
       "stars": 223,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T15:48:06Z",
+      "updatedAt": "2026-12-16T11:13:14Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -713,7 +713,7 @@
       "tags": [],
       "stars": 75,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T10:46:23Z",
+      "updatedAt": "2026-12-16T10:47:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -733,7 +733,7 @@
       "tags": [],
       "stars": 72,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T00:02:45Z",
+      "updatedAt": "2026-12-16T11:15:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -840,7 +840,7 @@
       "tags": [],
       "stars": 56,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T00:33:41Z",
+      "updatedAt": "2026-12-16T11:18:46Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -963,7 +963,7 @@
       ],
       "stars": 44,
       "license": "MIT",
-      "updatedAt": "2026-11-18T06:48:50Z",
+      "updatedAt": "2026-12-16T10:08:01Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1065,7 +1065,7 @@
       "tags": [],
       "stars": 34,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T00:02:43Z",
+      "updatedAt": "2026-12-16T11:32:44Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1400,7 +1400,7 @@
       "repoUrl": "https://github.com/weibaohui/dsh-sync",
       "category": "integrations",
       "tags": [],
-      "stars": 20,
+      "stars": 21,
       "license": "MIT",
       "updatedAt": "2026-12-14T08:46:38Z",
       "install": {
@@ -2050,7 +2050,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-14T19:32:41Z",
+      "updatedAt": "2026-12-15T23:22:20Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2119,6 +2119,27 @@
       }
     },
     {
+      "slug": "wychmod-dsh-mini-superagent",
+      "name": "dsh-mini-superagent",
+      "displayName": "mini superagent",
+      "description": "Task dispatch from the main session to independent background sub-sessions that return immediately and report back automatically; a sidebar workbench shows concurrency, queueing, batch progress and failure reasons, with cancel, retry and archive. 10 `dispatch_*` tools, zero runtime dependencies, pure ESM. Install: `dsh plugin add dsh-mini-superagent`.",
+      "author": "wychmod",
+      "repoUrl": "https://github.com/wychmod/dsh-mini-superagent",
+      "category": "agent",
+      "tags": [
+        "sidebar"
+      ],
+      "stars": 5,
+      "license": "MIT",
+      "updatedAt": "2026-11-21T16:42:22Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "pandapolo-dsh-voice-call",
       "name": "dsh-voice-call",
       "displayName": "voice call",
@@ -2170,7 +2191,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T11:31:24Z",
+      "updatedAt": "2026-12-16T05:23:10Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2189,7 +2210,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T11:03:45Z",
+      "updatedAt": "2026-12-16T05:25:10Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2298,27 +2319,6 @@
       }
     },
     {
-      "slug": "wychmod-dsh-mini-superagent",
-      "name": "dsh-mini-superagent",
-      "displayName": "mini superagent",
-      "description": "Task dispatch from the main session to independent background sub-sessions that return immediately and report back automatically; a sidebar workbench shows concurrency, queueing, batch progress and failure reasons, with cancel, retry and archive. 10 `dispatch_*` tools, zero runtime dependencies, pure ESM. Install: `dsh plugin add dsh-mini-superagent`.",
-      "author": "wychmod",
-      "repoUrl": "https://github.com/wychmod/dsh-mini-superagent",
-      "category": "agent",
-      "tags": [
-        "sidebar"
-      ],
-      "stars": 4,
-      "license": "MIT",
-      "updatedAt": "2026-11-21T16:42:22Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "yytbit-dsh-plugin-opencode-bridge",
       "name": "dsh-plugin-opencode-bridge",
       "displayName": "plugin opencode bridge",
@@ -2388,7 +2388,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T11:05:46Z",
+      "updatedAt": "2026-12-16T05:21:35Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2571,7 +2571,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T11:22:09Z",
+      "updatedAt": "2026-12-16T05:23:23Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2590,7 +2590,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T11:03:27Z",
+      "updatedAt": "2026-12-16T05:21:23Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2609,7 +2609,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T11:04:43Z",
+      "updatedAt": "2026-12-16T05:21:28Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2669,7 +2669,7 @@
       "tags": [],
       "stars": 3,
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-15T10:09:07Z",
+      "updatedAt": "2026-12-16T14:23:10Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -2853,7 +2853,7 @@
       ],
       "stars": 2,
       "license": "MIT",
-      "updatedAt": "2026-12-10T05:14:12Z",
+      "updatedAt": "2026-12-16T13:00:58Z",
       "install": {
         "type": "github",
         "profiles": [
