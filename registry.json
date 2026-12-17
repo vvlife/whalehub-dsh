@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-16T14:34:21.926Z",
+  "generatedAt": "2026-12-17T10:00:20.443Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 207,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10833,
+      "stars": 10839,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-16T04:16:45Z",
+      "updatedAt": "2026-12-17T05:55:22Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 9097,
+      "stars": 9139,
       "license": "MIT",
-      "updatedAt": "2026-12-16T14:22:11Z",
+      "updatedAt": "2026-12-17T09:43:55Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,7 +74,7 @@
         "editor",
         "tui"
       ],
-      "stars": 5504,
+      "stars": 5510,
       "license": "MIT",
       "updatedAt": "2026-12-16T12:10:05Z",
       "install": {
@@ -99,7 +99,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3353,
+      "stars": 3366,
       "license": "MIT",
       "updatedAt": "2026-12-13T18:41:35Z",
       "install": {
@@ -122,9 +122,9 @@
       "tags": [
         "skin"
       ],
-      "stars": 3203,
+      "stars": 3205,
       "license": null,
-      "updatedAt": "2026-12-15T10:38:02Z",
+      "updatedAt": "2026-12-17T09:56:30Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1272,
+      "stars": 1277,
       "license": "MIT",
-      "updatedAt": "2026-12-16T14:28:01Z",
+      "updatedAt": "2026-12-17T06:27:33Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,7 +165,7 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1158,
+      "stars": 1162,
       "license": "MIT",
       "updatedAt": "2026-12-15T06:12:40Z",
       "install": {
@@ -190,9 +190,9 @@
         "ocr",
         "multimodal"
       ],
-      "stars": 958,
+      "stars": 957,
       "license": "MIT",
-      "updatedAt": "2026-12-15T13:36:19Z",
+      "updatedAt": "2026-12-17T05:40:24Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -216,7 +216,7 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 751,
+      "stars": 753,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-11T14:58:44Z",
       "install": {
@@ -237,7 +237,7 @@
       "tags": [],
       "stars": 621,
       "license": "MIT",
-      "updatedAt": "2026-12-13T05:56:18Z",
+      "updatedAt": "2026-12-16T15:20:35Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -254,7 +254,7 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 611,
+      "stars": 613,
       "license": "MIT",
       "updatedAt": "2026-12-13T07:07:27Z",
       "install": {
@@ -275,9 +275,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 584,
+      "stars": 585,
       "license": "MIT",
-      "updatedAt": "2026-12-16T04:53:55Z",
+      "updatedAt": "2026-12-16T20:06:52Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -444,7 +444,7 @@
       "tags": [],
       "stars": 262,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T15:18:06Z",
+      "updatedAt": "2026-12-17T05:53:13Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -467,7 +467,7 @@
       ],
       "stars": 241,
       "license": "MIT",
-      "updatedAt": "2026-12-16T14:14:31Z",
+      "updatedAt": "2026-12-17T09:40:51Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -486,7 +486,7 @@
       "tags": [],
       "stars": 231,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T15:59:49Z",
+      "updatedAt": "2026-12-17T05:53:29Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -506,7 +506,7 @@
       "tags": [],
       "stars": 223,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-16T11:13:14Z",
+      "updatedAt": "2026-12-17T05:53:24Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -593,7 +593,7 @@
       "tags": [],
       "stars": 147,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T15:40:59Z",
+      "updatedAt": "2026-12-17T05:53:35Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -632,7 +632,7 @@
       "tags": [],
       "stars": 137,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T15:40:15Z",
+      "updatedAt": "2026-12-17T05:53:18Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -670,9 +670,9 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 101,
+      "stars": 100,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T15:41:59Z",
+      "updatedAt": "2026-12-17T05:53:40Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -731,7 +731,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-fund-research",
       "category": "tools",
       "tags": [],
-      "stars": 72,
+      "stars": 73,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-16T11:15:49Z",
       "install": {
@@ -1382,7 +1382,7 @@
       "tags": [],
       "stars": 21,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-15T11:08:04Z",
+      "updatedAt": "2026-12-17T05:53:45Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1453,6 +1453,25 @@
       "notes": "_No response_"
     },
     {
+      "slug": "weibaohui-hermes-loop",
+      "name": "hermes-loop",
+      "displayName": "hermes loop",
+      "description": "Automatic post-conversation retrospective that distills useful experience into reusable skills for the skill library, with approval mode and skill-library governance (archive/restore).",
+      "author": "weibaohui",
+      "repoUrl": "https://github.com/weibaohui/hermes-loop",
+      "category": "agent",
+      "tags": [],
+      "stars": 17,
+      "license": null,
+      "updatedAt": "2026-11-07T08:31:01Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "titanwings-dsh-plannotator",
       "name": "dsh-plannotator",
       "displayName": "plannotator",
@@ -1464,25 +1483,6 @@
       "stars": 16,
       "license": "MIT",
       "updatedAt": "2026-08-25T07:50:25Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "weibaohui-hermes-loop",
-      "name": "hermes-loop",
-      "displayName": "hermes loop",
-      "description": "Automatic post-conversation retrospective that distills useful experience into reusable skills for the skill library, with approval mode and skill-library governance (archive/restore).",
-      "author": "weibaohui",
-      "repoUrl": "https://github.com/weibaohui/hermes-loop",
-      "category": "agent",
-      "tags": [],
-      "stars": 16,
-      "license": null,
-      "updatedAt": "2026-11-07T08:31:01Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1773,6 +1773,27 @@
       }
     },
     {
+      "slug": "yytbit-dsh-plugin-claude-bridge",
+      "name": "dsh-plugin-claude-bridge",
+      "displayName": "plugin claude bridge",
+      "description": "Bridge to Claude.",
+      "author": "YYTbit",
+      "repoUrl": "https://github.com/YYTbit/dsh-plugin-claude-bridge",
+      "category": "integrations",
+      "tags": [
+        "bridge"
+      ],
+      "stars": 10,
+      "license": "MIT",
+      "updatedAt": "2026-08-14T07:48:33Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "weibaohui-dsh-smart-title",
       "name": "dsh-smart-title",
       "displayName": "smart title",
@@ -1844,27 +1865,6 @@
       "stars": 8,
       "license": "MIT",
       "updatedAt": "2026-11-18T03:38:12Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "yytbit-dsh-plugin-claude-bridge",
-      "name": "dsh-plugin-claude-bridge",
-      "displayName": "plugin claude bridge",
-      "description": "Bridge to Claude.",
-      "author": "YYTbit",
-      "repoUrl": "https://github.com/YYTbit/dsh-plugin-claude-bridge",
-      "category": "integrations",
-      "tags": [
-        "bridge"
-      ],
-      "stars": 8,
-      "license": "MIT",
-      "updatedAt": "2026-08-14T07:48:33Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1994,6 +1994,27 @@
       }
     },
     {
+      "slug": "yytbit-dsh-plugin-opencode-bridge",
+      "name": "dsh-plugin-opencode-bridge",
+      "displayName": "plugin opencode bridge",
+      "description": "Bridge to OpenCode.",
+      "author": "YYTbit",
+      "repoUrl": "https://github.com/YYTbit/dsh-plugin-opencode-bridge",
+      "category": "integrations",
+      "tags": [
+        "bridge"
+      ],
+      "stars": 6,
+      "license": "MIT",
+      "updatedAt": "2026-08-14T07:49:51Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "perrylink-dsh-reach",
       "name": "dsh-reach",
       "displayName": "reach",
@@ -2050,7 +2071,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-15T23:22:20Z",
+      "updatedAt": "2026-12-16T14:36:18Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2319,19 +2340,40 @@
       }
     },
     {
-      "slug": "yytbit-dsh-plugin-opencode-bridge",
-      "name": "dsh-plugin-opencode-bridge",
-      "displayName": "plugin opencode bridge",
-      "description": "Bridge to OpenCode.",
+      "slug": "yytbit-dsh-plugin-codex-bridge",
+      "name": "dsh-plugin-codex-bridge",
+      "displayName": "plugin codex bridge",
+      "description": "Bridge to Codex.",
       "author": "YYTbit",
-      "repoUrl": "https://github.com/YYTbit/dsh-plugin-opencode-bridge",
+      "repoUrl": "https://github.com/YYTbit/dsh-plugin-codex-bridge",
       "category": "integrations",
       "tags": [
         "bridge"
       ],
       "stars": 4,
       "license": "MIT",
-      "updatedAt": "2026-08-14T07:49:51Z",
+      "updatedAt": "2026-08-14T07:48:38Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "yytbit-dsh-plugin-pi-bridge",
+      "name": "dsh-plugin-pi-bridge",
+      "displayName": "plugin pi bridge",
+      "description": "Bridge to Pi.",
+      "author": "YYTbit",
+      "repoUrl": "https://github.com/YYTbit/dsh-plugin-pi-bridge",
+      "category": "integrations",
+      "tags": [
+        "bridge"
+      ],
+      "stars": 4,
+      "license": "MIT",
+      "updatedAt": "2026-08-14T07:48:51Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2412,6 +2454,28 @@
       "stars": 4,
       "license": "MIT",
       "updatedAt": "2026-08-19T03:23:19Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "yytbit-dsh-plugin-vision-toolkit",
+      "name": "dsh-plugin-vision-toolkit",
+      "displayName": "plugin vision toolkit",
+      "description": "Vision-toolkit bridge.",
+      "author": "YYTbit",
+      "repoUrl": "https://github.com/YYTbit/dsh-plugin-vision-toolkit",
+      "category": "vision",
+      "tags": [
+        "vision",
+        "bridge"
+      ],
+      "stars": 3,
+      "license": "MIT",
+      "updatedAt": "2026-08-13T15:07:11Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2513,7 +2577,7 @@
       ],
       "stars": 3,
       "license": "MIT",
-      "updatedAt": "2026-10-19T13:31:06Z",
+      "updatedAt": "2026-12-17T08:17:38Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2669,7 +2733,7 @@
       "tags": [],
       "stars": 3,
       "license": "GPL-3.0",
-      "updatedAt": "2026-12-16T14:23:10Z",
+      "updatedAt": "2026-12-17T07:44:06Z",
       "install": {
         "type": "manual",
         "profiles": [
@@ -2751,48 +2815,6 @@
       "stars": 2,
       "license": "MIT",
       "updatedAt": "2026-10-29T01:28:22Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "yytbit-dsh-plugin-codex-bridge",
-      "name": "dsh-plugin-codex-bridge",
-      "displayName": "plugin codex bridge",
-      "description": "Bridge to Codex.",
-      "author": "YYTbit",
-      "repoUrl": "https://github.com/YYTbit/dsh-plugin-codex-bridge",
-      "category": "integrations",
-      "tags": [
-        "bridge"
-      ],
-      "stars": 2,
-      "license": "MIT",
-      "updatedAt": "2026-08-14T07:48:38Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "yytbit-dsh-plugin-pi-bridge",
-      "name": "dsh-plugin-pi-bridge",
-      "displayName": "plugin pi bridge",
-      "description": "Bridge to Pi.",
-      "author": "YYTbit",
-      "repoUrl": "https://github.com/YYTbit/dsh-plugin-pi-bridge",
-      "category": "integrations",
-      "tags": [
-        "bridge"
-      ],
-      "stars": 2,
-      "license": "MIT",
-      "updatedAt": "2026-08-14T07:48:51Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3046,28 +3068,6 @@
       "stars": 1,
       "license": "MIT",
       "updatedAt": "2026-08-17T13:17:36Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "yytbit-dsh-plugin-vision-toolkit",
-      "name": "dsh-plugin-vision-toolkit",
-      "displayName": "plugin vision toolkit",
-      "description": "Vision-toolkit bridge.",
-      "author": "YYTbit",
-      "repoUrl": "https://github.com/YYTbit/dsh-plugin-vision-toolkit",
-      "category": "vision",
-      "tags": [
-        "vision",
-        "bridge"
-      ],
-      "stars": 1,
-      "license": "MIT",
-      "updatedAt": "2026-08-13T15:07:11Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3745,7 +3745,7 @@
       "tags": [],
       "stars": 0,
       "license": "MIT",
-      "updatedAt": "2026-10-14T06:20:17Z",
+      "updatedAt": "2026-12-17T08:17:45Z",
       "install": {
         "type": "github",
         "profiles": [
