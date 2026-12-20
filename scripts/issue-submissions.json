@@ -751,5 +751,31 @@
       ],
       "command": "dsh plugin --profile web add https://github.com/daniei-chen/dsh-obsidian-prism/releases/download/v0.0.7/dsh-obsidian-prism-0.0.7.tgz"
     }
+  },
+  {
+    "fullName": "pu-han/recallnest",
+    "category": "tools",
+    "tagline": "DeepSeek Harness 的本地长期记忆：16 个模型工具、4 路召回、自动召回注入、衰减与巩固、审计链与可选静态加密，数据留在本机。",
+    "install": {
+      "type": "npm",
+      "package": "@pu-han/recallnest@0.0.4",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "- 需要 Node >= 22.13.0；已在 DSH 0.3.0-rc.4、Termux/Android aarch64 验证。\n- 无向量后端时自动退化为纯词法检索；语义检索需本地 bge-m3 或 OpenAI 兼容向量端点。\n- 仓库已从 `HANPU5838/recallnest` 改名为 `pu-han/recallnest`，旧地址会重定向。"
+  },
+  {
+    "fullName": "asknico/dsh-widescreen-chat",
+    "category": "web-ui",
+    "tagline": "移除 DeepSeek Harness 对话页的 920px 内容宽度上限，让正文、输入框与停靠卡片铺满整列；关闭插件即可恢复官方宽度。",
+    "install": {
+      "type": "npm",
+      "package": "dsh-widescreen-chat",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "- 兼容范围 `>=0.3.0-rc.4 <0.4.0`，已在 DSH Desktop 0.3.0-rc.4（Windows，Node.js 20+）测试。其他宿主版本和系统未验证。\n- 纯 ESM、零依赖、无构建与安装脚本、无网络请求、不读写文件或凭据。仅调整对话页内容宽度，关闭/卸载即恢复官方布局。\n- MIT，公开仓库，已设置 `dsh-plugin` topic 与 `dsh.bundle.patch`；源码：https://github.com/asknico/dsh-widescreen-chat ，npm：https://www.npmjs.com/package/dsh-widescreen-chat"
   }
 ]
