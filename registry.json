@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-21T10:47:12.408Z",
+  "generatedAt": "2026-12-22T10:24:57.944Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 209,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10869,
+      "stars": 10873,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:42:42Z",
+      "updatedAt": "2026-12-22T10:05:19Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 9265,
+      "stars": 9297,
       "license": "MIT",
-      "updatedAt": "2026-12-21T10:15:56Z",
+      "updatedAt": "2026-12-22T09:08:13Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,9 +74,9 @@
         "editor",
         "tui"
       ],
-      "stars": 5545,
+      "stars": 5549,
       "license": "MIT",
-      "updatedAt": "2026-12-21T08:20:10Z",
+      "updatedAt": "2026-12-22T10:09:48Z",
       "install": {
         "type": "npm",
         "package": "dsh-better-sidebar@0.10.2",
@@ -99,7 +99,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3419,
+      "stars": 3438,
       "license": "MIT",
       "updatedAt": "2026-12-13T18:41:35Z",
       "install": {
@@ -122,7 +122,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 3212,
+      "stars": 3214,
       "license": null,
       "updatedAt": "2026-12-17T11:56:54Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1299,
+      "stars": 1303,
       "license": "MIT",
-      "updatedAt": "2026-12-18T18:35:15Z",
+      "updatedAt": "2026-12-22T02:19:37Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,9 +165,9 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1174,
+      "stars": 1177,
       "license": "MIT",
-      "updatedAt": "2026-12-21T09:08:02Z",
+      "updatedAt": "2026-12-22T07:38:29Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -190,7 +190,7 @@
         "ocr",
         "multimodal"
       ],
-      "stars": 962,
+      "stars": 961,
       "license": "MIT",
       "updatedAt": "2026-12-19T15:14:04Z",
       "install": {
@@ -216,7 +216,7 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 753,
+      "stars": 754,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-11T14:58:44Z",
       "install": {
@@ -235,9 +235,9 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 644,
+      "stars": 649,
       "license": "MIT",
-      "updatedAt": "2026-12-20T03:21:59Z",
+      "updatedAt": "2026-12-22T03:01:10Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -254,7 +254,7 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 624,
+      "stars": 625,
       "license": "MIT",
       "updatedAt": "2026-12-16T15:20:35Z",
       "install": {
@@ -275,9 +275,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 583,
+      "stars": 585,
       "license": "MIT",
-      "updatedAt": "2026-12-20T15:54:22Z",
+      "updatedAt": "2026-12-21T19:59:43Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -319,7 +319,7 @@
         "skin",
         "desktop"
       ],
-      "stars": 424,
+      "stars": 425,
       "license": "MIT",
       "updatedAt": "2026-10-30T13:15:27Z",
       "install": {
@@ -341,7 +341,7 @@
         "genui",
         "generative-ui"
       ],
-      "stars": 359,
+      "stars": 360,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-11T14:58:46Z",
       "install": {
@@ -360,30 +360,9 @@
       "repoUrl": "https://github.com/Nwflower/dsh-chat-import",
       "category": "integrations",
       "tags": [],
-      "stars": 348,
+      "stars": 349,
       "license": "MIT",
       "updatedAt": "2026-12-09T16:00:10Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "huiliyi37-dsh-tianshu-tui",
-      "name": "dsh-tianshu-tui",
-      "displayName": "tianshu tui",
-      "description": "DSH terminal UI.",
-      "author": "huiliyi37",
-      "repoUrl": "https://github.com/huiliyi37/dsh-tianshu-tui",
-      "category": "terminal",
-      "tags": [
-        "tui"
-      ],
-      "stars": 324,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-11-22T08:26:27Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -415,6 +394,27 @@
       }
     },
     {
+      "slug": "huiliyi37-dsh-tianshu-tui",
+      "name": "dsh-tianshu-tui",
+      "displayName": "tianshu tui",
+      "description": "DSH terminal UI.",
+      "author": "huiliyi37",
+      "repoUrl": "https://github.com/huiliyi37/dsh-tianshu-tui",
+      "category": "terminal",
+      "tags": [
+        "tui"
+      ],
+      "stars": 323,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-11-22T08:26:27Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "zseven-w-dsh-openpencil",
       "name": "dsh-openpencil",
       "displayName": "openpencil",
@@ -423,7 +423,7 @@
       "repoUrl": "https://github.com/ZSeven-W/dsh-openpencil",
       "category": "web-ui",
       "tags": [],
-      "stars": 273,
+      "stars": 274,
       "license": "MIT",
       "updatedAt": "2026-12-18T19:33:15Z",
       "install": {
@@ -444,7 +444,7 @@
       "tags": [],
       "stars": 262,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:33:21Z",
+      "updatedAt": "2026-12-21T11:45:06Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -467,7 +467,7 @@
       ],
       "stars": 242,
       "license": "MIT",
-      "updatedAt": "2026-12-21T10:25:38Z",
+      "updatedAt": "2026-12-22T10:03:22Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -486,7 +486,7 @@
       "tags": [],
       "stars": 231,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:35:45Z",
+      "updatedAt": "2026-12-21T11:53:52Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -506,7 +506,7 @@
       "tags": [],
       "stars": 223,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:41:57Z",
+      "updatedAt": "2026-12-21T20:46:09Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -593,7 +593,7 @@
       "tags": [],
       "stars": 147,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:39:06Z",
+      "updatedAt": "2026-12-21T11:54:12Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -610,7 +610,7 @@
       "repoUrl": "https://github.com/Renzic-Stone/DSH-EasyRewrite",
       "category": "web-ui",
       "tags": [],
-      "stars": 143,
+      "stars": 144,
       "license": "MIT",
       "updatedAt": "2026-11-12T12:51:49Z",
       "install": {
@@ -632,7 +632,7 @@
       "tags": [],
       "stars": 139,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:45:16Z",
+      "updatedAt": "2026-12-21T20:57:50Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -649,7 +649,7 @@
       "repoUrl": "https://github.com/Anionex/dsh-computer-use",
       "category": "web-ui",
       "tags": [],
-      "stars": 122,
+      "stars": 124,
       "license": "MIT",
       "updatedAt": "2026-12-19T15:08:08Z",
       "install": {
@@ -670,9 +670,9 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 100,
+      "stars": 101,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:42:25Z",
+      "updatedAt": "2026-12-21T11:54:11Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -713,7 +713,7 @@
       "tags": [],
       "stars": 75,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:34:09Z",
+      "updatedAt": "2026-12-21T12:13:09Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -733,7 +733,7 @@
       "tags": [],
       "stars": 73,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:39:36Z",
+      "updatedAt": "2026-12-21T11:53:35Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -773,7 +773,7 @@
       "tags": [],
       "stars": 63,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:35:53Z",
+      "updatedAt": "2026-12-21T11:53:21Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -840,7 +840,7 @@
       "tags": [],
       "stars": 56,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:44:04Z",
+      "updatedAt": "2026-12-21T16:26:16Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -872,6 +872,26 @@
       }
     },
     {
+      "slug": "perrylink-dsh-session-sync",
+      "name": "dsh-session-sync",
+      "displayName": "session sync",
+      "description": "Cross-device session sync over a dedicated git mirror with append-only, keep-both conflict resolution.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-session-sync",
+      "category": "integrations",
+      "tags": [],
+      "stars": 52,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-21T12:04:31Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
       "slug": "alingalingling-ui-status-label",
       "name": "ui-status-label",
       "displayName": "ui status label",
@@ -889,26 +909,6 @@
           "web"
         ]
       }
-    },
-    {
-      "slug": "perrylink-dsh-session-sync",
-      "name": "dsh-session-sync",
-      "displayName": "session sync",
-      "description": "Cross-device session sync over a dedicated git mirror with append-only, keep-both conflict resolution.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-session-sync",
-      "category": "integrations",
-      "tags": [],
-      "stars": 51,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:39:50Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
     },
     {
       "slug": "weibaohui-skills-management",
@@ -940,7 +940,7 @@
       "tags": [],
       "stars": 44,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:39:16Z",
+      "updatedAt": "2026-12-21T11:54:14Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1003,7 +1003,27 @@
       "tags": [],
       "stars": 37,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T04:49:42Z",
+      "updatedAt": "2026-12-21T11:52:55Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
+      "slug": "perrylink-dsh-defend",
+      "name": "dsh-defend",
+      "displayName": "defend",
+      "description": "Prompt-injection, jailbreak and secret-leak defense with allow/ask/block interception and sanitized audit events.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-defend",
+      "category": "agent",
+      "tags": [],
+      "stars": 36,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-21T11:53:09Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1023,27 +1043,7 @@
       "tags": [],
       "stars": 35,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:36:40Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
-      "slug": "perrylink-dsh-defend",
-      "name": "dsh-defend",
-      "displayName": "defend",
-      "description": "Prompt-injection, jailbreak and secret-leak defense with allow/ask/block interception and sanitized audit events.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-defend",
-      "category": "agent",
-      "tags": [],
-      "stars": 35,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T02:35:40Z",
+      "updatedAt": "2026-12-21T11:53:57Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1085,7 +1085,7 @@
       "tags": [],
       "stars": 35,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:31:50Z",
+      "updatedAt": "2026-12-21T12:01:02Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1167,7 +1167,7 @@
       ],
       "stars": 29,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T04:49:42Z",
+      "updatedAt": "2026-12-21T11:52:54Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1189,7 +1189,7 @@
       ],
       "stars": 29,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:39:50Z",
+      "updatedAt": "2026-12-21T15:56:08Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1320,7 +1320,7 @@
       ],
       "stars": 22,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T06:04:41Z",
+      "updatedAt": "2026-12-21T11:53:00Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1340,7 +1340,7 @@
       "tags": [],
       "stars": 22,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T04:56:49Z",
+      "updatedAt": "2026-12-21T12:13:40Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1362,7 +1362,7 @@
       ],
       "stars": 22,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:33:01Z",
+      "updatedAt": "2026-12-21T11:54:07Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1382,7 +1382,7 @@
       "tags": [],
       "stars": 21,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:33:46Z",
+      "updatedAt": "2026-12-21T11:54:18Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1443,7 +1443,7 @@
       "tags": [],
       "stars": 17,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T04:53:49Z",
+      "updatedAt": "2026-12-21T12:03:54Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1482,7 +1482,7 @@
       "tags": [],
       "stars": 17,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:39:39Z",
+      "updatedAt": "2026-12-21T12:04:30Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1540,7 +1540,7 @@
       "tags": [],
       "stars": 16,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T04:57:11Z",
+      "updatedAt": "2026-12-21T12:13:51Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1584,7 +1584,7 @@
       ],
       "stars": 15,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T02:36:03Z",
+      "updatedAt": "2026-12-21T11:53:20Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1623,7 +1623,7 @@
       "tags": [],
       "stars": 14,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T10:31:18Z",
+      "updatedAt": "2026-12-21T11:53:27Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1662,7 +1662,7 @@
       "tags": [],
       "stars": 13,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T02:33:43Z",
+      "updatedAt": "2026-12-21T11:52:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1764,7 +1764,7 @@
       "tags": [],
       "stars": 10,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T01:51:29Z",
+      "updatedAt": "2026-12-21T11:53:56Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1985,7 +1985,7 @@
       "tags": [],
       "stars": 6,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T02:32:46Z",
+      "updatedAt": "2026-12-21T12:03:20Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2025,7 +2025,7 @@
       "tags": [],
       "stars": 6,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T06:05:25Z",
+      "updatedAt": "2026-12-21T12:04:14Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2071,7 +2071,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-20T09:33:06Z",
+      "updatedAt": "2026-12-21T10:50:01Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2093,7 +2093,7 @@
       "tags": [],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-19T14:53:06Z",
+      "updatedAt": "2026-12-22T09:08:31Z",
       "install": {
         "type": "npm",
         "package": "@pu-han/recallnest@0.0.4",
@@ -2233,7 +2233,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T05:09:36Z",
+      "updatedAt": "2026-12-21T12:03:41Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2252,7 +2252,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T05:10:43Z",
+      "updatedAt": "2026-12-21T12:13:14Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2332,7 +2332,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T02:13:31Z",
+      "updatedAt": "2026-12-21T12:13:52Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2432,7 +2432,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T04:49:42Z",
+      "updatedAt": "2026-12-21T11:52:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2489,7 +2489,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T05:08:51Z",
+      "updatedAt": "2026-12-21T11:52:44Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2676,7 +2676,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T05:09:58Z",
+      "updatedAt": "2026-12-21T12:03:44Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2695,7 +2695,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T05:08:51Z",
+      "updatedAt": "2026-12-21T12:03:23Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2714,7 +2714,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T05:08:51Z",
+      "updatedAt": "2026-12-21T12:03:21Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2834,6 +2834,25 @@
       "stars": 2,
       "license": "MIT",
       "updatedAt": "2026-11-16T02:07:55Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "lizhijie429-dsh-root-temp-guard",
+      "name": "dsh-root-temp-guard",
+      "displayName": "root temp guard",
+      "description": "Host plugin that blocks tool calls creating temporary files/dirs in the workspace root (argument + resolved-target layers, incl. `apply_patch`), sweeps new root entries into `tmp/_quarantine` at turn end, and ships a live-saving graphical settings page. Install: `dsh plugin --profile web add dsh-root-temp-guard`.",
+      "author": "lizhijie429",
+      "repoUrl": "https://github.com/lizhijie429/dsh-root-temp-guard",
+      "category": "tools",
+      "tags": [],
+      "stars": 2,
+      "license": "MIT",
+      "updatedAt": "2026-12-22T01:15:06Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2975,7 +2994,7 @@
       "tags": [],
       "stars": 2,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T04:28:59Z",
+      "updatedAt": "2026-12-21T11:54:20Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3169,26 +3188,7 @@
       ],
       "stars": 1,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-21T08:44:50Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "lizhijie429-dsh-root-temp-guard",
-      "name": "dsh-root-temp-guard",
-      "displayName": "root temp guard",
-      "description": "Host plugin that blocks tool calls creating temporary files/dirs in the workspace root (argument + resolved-target layers, incl. `apply_patch`), sweeps new root entries into `tmp/_quarantine` at turn end, and ships a live-saving graphical settings page. Install: `dsh plugin --profile web add dsh-root-temp-guard`.",
-      "author": "lizhijie429",
-      "repoUrl": "https://github.com/lizhijie429/dsh-root-temp-guard",
-      "category": "tools",
-      "tags": [],
-      "stars": 1,
-      "license": "MIT",
-      "updatedAt": "2026-12-20T11:14:42Z",
+      "updatedAt": "2026-12-22T02:38:34Z",
       "install": {
         "type": "github",
         "profiles": [
