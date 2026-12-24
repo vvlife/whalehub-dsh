@@ -1037,5 +1037,252 @@
       ]
     },
     "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-einvoice",
+    "category": "tools",
+    "tagline": "给会计/出纳：把电子发票（数电票/OFD/XML）入库、解析、去重并本地归档，核对发票要素与重复报销。 E-invoice (OFD/XML) ingest, dedupe and archive.",
+    "install": {
+      "type": "npm",
+      "package": "dsh-einvoice",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-drill-script-check",
+    "category": "tools",
+    "tagline": "DeepSeek Harness 插件 — 应急演练脚本核对：依据《生产安全事故应急演练基本规范》。仅提示差异，不作出定性结论。",
+    "install": {
+      "type": "npm",
+      "package": "dsh-drill-script-check",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-docx-redline",
+    "category": "tools",
+    "tagline": "[FROZEN 2026-10-31] DOCX structure inspection, byte-exact roundtrip and limited exact-run text replace.",
+    "install": {
+      "type": "npm",
+      "package": "dsh-docx-redline",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-dmp",
+    "category": "tools",
+    "tagline": "Data-management-plan tooling for DeepSeek Harness: a ten-section scaffold with prompts, completeness/consistency checks (datasets, personal data, open-sharing conflicts, retention minimum, backup, repository/license/DOI, contact), Markdown/JSON/SARIF export. Checks are internal consistency checks, not funder-template certification; no network, no f",
+    "install": {
+      "type": "npm",
+      "package": "dsh-dmp",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-dida",
+    "category": "tools",
+    "tagline": "TickTick / Dida365 task bridge for DeepSeek Harness: Session-header task panel, agent tools and settings card.",
+    "install": {
+      "type": "npm",
+      "package": "dsh-dida",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-demurrage-ledger",
+    "category": "tools",
+    "tagline": "DeepSeek Harness 插件 — 滞期费台账核对：依据《表示货币的代码》（承运人运价本与运输合同（无国家标准））。仅提示差异，不作出定性结论。",
+    "install": {
+      "type": "npm",
+      "package": "dsh-demurrage-ledger",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-dataset-card",
+    "category": "tools",
+    "tagline": "Dataset documentation for DeepSeek Harness: bounded CSV/TSV/JSON/JSONL profiling (types, missingness, cardinality), redacted PII detection by column name and value pattern (emails, phones, national IDs, IPs), a Datasheet-style card with missing-section warnings, Markdown/JSON/SARIF output and REP evidence that stores the analysis but never the raw",
+    "install": {
+      "type": "npm",
+      "package": "dsh-dataset-card",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-customs-doc-check",
+    "category": "tools",
+    "tagline": "DeepSeek Harness 插件 — 报关单证核对：依据《中华人民共和国海关进出口货物报关单填制规范》《表示货币的代码》。仅提示差异，不作出定性结论。",
+    "install": {
+      "type": "npm",
+      "package": "dsh-customs-doc-check",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-contract-suite",
+    "category": "tools",
+    "tagline": "Contract suite: one-command install for dsh-legal-intake and dsh-legal-clause.",
+    "install": {
+      "type": "npm",
+      "package": "dsh-contract-suite",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-contract-renewal",
+    "category": "tools",
+    "tagline": "dsh-contract-renewal for DSH",
+    "install": {
+      "type": "npm",
+      "package": "dsh-contract-renewal",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-construction-doc-check",
+    "category": "tools",
+    "tagline": "扫描施工项目资料目录，报告缺哪些规定资料、哪些像是过期版本、哪些文件是空的。",
+    "install": {
+      "type": "npm",
+      "package": "dsh-construction-doc-check",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-community-bench",
+    "category": "tools",
+    "tagline": "[FROZEN 2026-10-31] In-app Community Bench tab for DeepSeek Harness: reads the public task-conditioned registry; no local scoring.",
+    "install": {
+      "type": "npm",
+      "package": "dsh-community-bench",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-codemod",
+    "category": "tools",
+    "tagline": "Migration codemods for DeepSeek Harness plugin APIs.",
+    "install": {
+      "type": "npm",
+      "package": "dsh-codemod",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-clinic",
+    "category": "tools",
+    "tagline": "Diagnostics, recovery, and readiness checks for DeepSeek Harness plugins.",
+    "install": {
+      "type": "npm",
+      "package": "dsh-clinic",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-cite-verify",
+    "category": "tools",
+    "tagline": "Verify that a citation exists and that its metadata is right, for DeepSeek Harness: DOI / PMID / arXiv / BibTeX resolution through Crossref, PubMed and arXiv, field-by-field metadata comparison, version/duplicate/retraction observations, content-addressed response snapshots and a REP v1 evidence record. not_found is reported as skipped, never as fa",
+    "install": {
+      "type": "npm",
+      "package": "dsh-cite-verify",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-check-pack",
+    "category": "tools",
+    "tagline": "One-command installer for the 53-checker PerryLink compliance suite for DeepSeek Harness.",
+    "install": {
+      "type": "npm",
+      "package": "dsh-check-pack",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-canteen-retention-check",
+    "category": "tools",
+    "tagline": "核对食堂留样台账：四要素是否齐全、留样量是否达 125 克、是否冷藏满 48 小时、是否残留模板占位符。",
+    "install": {
+      "type": "npm",
+      "package": "dsh-canteen-retention-check",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-bid-qual-check",
+    "category": "tools",
+    "tagline": "DeepSeek Harness 插件 — 投标人资格条件核对表：依据《中华人民共和国招标投标法》《中华人民共和国招标投标法实施条例》（1999年8月30日通过，2017年12月27日修正、国务院令第613号）。仅提示差异，不作出定性结论。",
+    "install": {
+      "type": "npm",
+      "package": "dsh-bid-qual-check",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "PerryLink/dsh-bankrec",
+    "category": "tools",
+    "tagline": "Bank statement ingest, CAMT.053/MT940 reconciliation and 3-sheet workpaper.",
+    "install": {
+      "type": "npm",
+      "package": "dsh-bankrec",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
   }
 ]
