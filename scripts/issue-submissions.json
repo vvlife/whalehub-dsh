@@ -1569,5 +1569,17 @@
       ]
     },
     "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+  },
+  {
+    "fullName": "realmcu/dsh-honeygui-designer",
+    "category": "tools",
+    "tagline": "在 DSH 右侧栏打开 HoneyGUI 浏览器设计器，直接编辑本机 HoneyGUI 工程，并支持 HML 校验、生成 C 源码、本机编译与仿真。",
+    "install": {
+      "type": "github",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "- DSH `>=0.2.2-rc.2`，Node.js `>=20`。\n- 插件根目录 `package.json` 声明 `dsh.bundle.patch`，入口 `cordis.patch.yml` 插入 `honeygui-designer` 行。\n- 本机编译/仿真需要 `scons` 和 `gcc`；设计器面板本身不依赖它们。\n- 插件在本机 `127.0.0.1` 上启动一个服务（默认端口 39300，被占用时顺延），用于在 DSH 右侧栏加载 HoneyGUI 设计器。\n- 也可以添加自有插件索引安装：https://realmcu.github.io/dsh-honeygui-designer/market/index.json\n- 仓库 README 已说明安装、配置和用法：https://github.com/realmcu/dsh-honeygui-designer#readme"
   }
 ]

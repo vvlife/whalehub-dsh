@@ -1,8 +1,8 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-27T10:27:46.765Z",
+  "generatedAt": "2026-12-28T11:45:51.035Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
-  "pluginCount": 270,
+  "pluginCount": 271,
   "plugins": [
     {
       "slug": "zhu1090093659-dsh-web-ui",
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10902,
+      "stars": 10914,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T07:18:18Z",
+      "updatedAt": "2026-12-28T10:03:12Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 9808,
+      "stars": 9852,
       "license": "MIT",
-      "updatedAt": "2026-12-27T10:06:24Z",
+      "updatedAt": "2026-12-28T10:49:36Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,9 +74,9 @@
         "editor",
         "tui"
       ],
-      "stars": 5584,
+      "stars": 5589,
       "license": "MIT",
-      "updatedAt": "2026-12-27T08:15:28Z",
+      "updatedAt": "2026-12-27T18:00:12Z",
       "install": {
         "type": "npm",
         "package": "dsh-better-sidebar@0.10.2",
@@ -99,7 +99,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3486,
+      "stars": 3499,
       "license": "MIT",
       "updatedAt": "2026-12-22T14:22:01Z",
       "install": {
@@ -122,7 +122,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 3223,
+      "stars": 3229,
       "license": null,
       "updatedAt": "2026-12-27T07:51:27Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1351,
+      "stars": 1367,
       "license": "MIT",
-      "updatedAt": "2026-12-27T07:12:35Z",
+      "updatedAt": "2026-12-27T13:47:49Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,9 +165,9 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1195,
+      "stars": 1198,
       "license": "MIT",
-      "updatedAt": "2026-12-27T09:53:51Z",
+      "updatedAt": "2026-12-28T02:06:17Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -235,9 +235,9 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 668,
+      "stars": 670,
       "license": "MIT",
-      "updatedAt": "2026-12-24T02:32:21Z",
+      "updatedAt": "2026-12-28T07:35:20Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -256,9 +256,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 653,
+      "stars": 660,
       "license": "MIT",
-      "updatedAt": "2026-12-27T04:27:33Z",
+      "updatedAt": "2026-12-27T17:11:52Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -275,7 +275,7 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 631,
+      "stars": 633,
       "license": "MIT",
       "updatedAt": "2026-12-25T12:43:27Z",
       "install": {
@@ -319,7 +319,7 @@
         "skin",
         "desktop"
       ],
-      "stars": 425,
+      "stars": 426,
       "license": "MIT",
       "updatedAt": "2026-10-30T13:15:27Z",
       "install": {
@@ -341,7 +341,7 @@
         "genui",
         "generative-ui"
       ],
-      "stars": 360,
+      "stars": 361,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-11T14:58:46Z",
       "install": {
@@ -360,7 +360,7 @@
       "repoUrl": "https://github.com/Nwflower/dsh-chat-import",
       "category": "integrations",
       "tags": [],
-      "stars": 353,
+      "stars": 352,
       "license": "MIT",
       "updatedAt": "2026-12-27T07:50:18Z",
       "install": {
@@ -404,7 +404,7 @@
         "macos",
         "sidebar"
       ],
-      "stars": 320,
+      "stars": 319,
       "license": "MIT",
       "updatedAt": "2026-09-12T13:58:15Z",
       "install": {
@@ -425,7 +425,7 @@
       "tags": [],
       "stars": 276,
       "license": "MIT",
-      "updatedAt": "2026-12-18T19:33:15Z",
+      "updatedAt": "2026-12-27T16:17:56Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -442,9 +442,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-auto-review",
       "category": "agent",
       "tags": [],
-      "stars": 262,
+      "stars": 263,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:21:26Z",
+      "updatedAt": "2026-12-28T00:56:24Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -467,7 +467,7 @@
       ],
       "stars": 243,
       "license": "MIT",
-      "updatedAt": "2026-12-27T10:08:52Z",
+      "updatedAt": "2026-12-28T11:16:22Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -484,9 +484,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-industry-research",
       "category": "tools",
       "tags": [],
-      "stars": 232,
+      "stars": 233,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:29:29Z",
+      "updatedAt": "2026-12-28T09:43:54Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -504,9 +504,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-research-report",
       "category": "tools",
       "tags": [],
-      "stars": 223,
+      "stars": 224,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:37:33Z",
+      "updatedAt": "2026-12-27T17:26:26Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -591,9 +591,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-memento",
       "category": "tools",
       "tags": [],
-      "stars": 148,
+      "stars": 149,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:32:17Z",
+      "updatedAt": "2026-12-28T07:18:10Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -610,7 +610,7 @@
       "repoUrl": "https://github.com/Renzic-Stone/DSH-EasyRewrite",
       "category": "web-ui",
       "tags": [],
-      "stars": 144,
+      "stars": 145,
       "license": "MIT",
       "updatedAt": "2026-11-12T12:51:49Z",
       "install": {
@@ -630,9 +630,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-permission-rules",
       "category": "agent",
       "tags": [],
-      "stars": 140,
+      "stars": 141,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:33:58Z",
+      "updatedAt": "2026-12-27T23:58:01Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -670,9 +670,9 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 102,
+      "stars": 103,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:32:06Z",
+      "updatedAt": "2026-12-28T04:56:36Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -692,7 +692,7 @@
         "notification",
         "desktop"
       ],
-      "stars": 94,
+      "stars": 95,
       "license": "MIT",
       "updatedAt": "2026-09-01T01:00:44Z",
       "install": {
@@ -711,9 +711,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-plugin-guide",
       "category": "ecosystem",
       "tags": [],
-      "stars": 77,
+      "stars": 78,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:34:55Z",
+      "updatedAt": "2026-12-27T17:15:43Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -731,9 +731,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-fund-research",
       "category": "tools",
       "tags": [],
-      "stars": 73,
+      "stars": 74,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:27:36Z",
+      "updatedAt": "2026-12-28T02:17:45Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -771,9 +771,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-doublecheck",
       "category": "tools",
       "tags": [],
-      "stars": 63,
+      "stars": 64,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:25:22Z",
+      "updatedAt": "2026-12-27T16:30:36Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -838,9 +838,29 @@
       "repoUrl": "https://github.com/PerryLink/dsh-data-quality",
       "category": "tools",
       "tags": [],
-      "stars": 56,
+      "stars": 57,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:24:15Z",
+      "updatedAt": "2026-12-27T16:25:31Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
+      "slug": "perrylink-dsh-session-sync",
+      "name": "dsh-session-sync",
+      "displayName": "session sync",
+      "description": "Cross-device session sync over a dedicated git mirror with append-only, keep-both conflict resolution.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-session-sync",
+      "category": "integrations",
+      "tags": [],
+      "stars": 55,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-28T06:57:44Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -870,26 +890,6 @@
           "web"
         ]
       }
-    },
-    {
-      "slug": "perrylink-dsh-session-sync",
-      "name": "dsh-session-sync",
-      "displayName": "session sync",
-      "description": "Cross-device session sync over a dedicated git mirror with append-only, keep-both conflict resolution.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-session-sync",
-      "category": "integrations",
-      "tags": [],
-      "stars": 53,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:38:50Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
     },
     {
       "slug": "alingalingling-ui-status-label",
@@ -930,6 +930,26 @@
       }
     },
     {
+      "slug": "perrylink-dsh-lsp-actions",
+      "name": "dsh-lsp-actions",
+      "displayName": "lsp actions",
+      "description": "LSP action surface over real language servers: diagnostics, formatting, completion, code actions, symbols and rename.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-lsp-actions",
+      "category": "tools",
+      "tags": [],
+      "stars": 45,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-28T08:27:24Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
       "slug": "chinesezjc-dsh-interconnect",
       "name": "dsh-interconnect",
       "displayName": "interconnect",
@@ -950,26 +970,6 @@
           "web"
         ]
       }
-    },
-    {
-      "slug": "perrylink-dsh-lsp-actions",
-      "name": "dsh-lsp-actions",
-      "displayName": "lsp actions",
-      "description": "LSP action surface over real language servers: diagnostics, formatting, completion, code actions, symbols and rename.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-lsp-actions",
-      "category": "tools",
-      "tags": [],
-      "stars": 44,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:31:44Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
     },
     {
       "slug": "tommy00748-dsh-theme-cyberpunk2077",
@@ -1001,9 +1001,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-claude-move",
       "category": "integrations",
       "tags": [],
-      "stars": 37,
+      "stars": 38,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:23:08Z",
+      "updatedAt": "2026-12-27T16:20:25Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1021,7 +1021,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-defend",
       "category": "agent",
       "tags": [],
-      "stars": 36,
+      "stars": 37,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-27T09:24:36Z",
       "install": {
@@ -1041,9 +1041,29 @@
       "repoUrl": "https://github.com/PerryLink/dsh-library",
       "category": "tools",
       "tags": [],
-      "stars": 35,
+      "stars": 36,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:31:10Z",
+      "updatedAt": "2026-12-28T00:56:08Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
+      "slug": "perrylink-dsh-checkpoint-rewind",
+      "name": "dsh-checkpoint-rewind",
+      "displayName": "checkpoint rewind",
+      "description": "Session, workspace and config checkpoints with one-shot /rewind rollback and a timeline of pairwise diffs.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-checkpoint-rewind",
+      "category": "ecosystem",
+      "tags": [],
+      "stars": 36,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-28T01:25:38Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1066,26 +1086,6 @@
       "stars": 35,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-15T10:50:54Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
-      "slug": "perrylink-dsh-checkpoint-rewind",
-      "name": "dsh-checkpoint-rewind",
-      "displayName": "checkpoint rewind",
-      "description": "Session, workspace and config checkpoints with one-shot /rewind rollback and a timeline of pairwise diffs.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-checkpoint-rewind",
-      "category": "ecosystem",
-      "tags": [],
-      "stars": 35,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:22:44Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1144,6 +1144,28 @@
       "notes": "固定发行包适配 DSH 0.2.1-rc.3，要求 Node.js >=22.19；安装后重启 dsh web。更早的宿主版本请按仓库 README 选择对应 release；不要安装 npm 上的同名包（属于其他项目）。"
     },
     {
+      "slug": "perrylink-dsh-click",
+      "name": "dsh-click",
+      "displayName": "click",
+      "description": "Native desktop control (Windows first): screen capture, read, click, type, scroll and app launch, approval-gated and never stealing focus.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-click",
+      "category": "terminal",
+      "tags": [
+        "desktop"
+      ],
+      "stars": 30,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-27T16:21:01Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
       "slug": "omdsh-dev-dsh-gomoku",
       "name": "dsh-gomoku",
       "displayName": "gomoku",
@@ -1182,28 +1204,6 @@
       }
     },
     {
-      "slug": "perrylink-dsh-click",
-      "name": "dsh-click",
-      "displayName": "click",
-      "description": "Native desktop control (Windows first): screen capture, read, click, type, scroll and app launch, approval-gated and never stealing focus.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-click",
-      "category": "terminal",
-      "tags": [
-        "desktop"
-      ],
-      "stars": 29,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:23:07Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
       "slug": "perrylink-dsh-local-ai",
       "name": "dsh-local-ai",
       "displayName": "local ai",
@@ -1214,9 +1214,9 @@
       "tags": [
         "bridge"
       ],
-      "stars": 29,
+      "stars": 30,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:31:32Z",
+      "updatedAt": "2026-12-27T17:01:03Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1284,25 +1284,6 @@
       }
     },
     {
-      "slug": "zk-andy-dsh-continual-evolve",
-      "name": "dsh-continual-evolve",
-      "displayName": "continual evolve",
-      "description": "Continual self-evolution: versioned, auditable, rollback-safe harness state (prompt notes, memories, skills, subagent specs) refined from session trajectories.",
-      "author": "ZK-Andy",
-      "repoUrl": "https://github.com/ZK-Andy/dsh-continual-evolve",
-      "category": "agent",
-      "tags": [],
-      "stars": 23,
-      "license": "MIT",
-      "updatedAt": "2026-11-03T15:41:32Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "perrylink-dsh-composer-history",
       "name": "dsh-composer-history",
       "displayName": "composer history",
@@ -1313,9 +1294,9 @@
       "tags": [
         "tui"
       ],
-      "stars": 22,
+      "stars": 23,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:23:29Z",
+      "updatedAt": "2026-12-27T15:54:21Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1333,9 +1314,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-talk",
       "category": "web-ui",
       "tags": [],
-      "stars": 22,
+      "stars": 23,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:40:32Z",
+      "updatedAt": "2026-12-27T17:41:06Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1343,6 +1324,47 @@
         ]
       },
       "notes": "_No response_"
+    },
+    {
+      "slug": "perrylink-dsh-mask",
+      "name": "dsh-mask",
+      "displayName": "mask",
+      "description": "PII masking at the model boundary: names, phones, emails, cards and keys become placeholders, restored only in the display layer.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-mask",
+      "category": "tools",
+      "tags": [
+        "skin"
+      ],
+      "stars": 23,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-27T23:56:19Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
+      "slug": "zk-andy-dsh-continual-evolve",
+      "name": "dsh-continual-evolve",
+      "displayName": "continual evolve",
+      "description": "Continual self-evolution: versioned, auditable, rollback-safe harness state (prompt notes, memories, skills, subagent specs) refined from session trajectories.",
+      "author": "ZK-Andy",
+      "repoUrl": "https://github.com/ZK-Andy/dsh-continual-evolve",
+      "category": "agent",
+      "tags": [],
+      "stars": 23,
+      "license": "MIT",
+      "updatedAt": "2026-11-03T15:41:32Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
     },
     {
       "slug": "omdsh-dev-dsh-custom-tool",
@@ -1369,28 +1391,6 @@
       }
     },
     {
-      "slug": "perrylink-dsh-mask",
-      "name": "dsh-mask",
-      "displayName": "mask",
-      "description": "PII masking at the model boundary: names, phones, emails, cards and keys become placeholders, restored only in the display layer.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-mask",
-      "category": "tools",
-      "tags": [
-        "skin"
-      ],
-      "stars": 22,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:31:55Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
       "slug": "perrylink-dsh-observe",
       "name": "dsh-observe",
       "displayName": "observe",
@@ -1399,9 +1399,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-observe",
       "category": "tools",
       "tags": [],
-      "stars": 21,
+      "stars": 22,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:32:51Z",
+      "updatedAt": "2026-12-27T17:06:41Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1441,9 +1441,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-param-repair",
       "category": "tools",
       "tags": [],
-      "stars": 18,
+      "stars": 19,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:33:48Z",
+      "updatedAt": "2026-12-27T23:57:27Z",
       "install": {
         "type": "npm",
         "package": "dsh-param-repair",
@@ -1462,9 +1462,29 @@
       "repoUrl": "https://github.com/PerryLink/dsh-output-styles",
       "category": "web-ui",
       "tags": [],
-      "stars": 17,
+      "stars": 18,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:33:25Z",
+      "updatedAt": "2026-12-27T17:08:22Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
+      "slug": "perrylink-dsh-score",
+      "name": "dsh-score",
+      "displayName": "score",
+      "description": "Multi-dimensional plugin quality scoring, every conclusion backed by real CLI evidence.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-score",
+      "category": "ecosystem",
+      "tags": [],
+      "stars": 18,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-27T17:32:38Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1493,17 +1513,17 @@
       }
     },
     {
-      "slug": "perrylink-dsh-score",
-      "name": "dsh-score",
-      "displayName": "score",
-      "description": "Multi-dimensional plugin quality scoring, every conclusion backed by real CLI evidence.",
+      "slug": "perrylink-dsh-test-drive",
+      "name": "dsh-test-drive",
+      "displayName": "test drive",
+      "description": "Isolated install-and-smoke test drives in a throwaway profile, with a structured pass/fail matrix.",
       "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-score",
+      "repoUrl": "https://github.com/PerryLink/dsh-test-drive",
       "category": "ecosystem",
       "tags": [],
       "stars": 17,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:38:50Z",
+      "updatedAt": "2026-12-27T17:43:22Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1551,26 +1571,6 @@
       }
     },
     {
-      "slug": "perrylink-dsh-test-drive",
-      "name": "dsh-test-drive",
-      "displayName": "test drive",
-      "description": "Isolated install-and-smoke test drives in a throwaway profile, with a structured pass/fail matrix.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-test-drive",
-      "category": "ecosystem",
-      "tags": [],
-      "stars": 16,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:40:54Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
       "slug": "perrylink-dsh-session-pin",
       "name": "dsh-session-pin",
       "displayName": "session pin",
@@ -1615,6 +1615,26 @@
       "notes": "_No response_"
     },
     {
+      "slug": "perrylink-dsh-fast",
+      "name": "dsh-fast",
+      "displayName": "fast",
+      "description": "Read-only performance diagnostics: load and restore timing, compaction, context-injection volume and LLM cache hit rate.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-fast",
+      "category": "tools",
+      "tags": [],
+      "stars": 15,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-27T15:57:21Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
       "slug": "yoke233-dsh-openai-codex-auth",
       "name": "dsh-openai-codex-auth",
       "displayName": "openai codex auth",
@@ -1632,26 +1652,6 @@
           "web"
         ]
       }
-    },
-    {
-      "slug": "perrylink-dsh-fast",
-      "name": "dsh-fast",
-      "displayName": "fast",
-      "description": "Read-only performance diagnostics: load and restore timing, compaction, context-injection volume and LLM cache hit rate.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-fast",
-      "category": "tools",
-      "tags": [],
-      "stars": 14,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:26:29Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
     },
     {
       "slug": "leechen298-code2skill",
@@ -1756,6 +1756,25 @@
       "notes": "Bundle 插件：dsh plugin add 会自动把 dsh-web-billing 加入 dsh.profile.bundles 后重启 dsh web。可选配置 localProviders（如 dgx-spark-vllm）启用本地模型节省统计。只读端点 /billing/state、/billing/session/<id> 默认仅回环地址可访问。"
     },
     {
+      "slug": "perrylink-dsh-laya",
+      "name": "dsh-laya",
+      "displayName": "laya",
+      "description": "Laya typed decisions (`noul` yes/no, `choice`, `score`) as a first-class Cordis service plus the model-visible `laya_ask` and `laya_plan` tools; the plugin installs and downloads nothing and talks to a `laya-mcp serve` sidecar you start yourself.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-laya",
+      "category": "agent",
+      "tags": [],
+      "stars": 11,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-27T16:56:32Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
       "slug": "busabase-busabase-dsh-plugin",
       "name": "busabase-dsh-plugin",
       "displayName": "busabase dsh plugin",
@@ -1775,17 +1794,17 @@
       }
     },
     {
-      "slug": "perrylink-dsh-laya",
-      "name": "dsh-laya",
-      "displayName": "laya",
-      "description": "Laya typed decisions (`noul` yes/no, `choice`, `score`) as a first-class Cordis service plus the model-visible `laya_ask` and `laya_plan` tools; the plugin installs and downloads nothing and talks to a `laya-mcp serve` sidecar you start yourself.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-laya",
-      "category": "agent",
+      "slug": "delef-dsh-free-web-search",
+      "name": "dsh-free-web-search",
+      "displayName": "free web search",
+      "description": "Free web search with 10 engines (Bing/DuckDuckGo/SearXNG/AnySearch free + Exa/Tavily/Keenable/Perplexity/DeepSeek paid), automatic fallback chain, time-filtered advanced search, platform search (GitHub/Reddit), web page fetching, LRU caching, and a settings UI. No API keys required.",
+      "author": "delef",
+      "repoUrl": "https://github.com/delef/dsh-free-web-search",
+      "category": "tools",
       "tags": [],
       "stars": 10,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:30:48Z",
+      "updatedAt": "2026-11-03T04:46:03Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1834,23 +1853,25 @@
       }
     },
     {
-      "slug": "delef-dsh-free-web-search",
-      "name": "dsh-free-web-search",
-      "displayName": "free web search",
-      "description": "Free web search with 10 engines (Bing/DuckDuckGo/SearXNG/AnySearch free + Exa/Tavily/Keenable/Perplexity/DeepSeek paid), automatic fallback chain, time-filtered advanced search, platform search (GitHub/Reddit), web page fetching, LRU caching, and a settings UI. No API keys required.",
-      "author": "delef",
-      "repoUrl": "https://github.com/delef/dsh-free-web-search",
-      "category": "tools",
+      "slug": "perrylink-dsh-github-bot",
+      "name": "dsh-github-bot",
+      "displayName": "github bot",
+      "description": "GitHub PRs, reviews, issues and CI for DeepSeek Harness, with approval-gated writes.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-github-bot",
+      "category": "integrations",
       "tags": [],
-      "stars": 9,
+      "stars": 10,
       "license": "Apache-2.0",
-      "updatedAt": "2026-11-03T04:46:03Z",
+      "updatedAt": "2026-12-28T10:36:34Z",
       "install": {
-        "type": "github",
+        "type": "npm",
+        "package": "dsh-github-bot",
         "profiles": [
           "web"
         ]
-      }
+      },
+      "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
     },
     {
       "slug": "yyfdfsyyf-source-dsh-context-fold",
@@ -1870,27 +1891,6 @@
           "web"
         ]
       }
-    },
-    {
-      "slug": "perrylink-dsh-github-bot",
-      "name": "dsh-github-bot",
-      "displayName": "github bot",
-      "description": "GitHub PRs, reviews, issues and CI for DeepSeek Harness, with approval-gated writes.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-github-bot",
-      "category": "integrations",
-      "tags": [],
-      "stars": 9,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:27:47Z",
-      "install": {
-        "type": "npm",
-        "package": "dsh-github-bot",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
     },
     {
       "slug": "weibaohui-dsh-continue",
@@ -1995,6 +1995,47 @@
       "notes": "_No response_"
     },
     {
+      "slug": "perrylink-dsh-reach",
+      "name": "dsh-reach",
+      "displayName": "reach",
+      "description": "Mirrors approval and question cards to IM chat (WeChat iLink first) and answers them from chat, with a session console.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-reach",
+      "category": "integrations",
+      "tags": [],
+      "stars": 7,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-27T09:36:36Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
+      "slug": "pu-han-recallnest",
+      "name": "recallnest",
+      "displayName": "recallnest",
+      "description": "DeepSeek Harness 的本地长期记忆：16 个模型工具、4 路召回、自动召回注入、衰减与巩固、审计链与可选静态加密，数据留在本机。",
+      "author": "pu-han",
+      "repoUrl": "https://github.com/pu-han/recallnest",
+      "category": "tools",
+      "tags": [],
+      "stars": 7,
+      "license": "MIT",
+      "updatedAt": "2026-12-22T09:08:31Z",
+      "install": {
+        "type": "npm",
+        "package": "@pu-han/recallnest@0.0.4",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "- 需要 Node >= 22.13.0；已在 DSH 0.3.0-rc.4、Termux/Android aarch64 验证。\n- 无向量后端时自动退化为纯词法检索；语义检索需本地 bge-m3 或 OpenAI 兼容向量端点。\n- 仓库已从 `HANPU5838/recallnest` 改名为 `pu-han/recallnest`，旧地址会重定向。"
+    },
+    {
       "slug": "weibaohui-dsh-settings-ui",
       "name": "dsh-settings-ui",
       "displayName": "settings ui",
@@ -2057,26 +2098,6 @@
       }
     },
     {
-      "slug": "perrylink-dsh-reach",
-      "name": "dsh-reach",
-      "displayName": "reach",
-      "description": "Mirrors approval and question cards to IM chat (WeChat iLink first) and answers them from chat, with a session console.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-reach",
-      "category": "integrations",
-      "tags": [],
-      "stars": 6,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:36:36Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
       "slug": "wjddidi-1-dsh-plugin-toolkit",
       "name": "dsh-plugin-toolkit",
       "displayName": "plugin toolkit",
@@ -2113,7 +2134,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-26T10:15:48Z",
+      "updatedAt": "2026-12-27T10:29:41Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2125,25 +2146,48 @@
       "featured": true
     },
     {
-      "slug": "pu-han-recallnest",
-      "name": "recallnest",
-      "displayName": "recallnest",
-      "description": "DeepSeek Harness 的本地长期记忆：16 个模型工具、4 路召回、自动召回注入、衰减与巩固、审计链与可选静态加密，数据留在本机。",
-      "author": "pu-han",
-      "repoUrl": "https://github.com/pu-han/recallnest",
+      "slug": "perrylink-dsh-locator",
+      "name": "dsh-locator",
+      "displayName": "locator",
+      "description": "Whole-disk, millisecond file search for DeepSeek Harness without Everything: self-built cross-platform index, agent tools and a Web search panel.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-locator",
       "category": "tools",
-      "tags": [],
+      "tags": [
+        "sidebar"
+      ],
       "stars": 6,
-      "license": "MIT",
-      "updatedAt": "2026-12-22T09:08:31Z",
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-27T16:02:25Z",
       "install": {
         "type": "npm",
-        "package": "@pu-han/recallnest@0.0.4",
+        "package": "dsh-locator",
         "profiles": [
           "web"
         ]
       },
-      "notes": "- 需要 Node >= 22.13.0；已在 DSH 0.3.0-rc.4、Termux/Android aarch64 验证。\n- 无向量后端时自动退化为纯词法检索；语义检索需本地 bge-m3 或 OpenAI 兼容向量端点。\n- 仓库已从 `HANPU5838/recallnest` 改名为 `pu-han/recallnest`，旧地址会重定向。"
+      "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+    },
+    {
+      "slug": "perrylink-dsh-grant-cn",
+      "name": "dsh-grant-cn",
+      "displayName": "grant cn",
+      "description": "中文基金申请书检查（DeepSeek Harness）：19 项起步清单（项目名称/摘要/科学问题属性 A-D/立项依据/目标/内容/方案/技术路线/创新/可行性/基础/条件/团队/预算/预算说明/伦理/数据共享/限项/参考文献），预算算术与结构校验（设备费/业务费/劳务费/间接费用，合计一致性），申请材料包扫描（申请书/预算表/伦理/承诺书/简历/附件），输出 JSON/Markdown 与 REP 证据。关键词清单，不是评审结论。",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-grant-cn",
+      "category": "tools",
+      "tags": [],
+      "stars": 6,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-27T16:45:15Z",
+      "install": {
+        "type": "npm",
+        "package": "dsh-grant-cn",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
     },
     {
       "slug": "fakechris-dsh-track",
@@ -2234,7 +2278,7 @@
       "tags": [],
       "stars": 5,
       "license": "MIT",
-      "updatedAt": "2026-12-14T16:02:21Z",
+      "updatedAt": "2026-12-27T11:58:03Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2275,7 +2319,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:28:21Z",
+      "updatedAt": "2026-12-27T16:46:24Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2294,7 +2338,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:36:02Z",
+      "updatedAt": "2026-12-27T17:20:13Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2336,54 +2380,10 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:32:40Z",
+      "updatedAt": "2026-12-27T16:03:22Z",
       "install": {
         "type": "npm",
         "package": "dsh-nsfc-form-check",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
-    },
-    {
-      "slug": "perrylink-dsh-locator",
-      "name": "dsh-locator",
-      "displayName": "locator",
-      "description": "Whole-disk, millisecond file search for DeepSeek Harness without Everything: self-built cross-platform index, agent tools and a Web search panel.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-locator",
-      "category": "tools",
-      "tags": [
-        "sidebar"
-      ],
-      "stars": 5,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:31:33Z",
-      "install": {
-        "type": "npm",
-        "package": "dsh-locator",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
-    },
-    {
-      "slug": "perrylink-dsh-grant-cn",
-      "name": "dsh-grant-cn",
-      "displayName": "grant cn",
-      "description": "中文基金申请书检查（DeepSeek Harness）：19 项起步清单（项目名称/摘要/科学问题属性 A-D/立项依据/目标/内容/方案/技术路线/创新/可行性/基础/条件/团队/预算/预算说明/伦理/数据共享/限项/参考文献），预算算术与结构校验（设备费/业务费/劳务费/间接费用，合计一致性），申请材料包扫描（申请书/预算表/伦理/承诺书/简历/附件），输出 JSON/Markdown 与 REP 证据。关键词清单，不是评审结论。",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-grant-cn",
-      "category": "tools",
-      "tags": [],
-      "stars": 5,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:28:10Z",
-      "install": {
-        "type": "npm",
-        "package": "dsh-grant-cn",
         "profiles": [
           "web"
         ]
@@ -2401,7 +2401,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:25:55Z",
+      "updatedAt": "2026-12-27T16:33:25Z",
       "install": {
         "type": "npm",
         "package": "dsh-essay-rubric-check",
@@ -2422,7 +2422,7 @@
       "tags": [],
       "stars": 5,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:27:58Z",
+      "updatedAt": "2026-12-27T16:44:43Z",
       "install": {
         "type": "npm",
         "package": "dsh-gongwen-word-check",
@@ -2481,7 +2481,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:41:06Z",
+      "updatedAt": "2026-12-27T17:44:29Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2638,7 +2638,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:21:26Z",
+      "updatedAt": "2026-12-27T16:16:39Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2680,7 +2680,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:39:46Z",
+      "updatedAt": "2026-12-27T17:37:43Z",
       "install": {
         "type": "npm",
         "package": "dsh-spc-gbt-adapter",
@@ -2701,7 +2701,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:36:36Z",
+      "updatedAt": "2026-12-27T17:23:03Z",
       "install": {
         "type": "npm",
         "package": "dsh-qms-capa",
@@ -2722,7 +2722,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:34:21Z",
+      "updatedAt": "2026-12-27T14:05:19Z",
       "install": {
         "type": "npm",
         "package": "dsh-phocinae",
@@ -2745,7 +2745,7 @@
       ],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:31:21Z",
+      "updatedAt": "2026-12-27T17:00:28Z",
       "install": {
         "type": "npm",
         "package": "dsh-lit-watch",
@@ -2766,7 +2766,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:30:59Z",
+      "updatedAt": "2026-12-27T16:58:13Z",
       "install": {
         "type": "npm",
         "package": "dsh-legal-clause",
@@ -2787,7 +2787,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:25:33Z",
+      "updatedAt": "2026-12-27T16:31:43Z",
       "install": {
         "type": "npm",
         "package": "dsh-eia-guide-check",
@@ -2808,7 +2808,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:24:59Z",
+      "updatedAt": "2026-12-27T16:29:27Z",
       "install": {
         "type": "npm",
         "package": "dsh-doc-anchor",
@@ -2829,7 +2829,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:23:40Z",
+      "updatedAt": "2026-12-27T16:23:38Z",
       "install": {
         "type": "npm",
         "package": "dsh-contract-stance",
@@ -2850,7 +2850,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:21:48Z",
+      "updatedAt": "2026-12-27T16:17:12Z",
       "install": {
         "type": "npm",
         "package": "dsh-bid-health-check",
@@ -2871,7 +2871,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:30:36Z",
+      "updatedAt": "2026-12-27T16:55:58Z",
       "install": {
         "type": "npm",
         "package": "dsh-lawcite-adapter",
@@ -2892,7 +2892,7 @@
       "tags": [],
       "stars": 4,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:29:09Z",
+      "updatedAt": "2026-12-27T16:49:46Z",
       "install": {
         "type": "npm",
         "package": "dsh-ifc-qto",
@@ -3038,7 +3038,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:28:44Z",
+      "updatedAt": "2026-12-27T23:55:12Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3057,7 +3057,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:20:52Z",
+      "updatedAt": "2026-12-27T15:42:51Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3076,7 +3076,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:20:52Z",
+      "updatedAt": "2026-12-27T15:51:44Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3102,6 +3102,26 @@
           "web"
         ]
       }
+    },
+    {
+      "slug": "xling001-dsh-reading-companion",
+      "name": "dsh-reading-companion",
+      "displayName": "reading companion",
+      "description": "本地 TXT 阅读器 + 不剧透的 AI 陪读：按章阅读并记住进度，陪读 AI 只能看到你读到的那一章；摘抄笔记与「背景认识」可导出到 Obsidian 之类的笔记库。",
+      "author": "xling001",
+      "repoUrl": "https://github.com/xling001/dsh-reading-companion",
+      "category": "tools",
+      "tags": [],
+      "stars": 3,
+      "license": "MIT",
+      "updatedAt": "2026-11-24T05:55:00Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "- 需要 **DSH ≥ 0.1.5-rc.2**、**Node ≥ 22.19**。\n- ⚠️ **前置依赖 [dsh-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) ≥ 0.19.0**：本插件**自己不画侧边栏**，只是往它的右侧栏注册一个页签。缺了它，右侧栏「+」里看不到「陪读模式」，**而且控制台不报任何错**（这是最容易踩的坑）。\n- 装完**必须重启 DSH Desktop**：`dsh.profile.bundles` 只在启动时读取一次，刷新页面不够。\n- 零运行时依赖、**无构建步骤**；原书/笔记/AI 的理解**全部在本地**，不上传任何服务器。"
     },
     {
       "slug": "gulagala001-dsh-deepseek-workbench",
@@ -3156,7 +3176,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:20:52Z",
+      "updatedAt": "2026-12-27T16:14:45Z",
       "install": {
         "type": "npm",
         "package": "dsh-attendance-check",
@@ -3177,7 +3197,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:20:52Z",
+      "updatedAt": "2026-12-27T16:14:12Z",
       "install": {
         "type": "npm",
         "package": "dsh-ar-collection",
@@ -3198,7 +3218,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:20:52Z",
+      "updatedAt": "2026-12-27T16:13:38Z",
       "install": {
         "type": "npm",
         "package": "dsh-ar-aging",
@@ -3219,7 +3239,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:20:18Z",
+      "updatedAt": "2026-12-27T15:51:10Z",
       "install": {
         "type": "npm",
         "package": "dsh-ap-three-way",
@@ -3240,7 +3260,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:25:44Z",
+      "updatedAt": "2026-12-27T16:32:17Z",
       "install": {
         "type": "npm",
         "package": "dsh-einvoice",
@@ -3261,7 +3281,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:25:21Z",
+      "updatedAt": "2026-12-27T16:31:09Z",
       "install": {
         "type": "npm",
         "package": "dsh-drill-script-check",
@@ -3282,7 +3302,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:25:10Z",
+      "updatedAt": "2026-12-27T16:30:02Z",
       "install": {
         "type": "npm",
         "package": "dsh-docx-redline",
@@ -3303,7 +3323,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:24:48Z",
+      "updatedAt": "2026-12-27T16:28:55Z",
       "install": {
         "type": "npm",
         "package": "dsh-dmp",
@@ -3327,7 +3347,7 @@
       ],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:24:48Z",
+      "updatedAt": "2026-12-27T16:28:20Z",
       "install": {
         "type": "npm",
         "package": "dsh-dida",
@@ -3348,7 +3368,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:24:48Z",
+      "updatedAt": "2026-12-27T23:51:48Z",
       "install": {
         "type": "npm",
         "package": "dsh-demurrage-ledger",
@@ -3369,7 +3389,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:24:14Z",
+      "updatedAt": "2026-12-27T16:26:05Z",
       "install": {
         "type": "npm",
         "package": "dsh-dataset-card",
@@ -3390,7 +3410,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:24:14Z",
+      "updatedAt": "2026-12-27T16:24:57Z",
       "install": {
         "type": "npm",
         "package": "dsh-customs-doc-check",
@@ -3411,7 +3431,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:23:41Z",
+      "updatedAt": "2026-12-27T15:54:33Z",
       "install": {
         "type": "npm",
         "package": "dsh-contract-suite",
@@ -3432,7 +3452,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:23:40Z",
+      "updatedAt": "2026-12-27T16:23:05Z",
       "install": {
         "type": "npm",
         "package": "dsh-contract-renewal",
@@ -3453,7 +3473,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:23:40Z",
+      "updatedAt": "2026-12-28T04:45:23Z",
       "install": {
         "type": "npm",
         "package": "dsh-construction-doc-check",
@@ -3495,7 +3515,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:23:18Z",
+      "updatedAt": "2026-12-27T16:21:44Z",
       "install": {
         "type": "npm",
         "package": "dsh-codemod",
@@ -3516,7 +3536,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:23:07Z",
+      "updatedAt": "2026-12-27T15:53:59Z",
       "install": {
         "type": "npm",
         "package": "dsh-clinic",
@@ -3537,7 +3557,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:22:55Z",
+      "updatedAt": "2026-12-27T16:19:17Z",
       "install": {
         "type": "npm",
         "package": "dsh-cite-verify",
@@ -3558,7 +3578,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:22:33Z",
+      "updatedAt": "2026-12-28T03:16:31Z",
       "install": {
         "type": "npm",
         "package": "dsh-check-pack",
@@ -3579,7 +3599,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:22:22Z",
+      "updatedAt": "2026-12-27T16:18:21Z",
       "install": {
         "type": "npm",
         "package": "dsh-canteen-retention-check",
@@ -3600,7 +3620,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:21:59Z",
+      "updatedAt": "2026-12-27T16:17:48Z",
       "install": {
         "type": "npm",
         "package": "dsh-bid-qual-check",
@@ -3621,7 +3641,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:21:26Z",
+      "updatedAt": "2026-12-27T15:52:18Z",
       "install": {
         "type": "npm",
         "package": "dsh-bankrec",
@@ -3642,7 +3662,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:30:36Z",
+      "updatedAt": "2026-12-27T16:55:25Z",
       "install": {
         "type": "npm",
         "package": "dsh-labor-contract",
@@ -3663,7 +3683,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:30:14Z",
+      "updatedAt": "2026-12-27T16:54:50Z",
       "install": {
         "type": "npm",
         "package": "dsh-irb",
@@ -3684,7 +3704,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:30:03Z",
+      "updatedAt": "2026-12-27T16:54:17Z",
       "install": {
         "type": "npm",
         "package": "dsh-invoice-ledger",
@@ -3705,7 +3725,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:29:18Z",
+      "updatedAt": "2026-12-27T16:50:53Z",
       "install": {
         "type": "npm",
         "package": "dsh-import-customs-check",
@@ -3728,7 +3748,7 @@
       ],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:29:18Z",
+      "updatedAt": "2026-12-27T16:50:19Z",
       "install": {
         "type": "npm",
         "package": "dsh-image-integrity",
@@ -3749,7 +3769,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:29:08Z",
+      "updatedAt": "2026-12-27T16:49:13Z",
       "install": {
         "type": "npm",
         "package": "dsh-icd-rule-check",
@@ -3770,7 +3790,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:28:55Z",
+      "updatedAt": "2026-12-27T23:55:45Z",
       "install": {
         "type": "npm",
         "package": "dsh-hs-classify",
@@ -3791,7 +3811,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:28:36Z",
+      "updatedAt": "2026-12-27T16:46:56Z",
       "install": {
         "type": "npm",
         "package": "dsh-hazplan-check",
@@ -3812,7 +3832,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:28:10Z",
+      "updatedAt": "2026-12-27T23:54:38Z",
       "install": {
         "type": "npm",
         "package": "dsh-guard-plan-qc",
@@ -3833,7 +3853,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:27:59Z",
+      "updatedAt": "2026-12-27T16:44:08Z",
       "install": {
         "type": "npm",
         "package": "dsh-gongwen-flow-check",
@@ -3854,7 +3874,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:27:02Z",
+      "updatedAt": "2026-12-27T23:53:30Z",
       "install": {
         "type": "npm",
         "package": "dsh-forecast-penalty",
@@ -3875,7 +3895,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:27:03Z",
+      "updatedAt": "2026-12-27T16:39:03Z",
       "install": {
         "type": "npm",
         "package": "dsh-fmea-table-check",
@@ -3896,7 +3916,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:26:51Z",
+      "updatedAt": "2026-12-27T16:38:29Z",
       "install": {
         "type": "npm",
         "package": "dsh-finops-suite",
@@ -3917,7 +3937,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:26:17Z",
+      "updatedAt": "2026-12-27T16:36:14Z",
       "install": {
         "type": "npm",
         "package": "dsh-export-ctl-check",
@@ -3938,7 +3958,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:26:07Z",
+      "updatedAt": "2026-12-27T16:35:40Z",
       "install": {
         "type": "npm",
         "package": "dsh-excel-reconcile",
@@ -3959,7 +3979,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:25:55Z",
+      "updatedAt": "2026-12-27T16:35:07Z",
       "install": {
         "type": "npm",
         "package": "dsh-evidence-check",
@@ -3980,7 +4000,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:25:56Z",
+      "updatedAt": "2026-12-27T16:33:58Z",
       "install": {
         "type": "npm",
         "package": "dsh-eval-pack",
@@ -4001,7 +4021,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:25:44Z",
+      "updatedAt": "2026-12-27T23:52:22Z",
       "install": {
         "type": "npm",
         "package": "dsh-emergency-plan",
@@ -4022,7 +4042,7 @@
       "tags": [],
       "stars": 3,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T09:23:07Z",
+      "updatedAt": "2026-12-27T16:19:51Z",
       "install": {
         "type": "npm",
         "package": "@perrylink/dsh-claim-check",
@@ -4121,7 +4141,7 @@
       "tags": [],
       "stars": 2,
       "license": "MIT",
-      "updatedAt": "2026-12-25T05:58:41Z",
+      "updatedAt": "2026-12-27T14:53:41Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -4271,26 +4291,6 @@
         ]
       },
       "notes": "_No response_"
-    },
-    {
-      "slug": "xling001-dsh-reading-companion",
-      "name": "dsh-reading-companion",
-      "displayName": "reading companion",
-      "description": "本地 TXT 阅读器 + 不剧透的 AI 陪读：按章阅读并记住进度，陪读 AI 只能看到你读到的那一章；摘抄笔记与「背景认识」可导出到 Obsidian 之类的笔记库。",
-      "author": "xling001",
-      "repoUrl": "https://github.com/xling001/dsh-reading-companion",
-      "category": "tools",
-      "tags": [],
-      "stars": 2,
-      "license": "MIT",
-      "updatedAt": "2026-11-24T05:55:00Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "- 需要 **DSH ≥ 0.1.5-rc.2**、**Node ≥ 22.19**。\n- ⚠️ **前置依赖 [dsh-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) ≥ 0.19.0**：本插件**自己不画侧边栏**，只是往它的右侧栏注册一个页签。缺了它，右侧栏「+」里看不到「陪读模式」，**而且控制台不报任何错**（这是最容易踩的坑）。\n- 装完**必须重启 DSH Desktop**：`dsh.profile.bundles` 只在启动时读取一次，刷新页面不够。\n- 零运行时依赖、**无构建步骤**；原书/笔记/AI 的理解**全部在本地**，不上传任何服务器。"
     },
     {
       "slug": "gulagala001-dsh-workflow",
@@ -4483,7 +4483,7 @@
       ],
       "stars": 1,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-27T08:07:10Z",
+      "updatedAt": "2026-12-28T08:40:24Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -4983,6 +4983,26 @@
         ]
       },
       "notes": "- 仅 Windows 10/11；Neutralino 运行时已随包内置，安装不跑任何构建脚本，不需要 allowBuilds\n- 需要 DSH 0.2.x；安装后桌面上应出现透明宠物窗口\n- 宠物素材仅限个人非商业同人使用（作者 HanaAyane / 小蕾米），代码 MIT"
+    },
+    {
+      "slug": "realmcu-dsh-honeygui-designer",
+      "name": "dsh-honeygui-designer",
+      "displayName": "honeygui designer",
+      "description": "在 DSH 右侧栏打开 HoneyGUI 浏览器设计器，直接编辑本机 HoneyGUI 工程，并支持 HML 校验、生成 C 源码、本机编译与仿真。",
+      "author": "realmcu",
+      "repoUrl": "https://github.com/realmcu/dsh-honeygui-designer",
+      "category": "tools",
+      "tags": [],
+      "stars": 1,
+      "license": "MIT",
+      "updatedAt": "2026-12-28T06:58:01Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "- DSH `>=0.2.2-rc.2`，Node.js `>=20`。\n- 插件根目录 `package.json` 声明 `dsh.bundle.patch`，入口 `cordis.patch.yml` 插入 `honeygui-designer` 行。\n- 本机编译/仿真需要 `scons` 和 `gcc`；设计器面板本身不依赖它们。\n- 插件在本机 `127.0.0.1` 上启动一个服务（默认端口 39300，被占用时顺延），用于在 DSH 右侧栏加载 HoneyGUI 设计器。\n- 也可以添加自有插件索引安装：https://realmcu.github.io/dsh-honeygui-designer/market/index.json\n- 仓库 README 已说明安装、配置和用法：https://github.com/realmcu/dsh-honeygui-designer#readme"
     },
     {
       "slug": "iambatman1928-dsh-xingye",
