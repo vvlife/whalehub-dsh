@@ -1581,5 +1581,18 @@
       ]
     },
     "notes": "- DSH `>=0.2.2-rc.2`，Node.js `>=20`。\n- 插件根目录 `package.json` 声明 `dsh.bundle.patch`，入口 `cordis.patch.yml` 插入 `honeygui-designer` 行。\n- 本机编译/仿真需要 `scons` 和 `gcc`；设计器面板本身不依赖它们。\n- 插件在本机 `127.0.0.1` 上启动一个服务（默认端口 39300，被占用时顺延），用于在 DSH 右侧栏加载 HoneyGUI 设计器。\n- 也可以添加自有插件索引安装：https://realmcu.github.io/dsh-honeygui-designer/market/index.json\n- 仓库 README 已说明安装、配置和用法：https://github.com/realmcu/dsh-honeygui-designer#readme"
+  },
+  {
+    "fullName": "miaoyuanxyz/dsh-myxyz",
+    "category": "tools",
+    "tagline": "为 DeepSeek Harness 增加全局记忆规则、4/6/7 经验快捷方式、声音与系统通知、桌面版头像菜单重启、首启信，以及可选的 Windows GitHub 专用代理。",
+    "install": {
+      "type": "npm",
+      "package": "dsh-myxyz",
+      "profiles": [
+        "web"
+      ]
+    },
+    "notes": "需要 DSH `^0.4.0-rc.1`（已在 0.4.0-rc.1 实测）。GitHub 专用代理仅支持 Windows，其余功能跨平台。"
   }
 ]
