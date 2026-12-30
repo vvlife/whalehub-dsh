@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-29T11:14:47.778Z",
+  "generatedAt": "2026-12-30T10:54:39.258Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 272,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10923,
+      "stars": 10932,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-29T09:20:22Z",
+      "updatedAt": "2026-12-30T10:33:02Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 9922,
+      "stars": 9974,
       "license": "MIT",
-      "updatedAt": "2026-12-29T11:13:01Z",
+      "updatedAt": "2026-12-30T09:55:28Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,7 +74,7 @@
         "editor",
         "tui"
       ],
-      "stars": 5603,
+      "stars": 5609,
       "license": "MIT",
       "updatedAt": "2026-12-27T18:00:12Z",
       "install": {
@@ -99,7 +99,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3509,
+      "stars": 3521,
       "license": "MIT",
       "updatedAt": "2026-12-22T14:22:01Z",
       "install": {
@@ -122,7 +122,7 @@
       "tags": [
         "skin"
       ],
-      "stars": 3229,
+      "stars": 3232,
       "license": null,
       "updatedAt": "2026-12-27T07:51:27Z",
       "install": {
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1378,
+      "stars": 1387,
       "license": "MIT",
-      "updatedAt": "2026-12-29T03:46:41Z",
+      "updatedAt": "2026-12-30T10:07:42Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,9 +165,9 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1203,
+      "stars": 1207,
       "license": "MIT",
-      "updatedAt": "2026-12-29T10:47:04Z",
+      "updatedAt": "2026-12-29T18:26:18Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -190,7 +190,7 @@
         "ocr",
         "multimodal"
       ],
-      "stars": 962,
+      "stars": 963,
       "license": "MIT",
       "updatedAt": "2026-12-19T15:14:04Z",
       "install": {
@@ -216,7 +216,7 @@
       "tags": [
         "sidebar"
       ],
-      "stars": 755,
+      "stars": 754,
       "license": "BSD-3-Clause",
       "updatedAt": "2026-12-11T14:58:44Z",
       "install": {
@@ -237,9 +237,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 681,
+      "stars": 701,
       "license": "MIT",
-      "updatedAt": "2026-12-28T21:15:51Z",
+      "updatedAt": "2026-12-29T18:25:48Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -256,7 +256,7 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 672,
+      "stars": 674,
       "license": "MIT",
       "updatedAt": "2026-12-28T07:35:20Z",
       "install": {
@@ -275,7 +275,7 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 636,
+      "stars": 637,
       "license": "MIT",
       "updatedAt": "2026-12-25T12:43:27Z",
       "install": {
@@ -360,7 +360,7 @@
       "repoUrl": "https://github.com/Nwflower/dsh-chat-import",
       "category": "integrations",
       "tags": [],
-      "stars": 353,
+      "stars": 354,
       "license": "MIT",
       "updatedAt": "2026-12-27T07:50:18Z",
       "install": {
@@ -442,7 +442,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-auto-review",
       "category": "agent",
       "tags": [],
-      "stars": 264,
+      "stars": 265,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-28T14:31:22Z",
       "install": {
@@ -467,7 +467,7 @@
       ],
       "stars": 243,
       "license": "MIT",
-      "updatedAt": "2026-12-29T10:49:24Z",
+      "updatedAt": "2026-12-30T10:38:05Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -919,7 +919,7 @@
       "repoUrl": "https://github.com/weibaohui/skills-management",
       "category": "ecosystem",
       "tags": [],
-      "stars": 50,
+      "stars": 49,
       "license": "MIT",
       "updatedAt": "2026-12-25T06:18:45Z",
       "install": {
@@ -961,7 +961,7 @@
         "interop",
         "events"
       ],
-      "stars": 45,
+      "stars": 46,
       "license": "MIT",
       "updatedAt": "2026-12-23T04:04:55Z",
       "install": {
@@ -1061,7 +1061,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-checkpoint-rewind",
       "category": "ecosystem",
       "tags": [],
-      "stars": 36,
+      "stars": 37,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-28T14:59:54Z",
       "install": {
@@ -1348,6 +1348,26 @@
       "notes": "_No response_"
     },
     {
+      "slug": "perrylink-dsh-observe",
+      "name": "dsh-observe",
+      "displayName": "observe",
+      "description": "OpenTelemetry and Langfuse export: turn, step, tool and LLM spans with token and cost metrics.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-observe",
+      "category": "tools",
+      "tags": [],
+      "stars": 23,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-29T01:25:49Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
       "slug": "zk-andy-dsh-continual-evolve",
       "name": "dsh-continual-evolve",
       "displayName": "continual evolve",
@@ -1389,26 +1409,6 @@
           "web"
         ]
       }
-    },
-    {
-      "slug": "perrylink-dsh-observe",
-      "name": "dsh-observe",
-      "displayName": "observe",
-      "description": "OpenTelemetry and Langfuse export: turn, step, tool and LLM spans with token and cost metrics.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-observe",
-      "category": "tools",
-      "tags": [],
-      "stars": 22,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-29T01:25:49Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
     },
     {
       "slug": "perrylink-dsh-background-agents",
@@ -1794,6 +1794,27 @@
       }
     },
     {
+      "slug": "perrylink-dsh-github-bot",
+      "name": "dsh-github-bot",
+      "displayName": "github bot",
+      "description": "GitHub PRs, reviews, issues and CI for DeepSeek Harness, with approval-gated writes.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-github-bot",
+      "category": "integrations",
+      "tags": [],
+      "stars": 11,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-28T10:36:34Z",
+      "install": {
+        "type": "npm",
+        "package": "dsh-github-bot",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
+    },
+    {
       "slug": "delef-dsh-free-web-search",
       "name": "dsh-free-web-search",
       "displayName": "free web search",
@@ -1851,27 +1872,6 @@
           "web"
         ]
       }
-    },
-    {
-      "slug": "perrylink-dsh-github-bot",
-      "name": "dsh-github-bot",
-      "displayName": "github bot",
-      "description": "GitHub PRs, reviews, issues and CI for DeepSeek Harness, with approval-gated writes.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-github-bot",
-      "category": "integrations",
-      "tags": [],
-      "stars": 10,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T10:36:34Z",
-      "install": {
-        "type": "npm",
-        "package": "dsh-github-bot",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "Apache-2.0，npm 包已发布，已声明 dsh.bundle；DSH Go 插件市场已收录。"
     },
     {
       "slug": "yyfdfsyyf-source-dsh-context-fold",
@@ -2025,7 +2025,7 @@
       "tags": [],
       "stars": 7,
       "license": "MIT",
-      "updatedAt": "2026-12-22T09:08:31Z",
+      "updatedAt": "2026-12-30T10:37:14Z",
       "install": {
         "type": "npm",
         "package": "@pu-han/recallnest@0.0.4",
@@ -2089,6 +2089,27 @@
       "stars": 6,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-25T11:52:35Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "wychmod-dsh-mini-superagent",
+      "name": "dsh-mini-superagent",
+      "displayName": "mini superagent",
+      "description": "Task dispatch from the main session to independent background sub-sessions that return immediately and report back automatically; a sidebar workbench shows concurrency, queueing, batch progress and failure reasons, with cancel, retry and archive. 10 `dispatch_*` tools, zero runtime dependencies, pure ESM. Install: `dsh plugin add dsh-mini-superagent`.",
+      "author": "wychmod",
+      "repoUrl": "https://github.com/wychmod/dsh-mini-superagent",
+      "category": "agent",
+      "tags": [
+        "sidebar"
+      ],
+      "stars": 6,
+      "license": "MIT",
+      "updatedAt": "2026-11-21T16:42:22Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2192,7 +2213,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-28T11:47:50Z",
+      "updatedAt": "2026-12-29T11:16:45Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2360,27 +2381,6 @@
       "stars": 5,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-15T11:13:08Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
-      "slug": "wychmod-dsh-mini-superagent",
-      "name": "dsh-mini-superagent",
-      "displayName": "mini superagent",
-      "description": "Task dispatch from the main session to independent background sub-sessions that return immediately and report back automatically; a sidebar workbench shows concurrency, queueing, batch progress and failure reasons, with cancel, retry and archive. 10 `dispatch_*` tools, zero runtime dependencies, pure ESM. Install: `dsh plugin add dsh-mini-superagent`.",
-      "author": "wychmod",
-      "repoUrl": "https://github.com/wychmod/dsh-mini-superagent",
-      "category": "agent",
-      "tags": [
-        "sidebar"
-      ],
-      "stars": 5,
-      "license": "MIT",
-      "updatedAt": "2026-11-21T16:42:22Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -4483,7 +4483,7 @@
       ],
       "stars": 1,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-28T08:40:24Z",
+      "updatedAt": "2026-12-29T21:35:21Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -4995,7 +4995,7 @@
       "tags": [],
       "stars": 1,
       "license": "MIT",
-      "updatedAt": "2026-12-29T04:13:01Z",
+      "updatedAt": "2026-12-30T10:13:23Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -5709,7 +5709,7 @@
       ],
       "stars": 0,
       "license": null,
-      "updatedAt": "2026-12-29T08:36:54Z",
+      "updatedAt": "2026-12-29T14:22:53Z",
       "install": {
         "type": "npm",
         "package": "dsh-myxyz",
