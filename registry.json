@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "generatedAt": "2026-12-31T11:11:47.403Z",
+  "generatedAt": "2027-01-01T11:18:05.507Z",
   "source": "https://raw.githubusercontent.com/vvlife/awesome-deepseek-harness-plugins/main/README.md",
   "pluginCount": 272,
   "plugins": [
@@ -19,9 +19,9 @@
         "ssh",
         "sidebar"
       ],
-      "stars": 10939,
+      "stars": 10945,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-31T09:06:08Z",
+      "updatedAt": "2027-01-01T11:15:34Z",
       "install": {
         "type": "npm",
         "package": "@linxin666/dsh-web-ui-all",
@@ -46,9 +46,9 @@
         "terminal",
         "skin"
       ],
-      "stars": 9996,
+      "stars": 10011,
       "license": "MIT",
-      "updatedAt": "2026-12-31T10:52:00Z",
+      "updatedAt": "2027-01-01T10:45:01Z",
       "install": {
         "type": "npm",
         "package": "dsh-cc-tui",
@@ -74,7 +74,7 @@
         "editor",
         "tui"
       ],
-      "stars": 5614,
+      "stars": 5617,
       "license": "MIT",
       "updatedAt": "2026-12-27T18:00:12Z",
       "install": {
@@ -99,7 +99,7 @@
         "multi-agent",
         "teams"
       ],
-      "stars": 3539,
+      "stars": 3543,
       "license": "MIT",
       "updatedAt": "2026-12-22T14:22:01Z",
       "install": {
@@ -122,9 +122,9 @@
       "tags": [
         "skin"
       ],
-      "stars": 3231,
-      "license": null,
-      "updatedAt": "2026-12-27T07:51:27Z",
+      "stars": 3232,
+      "license": "MIT",
+      "updatedAt": "2026-12-31T15:31:59Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -142,9 +142,9 @@
       "repoUrl": "https://github.com/omdsh-dev/dsh-mnemon",
       "category": "tools",
       "tags": [],
-      "stars": 1392,
+      "stars": 1397,
       "license": "MIT",
-      "updatedAt": "2026-12-30T18:39:53Z",
+      "updatedAt": "2027-01-01T11:12:09Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -165,7 +165,7 @@
         "charts",
         "mermaid"
       ],
-      "stars": 1208,
+      "stars": 1211,
       "license": "MIT",
       "updatedAt": "2026-12-31T06:52:53Z",
       "install": {
@@ -237,9 +237,9 @@
       "tags": [
         "desktop"
       ],
-      "stars": 722,
+      "stars": 742,
       "license": "MIT",
-      "updatedAt": "2026-12-30T18:11:33Z",
+      "updatedAt": "2026-12-31T18:19:54Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -256,7 +256,7 @@
       "repoUrl": "https://github.com/dhicoc/dsh-reverse-skill",
       "category": "tools",
       "tags": [],
-      "stars": 678,
+      "stars": 680,
       "license": "MIT",
       "updatedAt": "2026-12-28T07:35:20Z",
       "install": {
@@ -275,7 +275,7 @@
       "repoUrl": "https://github.com/yyh-001/dsh-expression",
       "category": "ecosystem",
       "tags": [],
-      "stars": 638,
+      "stars": 639,
       "license": "MIT",
       "updatedAt": "2026-12-25T12:43:27Z",
       "install": {
@@ -297,7 +297,7 @@
         "editor",
         "mentions"
       ],
-      "stars": 584,
+      "stars": 583,
       "license": "MIT",
       "updatedAt": "2026-09-01T01:00:35Z",
       "install": {
@@ -383,7 +383,7 @@
       ],
       "stars": 325,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-29T11:02:43Z",
+      "updatedAt": "2026-12-31T15:28:04Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -467,7 +467,7 @@
       ],
       "stars": 244,
       "license": "MIT",
-      "updatedAt": "2026-12-31T10:42:07Z",
+      "updatedAt": "2027-01-01T10:56:34Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -484,7 +484,7 @@
       "repoUrl": "https://github.com/PerryLink/dsh-industry-research",
       "category": "tools",
       "tags": [],
-      "stars": 233,
+      "stars": 232,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-31T06:31:06Z",
       "install": {
@@ -593,7 +593,7 @@
       "tags": [],
       "stars": 149,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-31T05:57:36Z",
+      "updatedAt": "2027-01-01T03:29:37Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -610,7 +610,7 @@
       "repoUrl": "https://github.com/Renzic-Stone/DSH-EasyRewrite",
       "category": "web-ui",
       "tags": [],
-      "stars": 146,
+      "stars": 147,
       "license": "MIT",
       "updatedAt": "2026-11-12T12:51:49Z",
       "install": {
@@ -630,9 +630,9 @@
       "repoUrl": "https://github.com/PerryLink/dsh-permission-rules",
       "category": "agent",
       "tags": [],
-      "stars": 141,
+      "stars": 142,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-31T05:57:13Z",
+      "updatedAt": "2027-01-01T03:28:39Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -672,7 +672,7 @@
       ],
       "stars": 103,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-31T05:10:57Z",
+      "updatedAt": "2027-01-01T03:28:50Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -808,6 +808,26 @@
       "featured": true
     },
     {
+      "slug": "perrylink-dsh-session-sync",
+      "name": "dsh-session-sync",
+      "displayName": "session sync",
+      "description": "Cross-device session sync over a dedicated git mirror with append-only, keep-both conflict resolution.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-session-sync",
+      "category": "integrations",
+      "tags": [],
+      "stars": 58,
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-31T06:32:03Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "_No response_"
+    },
+    {
       "slug": "moeblack-dsh-message-edit",
       "name": "dsh-message-edit",
       "displayName": "message edit",
@@ -841,26 +861,6 @@
       "stars": 57,
       "license": "Apache-2.0",
       "updatedAt": "2026-12-31T06:20:16Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "_No response_"
-    },
-    {
-      "slug": "perrylink-dsh-session-sync",
-      "name": "dsh-session-sync",
-      "displayName": "session sync",
-      "description": "Cross-device session sync over a dedicated git mirror with append-only, keep-both conflict resolution.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-session-sync",
-      "category": "integrations",
-      "tags": [],
-      "stars": 57,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-31T06:32:03Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -940,7 +940,7 @@
       "tags": [],
       "stars": 47,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-31T05:58:43Z",
+      "updatedAt": "2027-01-01T03:29:58Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1108,7 +1108,7 @@
       ],
       "stars": 32,
       "license": "MIT",
-      "updatedAt": "2026-12-17T15:29:12Z",
+      "updatedAt": "2027-01-01T07:16:00Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1117,23 +1117,26 @@
       }
     },
     {
-      "slug": "zuoyunlai-lunheng-article-pipeline-dsh",
-      "name": "lunheng-article-pipeline-dsh",
-      "displayName": "lunheng article pipeline dsh",
-      "description": "Long-form writing pipeline skill bundle: 9 independent roles T1-T9 across 6 phases",
-      "author": "zuoyunlai",
-      "repoUrl": "https://github.com/zuoyunlai/lunheng-article-pipeline-dsh",
-      "category": "agent",
-      "tags": [],
+      "slug": "perrylink-dsh-local-ai",
+      "name": "dsh-local-ai",
+      "displayName": "local ai",
+      "description": "Ollama integration: discover, pull and route to local models by task type, with automatic fallback to the cloud.",
+      "author": "PerryLink",
+      "repoUrl": "https://github.com/PerryLink/dsh-local-ai",
+      "category": "integrations",
+      "tags": [
+        "bridge"
+      ],
       "stars": 31,
-      "license": "MIT",
-      "updatedAt": "2026-12-28T12:18:26Z",
+      "license": "Apache-2.0",
+      "updatedAt": "2026-12-31T06:14:01Z",
       "install": {
         "type": "github",
         "profiles": [
           "web"
         ]
-      }
+      },
+      "notes": "_No response_"
     },
     {
       "slug": "gulagala001-dsh-intelligent-ui",
@@ -1204,26 +1207,23 @@
       }
     },
     {
-      "slug": "perrylink-dsh-local-ai",
-      "name": "dsh-local-ai",
-      "displayName": "local ai",
-      "description": "Ollama integration: discover, pull and route to local models by task type, with automatic fallback to the cloud.",
-      "author": "PerryLink",
-      "repoUrl": "https://github.com/PerryLink/dsh-local-ai",
-      "category": "integrations",
-      "tags": [
-        "bridge"
-      ],
+      "slug": "zuoyunlai-lunheng-article-pipeline-dsh",
+      "name": "lunheng-article-pipeline-dsh",
+      "displayName": "lunheng article pipeline dsh",
+      "description": "Long-form writing pipeline skill bundle: 9 independent roles T1-T9 across 6 phases",
+      "author": "zuoyunlai",
+      "repoUrl": "https://github.com/zuoyunlai/lunheng-article-pipeline-dsh",
+      "category": "agent",
+      "tags": [],
       "stars": 30,
-      "license": "Apache-2.0",
-      "updatedAt": "2026-12-31T06:14:01Z",
+      "license": "MIT",
+      "updatedAt": "2026-12-28T12:18:26Z",
       "install": {
         "type": "github",
         "profiles": [
           "web"
         ]
-      },
-      "notes": "_No response_"
+      }
     },
     {
       "slug": "loserfox-distill",
@@ -1358,7 +1358,7 @@
       "tags": [],
       "stars": 23,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-31T04:45:08Z",
+      "updatedAt": "2027-01-01T03:29:47Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -1855,25 +1855,6 @@
       }
     },
     {
-      "slug": "weibaohui-dsh-smart-title",
-      "name": "dsh-smart-title",
-      "displayName": "smart title",
-      "description": "Smart session titles for DSH: after each conversation turn an independent auxiliary LLM call summarizes the full user+assistant transcript into a title that follows the session's real topic instead of echoing the first message; the first message is titled instantly, failed built-in titles auto-retry on later turns, manual renames are never overwritten, and subagent/fork sessions are skipped.",
-      "author": "weibaohui",
-      "repoUrl": "https://github.com/weibaohui/dsh-smart-title",
-      "category": "ecosystem",
-      "tags": [],
-      "stars": 10,
-      "license": "MIT",
-      "updatedAt": "2026-12-25T05:43:10Z",
-      "install": {
-        "type": "github",
-        "profiles": [
-          "web"
-        ]
-      }
-    },
-    {
       "slug": "perrylink-dsh-plugin-doctor",
       "name": "dsh-plugin-doctor",
       "displayName": "plugin doctor",
@@ -1910,6 +1891,46 @@
           "web"
         ]
       }
+    },
+    {
+      "slug": "weibaohui-dsh-smart-title",
+      "name": "dsh-smart-title",
+      "displayName": "smart title",
+      "description": "Smart session titles for DSH: after each conversation turn an independent auxiliary LLM call summarizes the full user+assistant transcript into a title that follows the session's real topic instead of echoing the first message; the first message is titled instantly, failed built-in titles auto-retry on later turns, manual renames are never overwritten, and subagent/fork sessions are skipped.",
+      "author": "weibaohui",
+      "repoUrl": "https://github.com/weibaohui/dsh-smart-title",
+      "category": "ecosystem",
+      "tags": [],
+      "stars": 9,
+      "license": "MIT",
+      "updatedAt": "2026-12-25T05:43:10Z",
+      "install": {
+        "type": "github",
+        "profiles": [
+          "web"
+        ]
+      }
+    },
+    {
+      "slug": "pu-han-recallnest",
+      "name": "recallnest",
+      "displayName": "recallnest",
+      "description": "DeepSeek Harness 的本地长期记忆：16 个模型工具、4 路召回、自动召回注入、衰减与巩固、审计链与可选静态加密，数据留在本机。",
+      "author": "pu-han",
+      "repoUrl": "https://github.com/pu-han/recallnest",
+      "category": "tools",
+      "tags": [],
+      "stars": 9,
+      "license": "MIT",
+      "updatedAt": "2027-01-01T09:54:36Z",
+      "install": {
+        "type": "npm",
+        "package": "@pu-han/recallnest@0.0.4",
+        "profiles": [
+          "web"
+        ]
+      },
+      "notes": "- 需要 Node >= 22.13.0；已在 DSH 0.3.0-rc.4、Termux/Android aarch64 验证。\n- 无向量后端时自动退化为纯词法检索；语义检索需本地 bge-m3 或 OpenAI 兼容向量端点。\n- 仓库已从 `HANPU5838/recallnest` 改名为 `pu-han/recallnest`，旧地址会重定向。"
     },
     {
       "slug": "weibaohui-dsh-continue",
@@ -1976,27 +1997,6 @@
       }
     },
     {
-      "slug": "pu-han-recallnest",
-      "name": "recallnest",
-      "displayName": "recallnest",
-      "description": "DeepSeek Harness 的本地长期记忆：16 个模型工具、4 路召回、自动召回注入、衰减与巩固、审计链与可选静态加密，数据留在本机。",
-      "author": "pu-han",
-      "repoUrl": "https://github.com/pu-han/recallnest",
-      "category": "tools",
-      "tags": [],
-      "stars": 8,
-      "license": "MIT",
-      "updatedAt": "2026-12-30T10:37:14Z",
-      "install": {
-        "type": "npm",
-        "package": "@pu-han/recallnest@0.0.4",
-        "profiles": [
-          "web"
-        ]
-      },
-      "notes": "- 需要 Node >= 22.13.0；已在 DSH 0.3.0-rc.4、Termux/Android aarch64 验证。\n- 无向量后端时自动退化为纯词法检索；语义检索需本地 bge-m3 或 OpenAI 兼容向量端点。\n- 仓库已从 `HANPU5838/recallnest` 改名为 `pu-han/recallnest`，旧地址会重定向。"
-    },
-    {
       "slug": "zhangbo-cn-dsh-voice-input-plugin",
       "name": "dsh-voice-input-plugin",
       "displayName": "voice input plugin",
@@ -2026,7 +2026,7 @@
       "tags": [],
       "stars": 7,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-31T04:46:19Z",
+      "updatedAt": "2027-01-01T03:31:41Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -2251,7 +2251,7 @@
       ],
       "stars": 6,
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:56:39Z",
+      "updatedAt": "2026-12-31T11:14:04Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -3506,7 +3506,7 @@
       "tags": [],
       "stars": 3,
       "license": "MIT",
-      "updatedAt": "2026-11-05T09:36:12Z",
+      "updatedAt": "2027-01-01T09:56:22Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -4483,7 +4483,7 @@
       ],
       "stars": 1,
       "license": "Apache-2.0",
-      "updatedAt": "2026-12-29T21:35:21Z",
+      "updatedAt": "2026-12-31T21:30:41Z",
       "install": {
         "type": "github",
         "profiles": [
@@ -4995,7 +4995,7 @@
       "tags": [],
       "stars": 1,
       "license": "MIT",
-      "updatedAt": "2026-12-30T10:13:23Z",
+      "updatedAt": "2027-01-01T02:43:36Z",
       "install": {
         "type": "github",
         "profiles": [
